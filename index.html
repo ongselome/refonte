@@ -108,19 +108,6 @@ footer{padding:50px 0 40px;color:#4b584f;font-size:14.5px;display:flex;justify-c
   </section>
 
   <section>
-    <div class="intro"><div><span class="sur">Dans toutes les propositions</span><h2 style="margin-top:12px">Ce qui ne change pas</h2></div></div>
-    <div class="communs" id="communs"></div>
-    <div class="wp">
-      <div><h3>Pensé pour WordPress</h3><p>Les pages sont construites en HTML et CSS simples, avec quelques lignes de JavaScript natif, sans 3D ni bibliothèque lourde. Chaque section pourra être reprise sous WordPress et modifiée par votre équipe.</p></div>
-      <dl>
-        <dt>Sections de contenu</dt><dd>Héros, domaines, mission, équipe, contact : des sections Elementor classiques, avec les styles de la charte.</dd>
-        <dt>Sections interactives</dt><dd>Revue de presse, chronologie, compte à rebours, code de don : de petits widgets Elementor ou des shortcodes d'un plugin sur mesure, alimentés par une liste (image, titre, journal, date) que l'équipe met à jour seule.</dd>
-        <dt>Paiement et formulaires</dt><dd>Le code Mobile Money fonctionne dès maintenant. Les formulaires seront reliés à votre messagerie ; carte bancaire et Moov Money viendront dans un second temps.</dd>
-      </dl>
-    </div>
-  </section>
-
-  <section>
     <div class="intro"><div><span class="sur">Identité</span><h2 style="margin-top:12px">Le logo, redessiné en vectoriel</h2></div><p>Votre logo a été redessiné couleur par couleur. Il reste net à toutes les tailles, de l'icône d'onglet à la banderole.</p></div>
     <div class="kit" id="kit"></div>
     <div class="couleurs">
@@ -162,16 +149,6 @@ const lignes=[
  ['Idéale pour','Toucher et mobiliser','Rassurer les donateurs','Paraître actuel et dynamique','Convaincre partenaires et institutions']
 ];
 document.getElementById('tableau').innerHTML=`<thead><tr><th></th>${ap.map(a=>`<th>${a[1]}</th>`).join('')}</tr></thead><tbody>${lignes.map(l=>`<tr><th scope="row">${l[0]}</th>${l.slice(1).map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody>`;
-
-const communs=[
- ['fleche','Vos menus conservés','Accueil, Selome, Activités, Bureau exécutif, Articles, Contact, et un bouton Contribuer toujours visible.'],
- ['cal','Vos vrais contenus','Textes, photos, chiffres, affiches et articles de presse issus de votre site actuel. Rien n\'est inventé.'],
- ['coeur','Le don simplifié','Le visiteur choisit un montant et obtient son code MTN Mobile Money prêt à copier, avec le QR code.'],
- ['tel','Parfait sur mobile','Chaque proposition s\'adapte au téléphone, où se trouve la majorité de vos visiteurs.'],
- ['bouclier','Accessible','Contrastes lisibles, navigation au clavier, animations désactivées pour qui le demande.'],
- ['cadeau','La Spéciale Noël en avant','La 8ᵉ édition du 25 décembre 2026, avec son affiche et un compte à rebours.']
-];
-document.getElementById('communs').innerHTML=communs.map((c,i)=>`<div class="rv" data-d="${i%3}">${ico(c[0])}<b>${c[1]}</b><span>${c[2]}</span></div>`).join('');
 
 const kit=[['selome-couleur','Couleur','#fff'],['selome-sombre','Sur fond sombre','#0f3b24'],['selome-blanc','Blanc','#a3323a'],['selome-symbole','Symbole seul','#fff'],['selome-symbole-sombre','Symbole, fond sombre','#0f3b24'],['selome-nom','Nom seul','#fff'],['selome-nom-blanc','Nom seul, blanc','#3f9a52']];
 document.getElementById('kit').innerHTML=kit.map(k=>`<figure style="background:${k[2]};color:${k[2]=='#fff'?'#111':'#fff'}"><img src="assets/logo/${k[0]}.svg" alt="Logo SELOME, version ${k[1]}" loading="lazy"><figcaption>${k[1]}</figcaption></figure>`).join('');
