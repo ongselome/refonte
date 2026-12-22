@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SELOME · Propositions de page d'accueil</title>
+<meta name="description" content="Quatre propositions de page d'accueil pour le nouveau site de l'ONG SELOME.">
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="Présentation client de quatre propositions de page d'accueil pour le site de l'ONG béninoise SELOME : Plein cadre, Solidaire, Lumière et Récit. On ouvre chaque maquette interactive, on compare leur ambiance dans un tableau, on voit le logo vectorisé et la charte vert, rouge et noir, puis on indique son choix.">
+<link rel="icon" href="assets/logo/selome-symbole.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<style>
+body{background:#f4f7f4;color:var(--encre);font:16.5px/1.6 "Hanken Grotesk",system-ui,sans-serif}
+h1,h2,h3{font-family:"Inter Tight",system-ui,sans-serif;letter-spacing:-.035em;line-height:1.02;margin:0;font-weight:800}
+h2{font-size:clamp(30px,3.6vw,48px)}
+.sur{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--vert)}
+.tete{background:var(--foret);color:#fff;padding:clamp(26px,3.5vw,44px) 0 clamp(110px,12vw,170px);position:relative;overflow:hidden}
+.tete::after{content:"";position:absolute;right:-8vw;top:-6vw;width:46vw;aspect-ratio:1;background:url(assets/logo/selome-symbole-sombre.svg) center/contain no-repeat;opacity:.07;pointer-events:none}
+.tete .haut{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:clamp(48px,7vw,96px)}
+.tete .haut img{height:54px}
+.tete .haut span{font-size:14.5px;color:#cfe3d4;border:1px solid #ffffff2e;border-radius:99px;padding:7px 14px}
+.tete .sur{color:var(--soleil)}
+.tete h1{font-size:clamp(42px,6.4vw,96px);max-width:14ch;margin-top:18px}
+.tete h1 em{font-style:normal;color:var(--vert-clair)}
+.tete p{color:#cfe3d4;max-width:60ch;font-size:clamp(17px,1.4vw,19.5px);margin:24px 0 0}
+.etapes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px;max-width:880px}
+.etapes div{border-top:1px solid #ffffff38;padding-top:14px;color:#cfe3d4;font-size:15px}
+.etapes b{display:block;color:#fff;font:700 18px "Inter Tight";margin-bottom:2px}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:clamp(-120px,-9vw,-70px);position:relative;z-index:2}
+.ap{background:#fff;border-radius:26px;overflow:hidden;border:1px solid #dfe9e1;text-decoration:none;display:flex;flex-direction:column;transition:transform .5s var(--ease),box-shadow .5s}
+.ap:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px #0f3b2488}
+.ap .vue{aspect-ratio:16/10;overflow:hidden;background:#e5ece6;position:relative;border-bottom:1px solid #dfe9e1}
+.ap .vue img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 1.2s var(--ease)}
+.ap:hover .vue img{transform:scale(1.04)}
+.ap .num{position:absolute;left:16px;top:16px;background:#fff;border-radius:99px;padding:6px 13px;font:800 14px "Inter Tight";color:var(--foret);box-shadow:0 6px 20px -8px #0005}
+.ap .txt{padding:26px 28px 28px;display:flex;flex-direction:column;gap:12px;flex:1}
+.ap h3{font-size:clamp(28px,2.8vw,38px)}
+.ap .accroche{font-size:15px;color:var(--vert);font-weight:700}
+.ap p{margin:0;color:#3d4a41}
+.ap ul{margin:2px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.ap li{display:flex;gap:10px;color:#3d4a41;font-size:15.5px}
+.ap li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--vert);margin-top:9px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.tags span{font-size:13px;font-weight:600;padding:5px 11px;border-radius:99px;background:var(--sauge);color:var(--foret)}
+.ouvrir{margin-top:auto;display:inline-flex;align-items:center;gap:12px;font-weight:700;color:#fff;background:var(--foret);border-radius:99px;padding:8px 8px 8px 22px;align-self:flex-start;transition:background .3s}
+.ouvrir i{width:32px;height:32px;border-radius:50%;background:var(--soleil);color:var(--foret);display:grid;place-items:center}
+.ouvrir .ic{width:16px;height:16px;transition:transform .35s var(--ease)}
+.ap:hover .ouvrir{background:var(--vert)}
+.ap:hover .ouvrir .ic{transform:translateX(3px)}
+section{padding:clamp(70px,9vw,120px) 0 0}
+.intro{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:30px}
+.intro p{color:#3d4a41;max-width:50ch;margin:0}
+.tableau{overflow-x:auto;border-radius:20px;border:1px solid #dfe9e1;background:#fff}
+table{width:100%;border-collapse:collapse;min-width:760px}
+th,td{text-align:left;padding:16px 18px;border-bottom:1px solid #e8efe9;vertical-align:top;font-size:15.5px}
+thead th{font:800 17px "Inter Tight";color:var(--foret);background:#f7faf7}
+tbody th{font-weight:700;color:#4b584f;width:15%}
+tbody tr:last-child>*{border-bottom:0}
+.communs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.communs div{background:#fff;border:1px solid #dfe9e1;border-radius:20px;padding:22px}
+.communs .ic{width:42px;height:42px;padding:10px;border-radius:12px;background:var(--sauge);color:var(--vert);margin-bottom:12px}
+.communs b{display:block;font:700 19px/1.25 "Inter Tight";margin-bottom:6px;letter-spacing:-.02em}
+.communs span{color:#3d4a41;font-size:15.5px}
+.wp{margin-top:14px;background:var(--foret-2);color:#e6f0e8;border-radius:20px;padding:clamp(24px,3vw,36px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:30px;align-items:start}
+.wp h3{font-size:clamp(24px,2.2vw,30px);color:#fff}
+.wp p{margin:10px 0 0;color:#b9d1bf}
+.wp dl{margin:0;display:grid;gap:12px}
+.wp dt{font-weight:700;color:#fff}
+.wp dd{margin:2px 0 0;color:#b9d1bf;font-size:15.5px}
+.kit{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.kit figure{margin:0;border-radius:18px;padding:22px;display:grid;place-items:center;min-height:170px;border:1px solid #dfe9e1;position:relative}
+.kit figure img{max-height:104px;width:auto;max-width:100%}
+.kit figcaption{position:absolute;left:14px;bottom:10px;font-size:13px;font-weight:600;opacity:.75}
+.couleurs{display:grid;grid-template-columns:2fr 1.4fr 1fr 1fr .8fr;gap:10px;margin-top:14px}
+.couleurs div{border-radius:16px;padding:16px;min-height:120px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;font-size:14px}
+.couleurs b{font-size:16px}
+.suite{margin-top:clamp(70px,9vw,120px);background:var(--rouge);color:#fff;border-radius:26px;padding:clamp(30px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center}
+.suite h2{font-size:clamp(30px,3.8vw,52px)}
+.suite p{margin:0 0 14px;color:#fbe7e8}
+.suite ol{margin:0;padding-left:20px;color:#fbe7e8;display:grid;gap:6px}
+footer{padding:50px 0 40px;color:#4b584f;font-size:14.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.grille,.wp,.suite{grid-template-columns:minmax(0,1fr)}.communs{grid-template-columns:minmax(0,1fr)}.kit{grid-template-columns:repeat(2,minmax(0,1fr))}.couleurs{grid-template-columns:repeat(2,minmax(0,1fr))}.couleurs div:first-child{grid-column:span 2}.etapes{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="tete">
+  <div class="wrap">
+    <div class="haut"><img src="assets/logo/selome-sombre.svg" alt="SELOME"><span>Refonte du site · décembre 2026</span></div>
+    <span class="sur">Propositions de page d'accueil</span>
+    <h1>Quatre directions pour le <em>nouveau</em> site SELOME</h1>
+    <p>Chaque proposition est une page d'accueil complète et cliquable, de la navigation au pied de page. Toutes reprennent vos contenus, vos photos, vos chiffres et votre logo. Seule change la manière de raconter votre action.</p>
+    <div class="etapes">
+      <div><b>1. Parcourez</b>Ouvrez chaque proposition, sur ordinateur et sur téléphone.</div>
+      <div><b>2. Comparez</b>Le tableau plus bas résume l'ambiance et les points forts.</div>
+      <div><b>3. Choisissez</b>Retenez une direction, ou un mélange de plusieurs.</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grille" id="grille"></div>
+
+  <section>
+    <div class="intro"><div><span class="sur">Comparer</span><h2 style="margin-top:12px">Les quatre propositions en un coup d'œil</h2></div><p>Quatre manières de présenter le même contenu, de la plus immersive à la plus éditoriale.</p></div>
+    <div class="tableau"><table id="tableau"></table></div>
+  </section>
+
+  <section>
+    <div class="intro"><div><span class="sur">Dans toutes les propositions</span><h2 style="margin-top:12px">Ce qui ne change pas</h2></div></div>
+    <div class="communs" id="communs"></div>
+    <div class="wp">
+      <div><h3>Pensé pour WordPress</h3><p>Les pages sont construites en HTML et CSS simples, avec quelques lignes de JavaScript natif, sans 3D ni bibliothèque lourde. Chaque section pourra être reprise sous WordPress et modifiée par votre équipe.</p></div>
+      <dl>
+        <dt>Sections de contenu</dt><dd>Héros, domaines, mission, équipe, contact : des sections Elementor classiques, avec les styles de la charte.</dd>
+        <dt>Sections interactives</dt><dd>Revue de presse, chronologie, compte à rebours, code de don : de petits widgets Elementor ou des shortcodes d'un plugin sur mesure, alimentés par une liste (image, titre, journal, date) que l'équipe met à jour seule.</dd>
+        <dt>Paiement et formulaires</dt><dd>Le code Mobile Money fonctionne dès maintenant. Les formulaires seront reliés à votre messagerie ; carte bancaire et Moov Money viendront dans un second temps.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section>
+    <div class="intro"><div><span class="sur">Identité</span><h2 style="margin-top:12px">Le logo, redessiné en vectoriel</h2></div><p>Votre logo a été redessiné couleur par couleur. Il reste net à toutes les tailles, de l'icône d'onglet à la banderole.</p></div>
+    <div class="kit" id="kit"></div>
+    <div class="couleurs">
+      <div style="background:#3f9a52"><b>Vert SELOME</b>#3F9A52</div>
+      <div style="background:#0f3b24"><b>Forêt</b>#0F3B24</div>
+      <div style="background:#a3323a"><b>Rouge cœur</b>#A3323A</div>
+      <div style="background:#111511"><b>Encre</b>#111511</div>
+      <div style="background:#f2c230;color:#111"><b>Soleil</b>#F2C230</div>
+    </div>
+  </section>
+
+  <div class="suite">
+    <h2>Et maintenant ?</h2>
+    <div>
+      <p>Indiquez-nous la proposition qui vous ressemble le plus. Vous pouvez aussi en combiner plusieurs, par exemple le héros de l'une et la revue de presse d'une autre.</p>
+      <ol><li>Vous choisissez une direction.</li><li>Nous déclinons les pages intérieures : Selome, Activités, Bureau exécutif, Articles, Contact, Contribuer.</li><li>Nous intégrons le site sous WordPress, puis nous formons votre équipe.</li></ol>
+    </div>
+  </div>
+</main>
+
+<footer class="wrap"><span>Propositions pour l'ONG SELOME · Abomey-Calavi, Bénin</span><span>Maquettes interactives, à consulter sur ordinateur et sur mobile</span></footer>
+
+<script src="assets/data.js"></script>
+<script>
+{
+const ap=[
+ ['plein-cadre','Plein cadre','Immersive et émouvante','Vos photos de terrain en plein écran et une typographie forte. Le visiteur est plongé dans l\'action dès la première seconde, puis le récit se déroule au défilement.',['Titre qui apparaît mot par mot sur la photo','Activités en défilement horizontal','Notre histoire en chapitres, de 2019 à demain','Mur de presse avec visionneuse'],['Photo','Émotion','Mouvement']],
+ ['solidaire','Solidaire','Chaleureuse et rassurante','Les codes des grandes associations : un héros vert et jaune, des cartes photo, une campagne en cours bien visible et une FAQ du don qui lève les doutes.',['Soulignement dessiné à la main','Barres de transparence sur les dons','Éditions passées de la Spéciale Noël','FAQ et inscription au rapport d\'activités'],['Confiance','Don','Clarté']],
+ ['lumiere','Lumière','Claire et contemporaine','Une page lumineuse et aérée, au style des sites modernes. Les blocs sont nets et les détails animés.',['Sélection animée sur le mot « avenir »','Grille des domaines en tuiles','Billet de Noël avec compte à rebours','Revue de presse interactive et curseur de don'],['Moderne','Aéré','Détails']],
+ ['recit','Récit','Éditoriale et sérieuse','Votre action racontée comme un magazine : grands titres, reportage de la Spéciale Noël 2025, mission et vision, prochain projet. La plus institutionnelle des quatre.',['Sommaire des activités avec aperçu photo','Reportage avec inventaire qui se coche','Agenda : ajout de la 8ᵉ édition au calendrier','Revue de presse à faire défiler'],['Institutionnel','Crédibilité','Lecture']]
+];
+document.getElementById('grille').innerHTML=ap.map((a,i)=>`<a class="ap rv" data-d="${i%2}" href="${a[0]}/"><div class="vue"><img src="assets/apercus/${a[0]}.webp" alt="Aperçu de la proposition ${a[1]}" ${i>1?'loading="lazy"':''}><span class="num">Proposition ${i+1}</span></div><div class="txt"><span class="accroche">${a[2]}</span><h3>${a[1]}</h3><p>${a[3]}</p><ul>${a[4].map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${a[5].map(t=>`<span>${t}</span>`).join('')}</div><span class="ouvrir">Voir la proposition <i>${ico('fleche')}</i></span></div></a>`).join('');
+
+const lignes=[
+ ['Ambiance','Photo plein écran, sombre et vibrante','Vert et jaune, chaleureuse','Vert clair lumineux, épurée','Papier crème, magazine'],
+ ['Typographie','Linéale très grasse','Serif douce et linéale','Linéale moderne','Grande serif éditoriale'],
+ ['Point fort','L\'émotion des photos','La confiance et le don','La modernité','La crédibilité institutionnelle'],
+ ['Interaction phare','Rail horizontal des activités','FAQ et barres de transparence','Revue de presse interactive','Aperçu photo qui suit la souris'],
+ ['Idéale pour','Toucher et mobiliser','Rassurer les donateurs','Paraître actuel et dynamique','Convaincre partenaires et institutions']
+];
+document.getElementById('tableau').innerHTML=`<thead><tr><th></th>${ap.map(a=>`<th>${a[1]}</th>`).join('')}</tr></thead><tbody>${lignes.map(l=>`<tr><th scope="row">${l[0]}</th>${l.slice(1).map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody>`;
+
+const communs=[
+ ['fleche','Vos menus conservés','Accueil, Selome, Activités, Bureau exécutif, Articles, Contact, et un bouton Contribuer toujours visible.'],
+ ['cal','Vos vrais contenus','Textes, photos, chiffres, affiches et articles de presse issus de votre site actuel. Rien n\'est inventé.'],
+ ['coeur','Le don simplifié','Le visiteur choisit un montant et obtient son code MTN Mobile Money prêt à copier, avec le QR code.'],
+ ['tel','Parfait sur mobile','Chaque proposition s\'adapte au téléphone, où se trouve la majorité de vos visiteurs.'],
+ ['bouclier','Accessible','Contrastes lisibles, navigation au clavier, animations désactivées pour qui le demande.'],
+ ['cadeau','La Spéciale Noël en avant','La 8ᵉ édition du 25 décembre 2026, avec son affiche et un compte à rebours.']
+];
+document.getElementById('communs').innerHTML=communs.map((c,i)=>`<div class="rv" data-d="${i%3}">${ico(c[0])}<b>${c[1]}</b><span>${c[2]}</span></div>`).join('');
+
+const kit=[['selome-couleur','Couleur','#fff'],['selome-sombre','Sur fond sombre','#0f3b24'],['selome-blanc','Blanc','#a3323a'],['selome-symbole','Symbole seul','#fff'],['selome-symbole-sombre','Symbole, fond sombre','#0f3b24'],['selome-nom','Nom seul','#fff'],['selome-nom-blanc','Nom seul, blanc','#3f9a52']];
+document.getElementById('kit').innerHTML=kit.map(k=>`<figure style="background:${k[2]};color:${k[2]=='#fff'?'#111':'#fff'}"><img src="assets/logo/${k[0]}.svg" alt="Logo SELOME, version ${k[1]}" loading="lazy"><figcaption>${k[1]}</figcaption></figure>`).join('');
+}
+</script>
+<script src="assets/base.js"></script>
+</body>
+</html>

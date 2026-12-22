@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SELOME · Plein cadre</title>
+<meta name="description" content="ONG SELOME : depuis 2019, au Bénin, éducation, protection et joie pour les enfants vulnérables.">
+<link rel="icon" href="../assets/logo/selome-symbole.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+:root{--titre:"Inter Tight",system-ui,sans-serif}
+body{background:#f4f7f4;color:var(--encre);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif}
+h1,h2,h3{font-family:var(--titre);letter-spacing:-.035em;line-height:1;margin:0}
+h2{font-size:clamp(38px,5.6vw,76px);font-weight:800}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:var(--vert)}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;font-weight:700;text-decoration:none;border:0;transition:transform .4s var(--ease),background .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn .ic{width:20px;height:20px;transition:transform .4s var(--ease)}
+.btn:hover .ic{transform:translateX(4px)}
+.btn.rouge{background:var(--rouge);color:#fff}
+.btn.verre{background:#ffffff1f;color:#fff;backdrop-filter:blur(12px);border:1px solid #ffffff33}
+.btn.vert{background:var(--foret);color:#fff}
+
+/* En-tête */
+.hero{position:relative;margin:14px;border-radius:var(--r-l);overflow:hidden;min-height:calc(100svh - 28px);color:#fff;display:flex;flex-direction:column;isolation:isolate}
+.hero .bg{position:absolute;inset:0;z-index:-2;background:url(../assets/img/noel-cadeaux.webp) 62% 40%/cover;animation:zoom 22s var(--ease) both}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#08261acc 0%,#08261a99 38%,#08261a22 70%),linear-gradient(0deg,#08261aee 0%,transparent 45%)}
+@keyframes zoom{from{transform:scale(1.18)}to{transform:scale(1)}}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:20px clamp(14px,3vw,40px) 0;padding:10px 10px 10px 14px;border-radius:99px;background:#0b2a1a8c;backdrop-filter:blur(14px);border:1px solid #ffffff1f;position:relative;z-index:5}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .pastille{width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.brand .pastille img{width:38px}
+.brand .nom{height:22px;width:auto}
+.nav-links{display:flex;gap:4px;align-items:center}
+.nav-links a{padding:11px 16px;border-radius:99px;text-decoration:none;font-weight:600;font-size:16px;transition:background .3s}
+.nav-links a:hover,.nav-links a[aria-current]{background:#ffffff1f}
+.nav-links .btn{margin-left:10px;min-height:50px}
+.burger{color:#ffffff22}
+.hero .corps{flex:1;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:30px;padding:clamp(28px,5vh,70px) clamp(22px,6vw,96px) clamp(28px,5vh,56px)}
+.lieu{display:inline-flex;align-items:center;gap:12px;padding:8px 20px 8px 8px;border-radius:99px;background:#ffffff14;border:1px solid #ffffff2e;backdrop-filter:blur(10px);font-weight:600;margin-bottom:28px}
+.lieu i{width:34px;height:34px;border-radius:50%;background:var(--vert);display:grid;place-items:center}
+.lieu .ic{width:18px;height:18px}
+.hero h1{font-size:clamp(52px,min(8.6vw,15vh),150px);font-weight:800;letter-spacing:-.055em;line-height:.9;max-width:11ch}
+.hero h1 .m{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em;margin-bottom:-.06em}
+.hero h1 .m>span{display:inline-block;animation:monte 1.1s var(--ease) both}
+@keyframes monte{from{transform:translateY(105%)}}
+.hero h1 .av{background:linear-gradient(100deg,var(--vert-clair) 10%,#f6e7a8 70%,var(--soleil));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:clamp(17px,1.5vw,21px);max-width:44ch;margin:22px 0 26px;color:#e3eee6}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.carte-noel{width:300px;padding:20px;border-radius:24px;background:#ffffff17;border:1px solid #ffffff30;backdrop-filter:blur(16px);text-decoration:none;display:block;transition:transform .5s var(--ease)}
+.carte-noel:hover{transform:translateY(-6px)}
+.carte-noel small{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--soleil)}
+.carte-noel small::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--soleil);box-shadow:0 0 0 0 #f2c23099;animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px #f2c23000}}
+.carte-noel b{display:block;font:700 22px/1.15 var(--titre);margin:8px 0 14px;letter-spacing:-.02em}
+.mini{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center}
+.mini span{display:block;font:800 26px/1 var(--titre)}
+.mini em{font-style:normal;font-size:12.5px;opacity:.8}
+
+/* Bandeau des valeurs */
+.defile{background:var(--foret);color:#fff;margin:0 14px;border-radius:var(--r-m);overflow:hidden;padding:22px 0}
+.defile .piste{display:flex;width:max-content;animation:defile 38s linear infinite}
+.defile:hover .piste{animation-play-state:paused}
+.defile span{display:flex;align-items:center;gap:30px;padding-right:30px;font:700 clamp(26px,3vw,42px)/1 var(--titre);letter-spacing:-.03em;white-space:nowrap}
+.defile img{height:.95em}
+@keyframes defile{to{transform:translateX(-50%)}}
+
+/* Manifeste + chiffres */
+.manif{padding:clamp(80px,12vw,160px) 0 clamp(50px,7vw,90px)}
+.manif p.grand{font:700 clamp(28px,3.9vw,56px)/1.12 var(--titre);letter-spacing:-.035em;margin:22px 0 0;max-width:24ch}
+.manif p.grand span{opacity:.16;transition:opacity .4s}
+.manif p.grand span.lu{opacity:1}
+.manif p.grand .v{color:var(--vert)}
+.chiffres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:clamp(50px,7vw,90px)}
+.chiffres div{padding:28px 24px;border-radius:var(--r-m);background:#fff;border:1px solid #dfe9e1}
+.chiffres div:nth-child(2){background:var(--vert);color:#fff;border-color:var(--vert)}
+.chiffres div:nth-child(3){background:var(--soleil);border-color:var(--soleil)}
+.chiffres b{display:block;font:800 clamp(48px,5.4vw,80px)/1 var(--titre);letter-spacing:-.05em}
+.chiffres span{display:block;margin-top:12px;font-weight:500}
+
+/* Actions : défilement horizontal épinglé */
+.actions{position:relative;height:calc(100vh + 2600px)}
+.actions .colle{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:34px}
+.actions .tete{display:flex;justify-content:space-between;align-items:end;gap:20px}
+.actions .tete p{max-width:36ch;margin:0;color:#3d4a41}
+.rail{display:flex;gap:22px;padding-left:max(4vw,18px);will-change:transform}
+.act{flex:none;width:min(440px,78vw);height:min(560px,62vh);border-radius:var(--r-l);overflow:hidden;position:relative;color:#fff;isolation:isolate}
+.act img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.act:hover img{transform:scale(1.06)}
+.act::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#08261af2 8%,#08261a40 55%,transparent)}
+.act .n{position:absolute;top:22px;left:24px;font:800 15px var(--titre);background:#ffffff26;backdrop-filter:blur(8px);padding:8px 14px;border-radius:99px}
+.act .ic{position:absolute;top:18px;right:20px;width:52px;height:52px;padding:12px;border-radius:50%;background:var(--soleil);color:var(--foret)}
+.act .txt{position:absolute;left:26px;right:26px;bottom:26px}
+.act h3{font-size:clamp(26px,2.4vw,34px);font-weight:800;margin-bottom:10px}
+.act p{margin:0;color:#dce9df;font-size:16px}
+.act.fin{background:var(--rouge);display:flex;flex-direction:column;justify-content:space-between;padding:30px}
+.act.fin::after{display:none}
+.act.fin h3{font-size:clamp(32px,3vw,44px)}
+.barre{height:4px;border-radius:4px;background:#dfe9e1;margin-inline:max(4vw,18px);overflow:hidden}
+.barre i{display:block;height:100%;width:0;background:var(--vert)}
+
+/* Noël 2026 */
+.noel{margin:0 14px;border-radius:var(--r-l);background:radial-gradient(circle at 80% 20%,#c4434b,#7d1f27 70%);color:#fff;padding:clamp(48px,7vw,100px) 0;overflow:hidden;position:relative}
+.noel .g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,5vw,80px);align-items:center}
+.noel .eyebrow{color:var(--soleil)}
+.noel h2{margin:16px 0 18px}
+.noel p{color:#f6dcdd;max-width:46ch}
+.gros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:30px 0}
+.gros div{background:#ffffff14;border:1px solid #ffffff26;border-radius:18px;padding:16px 8px;text-align:center}
+.gros span{display:block;font:800 clamp(34px,4.4vw,64px)/1 var(--titre);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.gros em{font-style:normal;font-size:14px;opacity:.8}
+.infos{display:flex;flex-wrap:wrap;gap:10px 22px;margin-bottom:28px;font-weight:600}
+.infos span{display:flex;align-items:center;gap:8px}
+.infos .ic{width:20px;height:20px;color:var(--soleil)}
+.affiche{justify-self:center;width:min(400px,100%);transform:rotate(4deg);border-radius:18px;box-shadow:0 40px 80px -30px #000a;transition:transform .8s var(--ease)}
+.affiche:hover{transform:rotate(0) scale(1.02)}
+
+/* Histoire : récit en chapitres */
+.histoire{padding:clamp(80px,11vw,150px) 0}
+.h-tete{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(34px,4vw,56px)}
+.h-tete h2{margin-top:16px}
+.h-tete p{margin:0;color:#3d4a41;max-width:48ch}
+.scene{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.cadre-h{position:relative;aspect-ratio:5/4;border-radius:var(--r-l);overflow:hidden;background:var(--foret);isolation:isolate}
+.cadre-h figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .9s var(--ease)}
+.cadre-h figure.on{opacity:1;z-index:1}
+.cadre-h figure img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 7s linear}
+.cadre-h figure.on img{transform:scale(1)}
+.cadre-h figure.poster{background:var(--foret)}
+.cadre-h figure.poster::before{content:"";position:absolute;inset:-30px;background:var(--bg) center/cover;filter:blur(28px) brightness(.55)}
+.cadre-h figure.poster img{position:relative;object-fit:contain;padding:22px}
+.cadre-h .pastille{position:absolute;left:18px;top:18px;z-index:3;background:#ffffffe6;backdrop-filter:blur(8px);color:var(--foret);font-weight:700;font-size:14px;padding:8px 14px;border-radius:99px}
+.cadre-h .grand-an{position:absolute;right:16px;bottom:-.14em;z-index:3;font:800 clamp(90px,13vw,190px)/1 var(--titre);letter-spacing:-.06em;color:#fff;mix-blend-mode:overlay;opacity:.9;pointer-events:none}
+.recit{position:relative;min-height:330px}
+.recit .num{font-weight:700;color:var(--vert);font-size:15px;letter-spacing:.04em}
+.recit .an{display:block;font:800 clamp(64px,7.4vw,112px)/.9 var(--titre);letter-spacing:-.055em;color:var(--foret);margin:14px 0 12px;overflow:hidden}
+.recit .an span,.recit h3,.recit p{display:block;transition:transform .7s var(--ease),opacity .7s var(--ease)}
+.recit.sort .an span{transform:translateY(100%);opacity:0}
+.recit.sort h3,.recit.sort p{transform:translateY(14px);opacity:0}
+.recit h3{font-size:clamp(26px,2.4vw,34px);letter-spacing:-.03em;margin-bottom:12px}
+.recit p{margin:0;color:#3d4a41;max-width:44ch;font-size:18px;transition-delay:.06s}
+.recit.demain .an{color:var(--rouge)}
+.fleches{display:flex;gap:10px;margin-top:30px}
+.fleches button{width:52px;height:52px;border-radius:50%;border:1.5px solid #cfdcd2;background:#fff;color:var(--foret);display:grid;place-items:center;cursor:pointer;transition:background .3s,color .3s,transform .3s var(--ease)}
+.fleches button:hover{background:var(--foret);color:#fff;transform:translateY(-2px)}
+.fleches button:first-child .ic{transform:rotate(180deg)}
+.fleches .ic{width:20px;height:20px}
+.onglets{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:clamp(30px,4vw,50px)}
+.onglets button{all:unset;cursor:pointer;display:grid;gap:10px;padding:4px 0}
+.onglets button:focus-visible{outline:2px solid var(--vert);outline-offset:6px;border-radius:4px}
+.onglets .jauge{height:4px;border-radius:4px;background:#dbe6dd;overflow:hidden}
+.onglets .jauge i{display:block;height:100%;width:0;background:var(--vert)}
+.onglets button.vu .jauge i{width:100%}
+.onglets b{font:800 20px/1 var(--titre);letter-spacing:-.03em;color:#9aaa9e;transition:color .3s}
+.onglets small{font-size:13.5px;color:#6b786f;line-height:1.3}
+.onglets button.on b,.onglets button:hover b{color:var(--foret)}
+.onglets button:last-child .jauge i{background:var(--rouge)}
+
+/* Citation */
+.cit{margin:0 14px;border-radius:var(--r-l);overflow:hidden;position:relative;color:#fff;padding:clamp(80px,12vw,170px) 0;isolation:isolate}
+.cit img{position:absolute;inset:0;width:100%;height:120%;object-fit:cover;z-index:-2}
+.cit::after{content:"";position:absolute;inset:0;z-index:-1;background:#08261ad9}
+.cit blockquote{margin:0;font:700 clamp(30px,4.4vw,62px)/1.1 var(--titre);letter-spacing:-.035em;max-width:22ch}
+.cit blockquote::before{content:"«";display:block;font-size:2em;line-height:.6;color:var(--soleil)}
+.cit cite{display:block;margin-top:26px;font-style:normal;font-weight:600;color:#cfe3d4}
+
+/* Bureau */
+.bureau{padding:clamp(80px,11vw,150px) 0}
+.bureau .tete{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.bureau .tete p{max-width:44ch;margin:0;color:#3d4a41}
+.membres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mb{background:#fff;border:1px solid #dfe9e1;border-radius:var(--r-m);padding:26px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:center;transition:transform .5s var(--ease),box-shadow .5s}
+.mb:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px #0f3b2466}
+.mono{width:72px;height:72px;border-radius:22px;display:grid;place-items:center;font:800 24px var(--titre);color:#fff;background:var(--vert)}
+.mb:nth-child(3n+2) .mono{background:var(--rouge)}.mb:nth-child(3n) .mono{background:var(--foret)}
+.mb small{color:var(--vert);font-weight:700;font-size:14px}
+.mb h3{font-size:19px;letter-spacing:-.015em;margin:4px 0 6px;line-height:1.2}
+.mb p{margin:0;font-size:15px;color:#4b584f;line-height:1.45}
+
+/* Presse */
+.presse{background:var(--foret);color:#fff;margin:0 14px;border-radius:var(--r-l);padding:clamp(60px,9vw,120px) 0;overflow:hidden}
+.presse .eyebrow{color:var(--vert-clair)}
+.presse h2{margin:16px 0 40px}
+.coupures{display:flex;gap:22px;width:max-content;animation:defile 60s linear infinite;padding:20px 0}
+.coupures:hover{animation-play-state:paused}
+.coupures button{flex:none;width:250px;border:0;padding:0;background:none;border-radius:12px;overflow:hidden;transform:rotate(var(--r));transition:transform .5s var(--ease);box-shadow:0 30px 50px -24px #000c}
+.coupures button:hover{transform:rotate(0) scale(1.05)}
+.coupures img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
+dialog{border:0;padding:0;border-radius:16px;max-width:min(700px,92vw);max-height:90vh;background:#fff}
+dialog::backdrop{background:#000c}
+dialog img{max-height:84vh;width:auto;margin:auto}
+dialog button{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:var(--rouge);color:#fff;font-size:22px}
+
+/* Don */
+.don{padding:clamp(80px,11vw,150px) 0}
+.don .g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,5vw,70px);align-items:center}
+.don h2{margin:18px 0}
+.don p{color:#3d4a41;max-width:48ch}
+.transp{display:flex;align-items:center;gap:18px;margin:26px 0;padding:20px;border-radius:var(--r-m);background:#fff;border:1px solid #dfe9e1}
+.anneau{--p:40;width:84px;height:84px;flex:none;border-radius:50%;background:conic-gradient(var(--vert) calc(var(--p)*1%),#e3ece5 0);display:grid;place-items:center}
+.anneau b{width:64px;height:64px;border-radius:50%;background:#fff;display:grid;place-items:center;font:800 20px var(--titre)}
+.transp p{margin:0;font-size:15.5px}
+.boite{background:var(--foret);color:#fff;border-radius:var(--r-l);padding:clamp(24px,3vw,40px)}
+.boite h3{font-size:26px;margin-bottom:6px}
+.boite>p{color:#cfe3d4;margin:0 0 18px;font-size:15.5px}
+.montants{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.montants button{min-height:50px;border-radius:14px;border:1px solid #ffffff33;background:#ffffff10;color:#fff;font-weight:700;transition:.25s}
+.montants button[aria-pressed=true]{background:var(--soleil);color:var(--foret);border-color:var(--soleil)}
+.ussd{margin:18px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 18px;border-radius:16px;background:#00000030;font:700 clamp(18px,2vw,24px)/1.2 ui-monospace,Consolas,monospace}
+.ussd button{font:700 15px "Hanken Grotesk";min-height:44px;padding:0 18px;border-radius:99px;border:0;background:#fff;color:var(--foret)}
+.qr{display:flex;gap:16px;align-items:center;font-size:15px;color:#cfe3d4}
+.qr img{width:96px;border-radius:12px;background:#fff;padding:6px}
+.bientot{margin-top:16px;font-size:14px;color:#9fbfa8}
+
+/* Partenaires */
+.parts{padding:0 0 clamp(60px,8vw,110px)}
+.parts p{text-align:center;color:#4b584f;font-weight:600;margin:0 0 22px}
+.parts ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.parts li{padding:12px 20px;border-radius:99px;background:#fff;border:1px solid #dfe9e1;font-weight:700;color:#2b3a30}
+
+/* Contact */
+.contact{margin:0 14px;border-radius:var(--r-l);background:#fff;border:1px solid #dfe9e1;padding:clamp(48px,7vw,100px) 0}
+.contact .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px)}
+.contact h2{margin:16px 0 24px}
+.coord{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.coord li{display:flex;gap:14px;align-items:flex-start}
+.coord .ic{width:44px;height:44px;padding:11px;border-radius:50%;background:var(--sauge);color:var(--vert);flex:none}
+form{display:grid;gap:12px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,textarea{font:16px "Hanken Grotesk";padding:14px 16px;border-radius:14px;border:1px solid #cfdcd2;background:#f7faf7;width:100%}
+input:focus,textarea:focus{outline:2px solid var(--vert);border-color:transparent}
+.msg{font-size:14.5px;color:var(--vert);min-height:1.2em;margin:0}
+
+/* Pied */
+.foot{background:var(--foret-2);color:#e6f0e8;margin:14px;border-radius:var(--r-l);padding-inline:0;overflow:hidden}
+.foot .geant{width:100%;margin-top:60px;opacity:.95}
+
+@media(max-width:1060px){.hero .corps{grid-template-columns:1fr}.carte-noel{width:100%;max-width:420px}}
+@media(max-width:900px){
+  .chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .noel .g,.don .g,.contact .g{grid-template-columns:minmax(0,1fr)}
+  .h-tete,.scene{grid-template-columns:minmax(0,1fr)}
+  .recit{min-height:300px}
+  .onglets{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:6px}
+  .onglets button{flex:0 0 104px;scroll-snap-align:start}
+  .membres{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .actions{height:auto}.actions .colle{position:static;height:auto;padding:80px 0}
+  .rail{overflow-x:auto;scroll-snap-type:x mandatory;padding-right:18px;transform:none!important}
+  .act{scroll-snap-align:start}.barre{display:none}
+}
+@media(max-width:600px){
+  .hero,.defile,.noel,.cit,.presse,.contact,.foot{margin-inline:8px}
+  .hero{margin-top:8px}
+  .membres{grid-template-columns:minmax(0,1fr)}
+  .gros{gap:6px}.gros div{padding:12px 4px}
+  .montants{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .brand .nom{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hero" id="haut">
+  <div class="bg" role="img" aria-label="Enfants recevant leurs cadeaux lors de la Spéciale Noël de SELOME"></div>
+  <div class="top">
+    <a class="brand" href="#haut" aria-label="SELOME, accueil">
+      <span class="pastille"><img src="../assets/logo/selome-symbole.svg" alt=""></span>
+      <img class="nom" src="../assets/logo/selome-nom-blanc.svg" alt="SELOME">
+    </a>
+    <nav class="nav-links" aria-label="Navigation principale" id="nav"></nav>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+  <div class="corps">
+    <div>
+      <div class="lieu"><i id="ic-lieu"></i>Abomey-Calavi, Bénin · depuis 2019</div>
+      <h1 id="titre">Chaque enfant mérite un avenir.</h1>
+      <p class="lead">Au Bénin, trop d'enfants grandissent sans école, sans repas suffisants ni cadre protecteur. SELOME agit pour changer cela, avec une attention particulière pour l'éducation des jeunes filles.</p>
+      <div class="ctas">
+        <a class="btn rouge" href="#contribuer">Contribuer <span class="ifl"></span></a>
+        <a class="btn verre" href="#actions">Découvrir nos actions</a>
+      </div>
+    </div>
+    <a class="carte-noel" href="#noel">
+      <small>Prochain rendez-vous</small>
+      <b>8ᵉ Spéciale Noël des Enfants</b>
+      <div class="mini rebours"><div><span data-u>00</span><em>jours</em></div><div><span data-u>00</span><em>heures</em></div><div><span data-u>00</span><em>min</em></div><div><span data-u>00</span><em>sec</em></div></div>
+    </a>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-label="Menu"></div>
+
+<div class="defile" aria-label="Nos valeurs"><div class="piste" id="valeurs"></div></div>
+
+<section class="manif wrap" id="histoire-intro">
+  <span class="eyebrow rv">Notre mission</span>
+  <p class="grand" id="manif">Depuis 2019, SELOME protège les enfants vulnérables du Bénin, ouvre l'école aux jeunes filles et apporte, chaque Noël, de la joie à ceux qui en ont le plus besoin.</p>
+  <div class="chiffres" id="chiffres"></div>
+</section>
+
+<section class="actions" id="actions">
+  <div class="colle">
+    <div class="wrap tete">
+      <div><span class="eyebrow">Nos activités</span><h2 style="margin-top:14px">Cinq façons d'agir</h2></div>
+      <p>Chaque programme répond à un besoin concret des enfants et des familles que nous accompagnons.</p>
+    </div>
+    <div class="rail" id="rail"></div>
+    <div class="barre"><i id="barre"></i></div>
+  </div>
+</section>
+
+<section class="noel" id="noel">
+  <div class="wrap g">
+    <div>
+      <span class="eyebrow rv">Spéciale Noël des Enfants · 8ᵉ édition</span>
+      <h2 class="rv">Au chevet de La Cité des Anges</h2>
+      <p class="rv">Repas partagé, dons de vivres et de vêtements, jouets et animations pour les enfants de l'orphelinat. Le compte à rebours est lancé.</p>
+      <div class="gros rebours rv"><div><span data-u>00</span><em>jours</em></div><div><span data-u>00</span><em>heures</em></div><div><span data-u>00</span><em>minutes</em></div><div><span data-u>00</span><em>secondes</em></div></div>
+      <div class="infos rv" id="infos-noel"></div>
+      <a class="btn" style="background:#fff;color:var(--rouge)" href="#contribuer">Soutenir cette édition</a>
+    </div>
+    <img class="affiche rv" src="../assets/img/affiche-noel-2026.webp" alt="Affiche de la 8ᵉ Spéciale Noël des Enfants, 25 décembre 2026 à 12 h, orphelinat La Cité des Anges, Hêvié" loading="lazy">
+  </div>
+</section>
+
+<section class="histoire wrap" id="histoire" aria-roledescription="carrousel" aria-label="Notre histoire">
+  <div class="h-tete">
+    <div><span class="eyebrow">Selome · notre histoire</span><h2>De 2019 à demain,<br>une même promesse.</h2></div>
+    <p>Une initiative portée par la solidarité et l'engagement humain, née à Abomey-Calavi. Nos actions sont essentiellement réalisées sur fonds propres : les dons couvrent environ 40 % des charges.</p>
+  </div>
+  <div class="scene">
+    <div class="cadre-h" id="h-cadre"><span class="pastille" id="h-pastille"></span></div>
+    <div class="recit" id="h-recit" aria-live="polite">
+      <span class="num" id="h-num"></span>
+      <span class="an"><span id="h-an"></span></span>
+      <h3 id="h-titre"></h3>
+      <p id="h-texte"></p>
+      <div class="fleches"><button type="button" id="h-prec" aria-label="Chapitre précédent"></button><button type="button" id="h-suiv" aria-label="Chapitre suivant"></button></div>
+    </div>
+  </div>
+  <div class="onglets" id="h-onglets" role="tablist" aria-label="Choisir une année"></div>
+</section>
+
+<section class="cit">
+  <img src="../assets/img/ceremonie-officiels.webp" alt="" loading="lazy" id="cit-img">
+  <div class="wrap">
+    <blockquote class="rv" id="citation"></blockquote>
+    <cite class="rv">Feriol DOTOU GNONLONFOUN, président de l'ONG SELOME</cite>
+  </div>
+</section>
+
+<section class="bureau wrap" id="bureau">
+  <div class="tete">
+    <div><span class="eyebrow">Bureau exécutif</span><h2 style="margin-top:14px">Une équipe engagée</h2></div>
+    <p>Le cœur décisionnel de SELOME veille à la mise en œuvre des programmes et à la transparence de la gestion.</p>
+  </div>
+  <div class="membres" id="membres"></div>
+</section>
+
+<section class="presse" id="presse">
+  <div class="wrap"><span class="eyebrow">Articles et presse</span><h2>Ils parlent de nous</h2></div>
+  <div class="coupures" id="coupures"></div>
+</section>
+<dialog id="lb"><button type="button" aria-label="Fermer" id="lb-x">×</button><img alt="" id="lb-img"></dialog>
+
+<section class="don wrap" id="contribuer">
+  <div class="g">
+    <div>
+      <span class="eyebrow">Contribuer</span>
+      <h2>Chaque geste change une vie</h2>
+      <p>Un petit don, un grand don : tout compte. Votre contribution finance directement les vivres, les vêtements, les jouets et l'accompagnement scolaire des enfants.</p>
+      <div class="transp rv"><div class="anneau"><b>40 %</b></div><p>Les dons couvrent environ 40 % des charges de nos actions : le reste est assumé par les membres. Chaque franc reçu élargit ce que nous pouvons faire.</p></div>
+    </div>
+    <div class="boite rv">
+      <h3>Don par MTN Mobile Money</h3>
+      <p>Choisissez un montant en francs CFA, puis composez le code.</p>
+      <div class="montants" id="montants"></div>
+      <div class="ussd"><span id="ussd">*880*41*192672*montant#</span><button type="button" id="copier" data-copie="*880*41*192672*montant#">Copier</button></div>
+      <div class="qr"><img src="../assets/img/qr-momo.png" alt="Code QR de don MoMo SELOME"><span>Ou scannez ce code QR avec votre application MoMo.</span></div>
+      <p class="bientot">Bientôt : paiement par carte bancaire et Moov Money.</p>
+    </div>
+  </div>
+</section>
+
+<section class="parts wrap"><p>Ils nous font confiance</p><ul id="parts"></ul></section>
+
+<section class="contact" id="contact">
+  <div class="wrap g">
+    <div>
+      <span class="eyebrow">Contact</span>
+      <h2>Parlons-en</h2>
+      <ul class="coord" id="coord"></ul>
+    </div>
+    <form aria-label="Formulaire de contact">
+      <label>Nom<input id="f-nom" name="nom" autocomplete="name"></label>
+      <label>E-mail<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+      <label>Téléphone<input id="f-tel" name="tel" type="tel" autocomplete="tel"></label>
+      <label>Message<textarea id="f-msg" name="message" rows="4" required></textarea></label>
+      <button class="btn vert" type="submit" style="justify-self:start">Envoyer</button>
+      <p class="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div><img src="../assets/logo/selome-sombre.svg" alt="SELOME" style="width:150px;margin-bottom:16px"><p style="margin:0;max-width:30ch;opacity:.8">ONG béninoise pour l'éducation, la protection et l'épanouissement des enfants vulnérables.</p></div>
+      <div><h4>Navigation</h4><ul id="f-nav"></ul></div>
+      <div><h4>Agir</h4><ul><li><a href="#contribuer">Faire un don</a></li><li><a href="#noel">Spéciale Noël 2026</a></li><li><a href="#contact">Devenir partenaire</a></li></ul></div>
+      <div><h4>Nous joindre</h4><ul id="f-coord"></ul></div>
+    </div>
+    <img class="geant" src="../assets/logo/selome-nom-blanc.svg" alt="" aria-hidden="true">
+    <div class="bas"><span>© 2026 ONG SELOME · Abomey-Calavi, Bénin</span><span>Proposition de page d'accueil · Plein cadre</span></div>
+  </div>
+</footer>
+
+<a class="retour" href="../index.html">← Toutes les propositions</a>
+
+<script src="../assets/data.js"></script>
+<script src="../assets/base.js"></script>
+<script>
+{
+const S=SELOME,$=s=>document.querySelector(s);
+const nav=S.menu.map(([t,h],i)=>`<a href="${h==='#'?'#haut':h}"${i?'':' aria-current="page"'}>${t}</a>`).join('');
+$('#nav').innerHTML=nav+`<a class="btn rouge" href="#contribuer">Contribuer</a>`;
+$('#drawer').innerHTML=nav+`<a class="don" href="#contribuer">Contribuer</a>`;
+$('#f-nav').innerHTML=S.menu.map(([t,h])=>`<li><a href="${h==='#'?'#haut':h}">${t}</a></li>`).join('');
+$('#ic-lieu').innerHTML=ico('lieu');
+document.querySelectorAll('.ifl').forEach(e=>e.outerHTML=ico('fleche'));
+
+// Titre animé mot par mot
+const mots=$('#titre').textContent.split(' ');
+$('#titre').innerHTML=mots.map((m,i)=>`<span class="m"><span style="animation-delay:${.15+i*.09}s"${i===mots.length-1?' class="av"':''}>${m}</span></span>`).join(' ');
+
+const coeur='<img src="../assets/logo/selome-symbole-sombre.svg" alt="">';
+const v=S.valeurs.map(x=>`<span>${x} ${coeur}</span>`).join('');
+$('#valeurs').innerHTML=v+v+v+v;
+
+// Manifeste qui s'allume au défilement
+const manif=$('#manif'), mm=manif.textContent.split(' ');
+manif.innerHTML=mm.map(w=>`<span${/joie|école|enfants/.test(w)?' class="v"':''}>${w}</span>`).join(' ');
+const spans=[...manif.children];
+
+$('#chiffres').innerHTML=S.chiffres.map((c,i)=>`<div class="rv" data-d="${i}"><b data-n="${c.n}" data-s="${c.s}">0</b><span>${c.l}</span></div>`).join('');
+
+$('#rail').innerHTML=S.domaines.map((d,i)=>`<article class="act"><img src="../assets/img/${d.img}.webp" alt="" loading="lazy"><span class="n">0${i+1}</span>${ico(d.ic)}<div class="txt"><h3>${d.t}</h3><p>${d.d}</p></div></article>`).join('')
+ +`<article class="act fin"><h3>Et si vous rejoigniez le mouvement ?</h3><a class="btn" style="background:#fff;color:var(--rouge);align-self:flex-start" href="#contribuer">Contribuer ${ico('fleche')}</a></article>`;
+
+$('#infos-noel').innerHTML=`<span>${ico('cal')}Vendredi 25 décembre 2026</span><span>${ico('lieu')}${S.noel.lieu}</span>`;
+// Histoire en chapitres
+{const H=S.histoire,cadre=$('#h-cadre'),recit=$('#h-recit'),ong=$('#h-onglets'),DUREE=6500;
+ cadre.insertAdjacentHTML('afterbegin',H.map((h,k)=>{const af=h[3].startsWith('affiche');return `<figure class="${af?'poster':''}" style="--bg:url(../assets/img/${h[3]}.webp)"><img src="../assets/img/${h[3]}.webp" alt="" loading="${k?'lazy':'eager'}"></figure>`}).join(''));
+ ong.innerHTML=H.map((h,k)=>`<button type="button" role="tab" aria-label="${h[0]} : ${h[1]}"><span class="jauge"><i></i></span><b>${h[0]}</b><small>${h[1]}</small></button>`).join('');
+ const figs=[...cadre.querySelectorAll('figure')],tabs=[...ong.children];
+ $('#h-prec').innerHTML=ico('fleche');$('#h-suiv').innerHTML=ico('fleche');
+ let i=-1,t0=0,visible=false,pause=false;
+ const montrer=k=>{k=(k+H.length)%H.length;if(k===i)return;const prem=i<0;i=k;const h=H[k];
+  figs.forEach((f,j)=>f.classList.toggle('on',j===k));
+  tabs.forEach((t,j)=>{t.classList.toggle('on',j===k);t.classList.toggle('vu',j<k);t.setAttribute('aria-selected',j===k);t.querySelector('i').style.width=j<k?'100%':'0'});
+  $('#h-pastille').textContent=h[4];
+  const ecrire=()=>{$('#h-num').textContent=String(k+1).padStart(2,'0')+' / '+String(H.length).padStart(2,'0');$('#h-an').textContent=h[0];$('#h-titre').textContent=h[1];$('#h-texte').textContent=h[2];recit.classList.toggle('demain',h[0]==='Demain');recit.classList.remove('sort')};
+  if(prem)ecrire();else{recit.classList.add('sort');setTimeout(ecrire,380)}
+  const tb=tabs[k];if(ong.scrollWidth>ong.clientWidth)ong.scrollTo({left:tb.offsetLeft-ong.offsetLeft-12,behavior:'smooth'});
+  t0=performance.now()};
+ tabs.forEach((t,k)=>t.addEventListener('click',()=>montrer(k)));
+ $('#h-prec').addEventListener('click',()=>montrer(i-1));$('#h-suiv').addEventListener('click',()=>montrer(i+1));
+ $('#histoire').addEventListener('keydown',e=>{if(e.key==='ArrowRight')montrer(i+1);if(e.key==='ArrowLeft')montrer(i-1)});
+ [cadre,recit,ong].forEach(el=>{el.addEventListener('pointerenter',()=>pause=true);el.addEventListener('pointerleave',()=>{pause=false;t0=performance.now()-(+tabs[i].querySelector('i').style.width.replace('%','')||0)/100*DUREE})});
+ new IntersectionObserver(e=>{visible=e[0].isIntersecting;if(visible)t0=performance.now()},{threshold:.35}).observe($('#histoire'));
+ montrer(0);
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const boucle=now=>{if(visible&&!pause&&!document.hidden){const q=(now-t0)/DUREE;tabs[i].querySelector('i').style.width=Math.min(100,q*100)+'%';if(q>=1)montrer(i+1)}else if(!visible||document.hidden){t0=now-(parseFloat(tabs[i].querySelector('i').style.width)||0)/100*DUREE}requestAnimationFrame(boucle)};requestAnimationFrame(boucle)}
+}
+$('#citation').textContent=S.citation;
+$('#membres').innerHTML=S.bureau.map((m,i)=>`<article class="mb rv" data-d="${i%3}"><div class="mono">${initiales(m[0])}</div><div><small>${m[1]}</small><h3>${m[0]}</h3><p>${m[2]}</p></div></article>`).join('');
+const cp=S.presse.map((p,i)=>`<button type="button" style="--r:${[-4,3,-2,5,-3,2,-5,4][i]}deg" data-src="../assets/img/${p[0]}.webp" aria-label="Agrandir : ${p[1]}"><img src="../assets/img/${p[0]}.webp" alt="${p[1]}" loading="lazy"></button>`).join('');
+$('#coupures').innerHTML=cp+cp;
+$('#parts').innerHTML=S.partenaires.map(p=>`<li>${p}</li>`).join('');
+const C=S.contact;
+const coord=[[ 'tel',C.tel.join(' · ')],['mail',C.mail],['lieu',C.adresse]];
+$('#coord').innerHTML=coord.map(([i,t])=>`<li>${ico(i)}<span><b style="display:block">${{tel:'Téléphone',mail:'E-mail',lieu:'Adresse'}[i]}</b>${t}</span></li>`).join('');
+$('#f-coord').innerHTML=coord.map(([,t])=>`<li>${t}</li>`).join('');
+
+// Montants MoMo
+const mt=[1000,2000,5000,10000,20000,50000,100000,'Autre'];
+$('#montants').innerHTML=mt.map(m=>`<button type="button" aria-pressed="false" data-m="${m}">${typeof m==='number'?m.toLocaleString('fr-FR'):m}</button>`).join('');
+$('#montants').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  $('#montants').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const code=`*880*41*192672*${b.dataset.m==='Autre'?'montant':b.dataset.m}#`;$('#ussd').textContent=code;$('#copier').dataset.copie=code;});
+
+// Visionneuse presse
+const lb=$('#lb');
+$('#coupures').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#lb-img').src=b.dataset.src;$('#lb-img').alt=b.querySelector('img').alt;lb.showModal();});
+$('#lb-x').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+
+rebours('.rebours');
+
+// Effets liés au défilement
+const reduit=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const act=$('#actions'),rail=$('#rail'),barre=$('#barre'),citImg=$('#cit-img');
+let tic=false;
+const scroll=()=>{tic=false;const vh=innerHeight;
+  // manifeste
+  const r=manif.getBoundingClientRect(),p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));
+  const k=Math.round(p*spans.length);spans.forEach((s,i)=>s.classList.toggle('lu',i<k));
+  // rail horizontal
+  if(innerWidth>900){const a=act.getBoundingClientRect(),tot=act.offsetHeight-vh,q=Math.min(1,Math.max(0,-a.top/tot));
+    const max=rail.scrollWidth-innerWidth+40;rail.style.transform=`translateX(${-q*max}px)`;barre.style.width=q*100+'%';}
+  // parallaxe citation
+  const c=citImg.parentElement.getBoundingClientRect();citImg.style.transform=`translateY(${(c.top/vh)*-12}%)`;
+};
+if(reduit){spans.forEach(s=>s.classList.add('lu'));}
+else{addEventListener('scroll',()=>{if(!tic){tic=true;requestAnimationFrame(scroll)}},{passive:true});addEventListener('resize',scroll);scroll();}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SELOME · Lumière</title>
+<meta name="description" content="ONG SELOME : depuis 2019, au Bénin, éducation, protection et joie pour les enfants vulnérables.">
+<link rel="icon" href="../assets/logo/selome-symbole.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+:root{--titre:"Geist",system-ui,sans-serif;--fond:#e7f0e8;--cadre:#a9c9b0;--lime:#c6e86b}
+body{background:var(--cadre);color:var(--encre);font:16.5px/1.6 "Geist",system-ui,sans-serif;padding:clamp(0px,2.2vw,30px)}
+.page{background:var(--fond);border-radius:clamp(0px,2vw,28px);overflow:hidden}
+h1,h2,h3{font-family:var(--titre);letter-spacing:-.045em;line-height:1.02;margin:0;font-weight:600}
+h2{font-size:clamp(34px,4.6vw,62px)}
+.badge{display:inline-block;background:var(--lime);color:var(--foret);font-weight:600;font-size:13.5px;padding:5px 12px;border-radius:8px;border:1px solid #9cc24a;transform:rotate(-2deg)}
+.pill{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:5px 6px 5px 22px;border-radius:99px;font-weight:600;text-decoration:none;transition:transform .35s var(--ease)}
+.pill:hover{transform:translateY(-2px)}
+.pill i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;transition:transform .35s var(--ease)}
+.pill:hover i{transform:rotate(-45deg)}
+.pill .ic{width:18px;height:18px}
+.pill.vert{background:var(--vert);color:#fff}.pill.vert i{background:var(--soleil);color:var(--foret)}
+.pill.blanc{background:#fff;color:var(--encre)}.pill.blanc i{background:var(--vert);color:#fff}
+.pill.rouge{background:var(--rouge);color:#fff}.pill.rouge i{background:#fff;color:var(--rouge)}
+
+header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px clamp(18px,4vw,56px);border-bottom:1px solid #cfdfd2}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none}
+.brand img:first-child{height:42px}.brand img:last-child{height:20px}
+.nav-links{display:flex;gap:4px}
+.nav-links a{text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-radius:8px;transition:background .25s}
+.nav-links a:hover{background:#fff}
+.burger{color:var(--foret)}
+
+/* Héros centré */
+.hero{text-align:center;padding:clamp(50px,7vw,90px) 18px 0}
+.hero h1{font-size:clamp(46px,7.4vw,108px);margin:22px auto 22px;max-width:14ch}
+.sel{position:relative;display:inline-block;padding:0 .12em;margin:0 .04em}
+.sel .box{position:absolute;inset:.02em 0 -.04em;border:2px solid var(--vert);background:#3f9a5224;transform-origin:left;animation:selec .9s 1.5s var(--ease) both}
+.sel .box b{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--vert);border:2px solid var(--fond)}
+.sel .box b:nth-child(1){left:-7px;top:-7px}.sel .box b:nth-child(2){right:-7px;bottom:-7px}
+.sel .txt{position:relative;color:var(--foret)}
+@keyframes selec{from{transform:scaleX(0)}}
+.curseur{position:absolute;right:-1.3em;bottom:-.9em;display:flex;align-items:flex-start;gap:4px;animation:arrive 1.3s .4s var(--ease) both}
+.curseur svg{width:22px;color:var(--rouge)}
+.curseur span{font:600 13px var(--titre);letter-spacing:0;background:var(--rouge);color:#fff;padding:3px 8px;border-radius:6px 6px 6px 0;margin-top:14px}
+@keyframes arrive{from{opacity:0;transform:translate(120px,90px)}to{opacity:1;transform:none}}
+.hero p{max-width:46ch;margin:0 auto 28px;color:#3f4d44;font-size:18px}
+.hero .ctas{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.tri{margin:56px auto 0;max-width:1180px;padding:0 18px}
+.tri .cadre{background:var(--lime);border-radius:22px;padding:10px;display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:10px;box-shadow:10px 12px 0 var(--foret);transform:perspective(1200px) rotateX(18deg) scale(.92);transform-origin:top;transition:transform 1.2s var(--ease)}
+.tri .cadre.on{transform:none}
+.tri img{border-radius:14px;aspect-ratio:4/3.1;object-fit:cover;width:100%;height:100%;border:3px solid #fff}
+.soutiens{text-align:center;padding:60px 18px}
+.soutiens p{margin:0 0 18px;font-weight:500;color:#3f4d44}
+.soutiens ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px}
+.soutiens li{display:flex;align-items:center;gap:8px;font-weight:700;color:#2b3a30;letter-spacing:-.02em;font-size:17px}
+.soutiens li::before{content:"";width:18px;height:18px;border-radius:5px;background:var(--vert);transform:rotate(45deg) scale(.7)}
+
+/* Bloc histoire */
+.story{margin:0 clamp(12px,3vw,40px);background:var(--foret);color:#fff;border-radius:26px;padding:clamp(40px,6vw,80px) clamp(20px,5vw,64px)}
+.story .t{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start;margin-bottom:44px}
+.story .t p{color:#cfe3d4;margin:0 0 20px}
+.story .g{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:16px}
+.story .g>img{border-radius:18px;width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}
+.pile{background:var(--lime);border-radius:18px;padding:10px;display:grid;gap:10px}
+.pile div{background:#fff;color:var(--encre);border-radius:12px;display:grid;place-items:center;text-align:center;padding:16px 8px}
+.pile b{font:600 clamp(32px,3vw,42px)/1 var(--titre);letter-spacing:-.04em}
+.pile span{font-size:13.5px;color:#4b584f;margin-top:6px}
+
+/* Bento */
+.bento{padding:clamp(70px,9vw,120px) clamp(18px,4vw,56px)}
+.bento .t{text-align:center;margin-bottom:44px}
+.bento .t h2{margin-top:14px}
+.grille{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(220px,auto);gap:14px;max-width:1180px;margin:auto}
+.tuile{border-radius:22px;padding:26px;position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .5s var(--ease)}
+.tuile:hover{transform:translateY(-6px)}
+.tuile .ic{position:absolute;top:22px;left:22px;width:52px;height:52px;padding:12px;border-radius:14px;background:#fff;color:var(--vert)}
+.tuile h3{font-size:clamp(22px,2vw,28px)}
+.tuile p{margin:8px 0 0;font-size:15px;max-width:40ch}
+.tuile.img{color:#fff}
+.tuile.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1s var(--ease)}
+.tuile.img:hover img{transform:scale(1.06)}
+.tuile.img::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0b2a1ae0,transparent 65%)}
+.tuile.img p{color:#dce9df}
+.t1{grid-column:span 4;grid-row:span 2}.t2{grid-column:span 2;background:var(--soleil)}.t3{grid-column:span 2;background:#fff}
+.t4{grid-column:span 3;grid-row:span 1}.t5{grid-column:span 3;background:var(--rouge);color:#fff}
+.t5 .ic{color:var(--rouge)}.t5 p{color:#f6dcdd}
+
+/* Billet Noël */
+.billet{padding:0 clamp(18px,4vw,56px) clamp(70px,9vw,120px)}
+.ticket{max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) 300px;filter:drop-shadow(0 30px 40px #0f3b2433)}
+.ticket .a{background:var(--rouge);color:#fff;border-radius:24px 0 0 24px;padding:clamp(28px,4vw,52px);-webkit-mask:radial-gradient(circle at 100% 0,#0000 18px,#000 19px) top/100% 51% no-repeat,radial-gradient(circle at 100% 100%,#0000 18px,#000 19px) bottom/100% 51% no-repeat;mask:radial-gradient(circle at 100% 0,#0000 18px,#000 19px) top/100% 51% no-repeat,radial-gradient(circle at 100% 100%,#0000 18px,#000 19px) bottom/100% 51% no-repeat}
+.ticket .b{background:#fff;border-radius:0 24px 24px 0;padding:28px;border-left:3px dashed #e2c9cb;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:10px;-webkit-mask:radial-gradient(circle at 0 0,#0000 18px,#000 19px) top/100% 51% no-repeat,radial-gradient(circle at 0 100%,#0000 18px,#000 19px) bottom/100% 51% no-repeat;mask:radial-gradient(circle at 0 0,#0000 18px,#000 19px) top/100% 51% no-repeat,radial-gradient(circle at 0 100%,#0000 18px,#000 19px) bottom/100% 51% no-repeat}
+.ticket .a small{font-weight:600;color:var(--soleil)}
+.ticket h2{margin:10px 0 14px;font-size:clamp(32px,4vw,54px)}
+.ticket .a p{color:#f6dcdd;margin:0 0 22px;max-width:48ch}
+.cr{display:flex;gap:10px;flex-wrap:wrap}
+.cr div{background:#ffffff1a;border-radius:14px;padding:12px 16px;min-width:84px;text-align:center}
+.cr span{display:block;font:600 clamp(30px,3.4vw,44px)/1 var(--titre);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.cr em{font-style:normal;font-size:13px;opacity:.8}
+.ticket .b b{font:600 54px/1 var(--titre);letter-spacing:-.05em;color:var(--rouge)}
+.ticket .b span{color:#4b584f;font-size:14.5px}
+
+/* Don interactif */
+.don{margin:0 clamp(12px,3vw,40px);background:#fff;border-radius:26px;padding:clamp(40px,6vw,80px) clamp(20px,5vw,64px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center}
+.don p{color:#3f4d44}
+.curseur-don{margin:26px 0 8px}
+.curseur-don output{display:block;font:600 clamp(44px,6vw,80px)/1 var(--titre);letter-spacing:-.05em;color:var(--foret)}
+.curseur-don output small{font-size:.35em;letter-spacing:0;color:#4b584f}
+input[type=range]{width:100%;height:44px;accent-color:var(--vert);margin-top:10px}
+.code{background:var(--fond);border-radius:18px;padding:22px;display:grid;gap:14px}
+.code .l{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font:600 clamp(18px,2vw,26px)/1.2 ui-monospace,Consolas,monospace;color:var(--foret)}
+.code button{font:600 15px "Geist";min-height:44px;padding:0 18px;border-radius:99px;border:0;background:var(--vert);color:#fff}
+.code .q{display:flex;gap:14px;align-items:center;font-size:15px;color:#3f4d44}
+.code .q img{width:92px;border-radius:12px;background:#fff;padding:6px}
+
+/* Bureau + presse */
+.equipe{padding:clamp(70px,9vw,120px) clamp(18px,4vw,56px)}
+.equipe .t{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;max-width:1180px;margin:0 auto 40px}
+.membres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:1180px;margin:auto}
+.mb{background:#fff;border-radius:18px;padding:18px;display:flex;gap:14px;align-items:center;border:1px solid #d6e5d9}
+.mb .m{width:56px;height:56px;flex:none;border-radius:16px;background:var(--lime);display:grid;place-items:center;font:600 20px var(--titre);color:var(--foret)}
+.mb:nth-child(2n) .m{background:var(--vert);color:#fff}
+.mb b{display:block;line-height:1.25;font-size:15.5px}
+.mb small{color:var(--vert);font-weight:600}
+.kiosque{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:clamp(24px,4vw,60px);align-items:center;max-width:1180px;margin:56px auto 0;align-items:start}
+.titres{list-style:none;margin:0;padding:0;border-top:1px solid #cfdfd2}
+.titres button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;gap:14px;align-items:center;padding:16px 10px;border-bottom:1px solid #cfdfd2;border-radius:12px;transition:background .35s,padding .35s var(--ease)}
+.titres button:focus-visible{outline:2px solid var(--vert);outline-offset:-2px}
+.titres .n{font:600 14px var(--titre);color:#8ea594}
+.titres b{display:block;font:600 clamp(16px,1.35vw,19px)/1.3 var(--titre);letter-spacing:-.02em;color:#2c3a31;transition:color .3s}
+.titres small{display:block;margin-top:4px;font-size:13.5px;color:var(--vert);font-weight:600}
+.titres .go{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:transparent;color:var(--foret);transition:background .3s,transform .35s var(--ease)}
+.titres .go .ic{width:17px;height:17px}
+.titres button.on{background:#fff;padding-left:18px}
+.titres button.on b{color:var(--encre)}
+.titres button.on .n{color:var(--vert)}
+.titres button.on .go{background:var(--lime);transform:rotate(-45deg)}
+.une{position:sticky;top:30px;aspect-ratio:7/9;border-radius:20px;background:#d9e7dc;cursor:zoom-in;border:0;padding:0;display:block;width:100%}
+.une img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:16px;opacity:0;transform:translateY(16px) rotate(1.5deg) scale(.97);transition:opacity .55s var(--ease),transform .7s var(--ease);filter:drop-shadow(0 30px 40px #0f3b2455)}
+.une img.on{opacity:1;transform:none}
+.une .zoom{position:absolute;right:14px;bottom:14px;z-index:2;background:var(--encre);color:#fff;font-weight:600;font-size:13.5px;padding:8px 14px;border-radius:99px}
+.visio{border:0;padding:0;background:transparent;max-width:min(92vw,760px);max-height:92vh}
+.visio::backdrop{background:#0a2a19e6;backdrop-filter:blur(6px)}
+.visio img{display:block;max-width:100%;max-height:84vh;border-radius:12px;margin:auto}
+.visio p{color:#fff;text-align:center;margin:12px 0 0;font-size:15px}
+.visio button{position:fixed;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer}
+.eventail img{aspect-ratio:3/4;object-fit:cover;object-position:top;width:100%}
+
+/* Contact + pied */
+.contact{padding:0 clamp(18px,4vw,56px) clamp(70px,9vw,110px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:1240px;margin:auto}
+.contact a,.contact div{background:#fff;border-radius:18px;padding:24px;text-decoration:none;border:1px solid #d6e5d9}
+.contact .ic{width:44px;height:44px;padding:11px;border-radius:12px;background:var(--fond);color:var(--vert);margin-bottom:14px}
+.contact b{display:block;font-size:14px;color:#4b584f;font-weight:500}
+.contact span{font-weight:600;font-size:17px}
+.foot{background:var(--foret);color:#e6f0e8}
+
+@media(max-width:1060px){.grille{grid-template-columns:repeat(2,minmax(0,1fr))}.t1,.t2,.t3,.t4,.t5{grid-column:span 1;grid-row:span 1}.t1{grid-column:span 2;min-height:360px}.t5{grid-column:span 2}}
+@media(max-width:860px){.story .t,.don{grid-template-columns:minmax(0,1fr)}.story .g{grid-template-columns:minmax(0,1fr)}.pile{grid-template-columns:repeat(3,minmax(0,1fr))}.ticket{grid-template-columns:minmax(0,1fr)}.ticket .a{border-radius:24px 24px 0 0;-webkit-mask:none;mask:none}.ticket .b{border-radius:0 0 24px 24px;border-left:0;border-top:3px dashed #e2c9cb;-webkit-mask:none;mask:none}.membres,.contact{grid-template-columns:minmax(0,1fr)}.tri .cadre{grid-template-columns:1fr 1fr}.tri .cadre img:last-child{display:none}.kiosque{grid-template-columns:minmax(0,1fr)}.une{order:-1;max-width:340px;margin:auto;position:relative;top:0}.titres .go{display:none}.titres button{grid-template-columns:2.4em minmax(0,1fr)}}
+@media(max-width:560px){.grille{grid-template-columns:minmax(0,1fr)}.t1,.t5{grid-column:span 1}.pile{grid-template-columns:minmax(0,1fr)}.curseur{display:none}.brand img:last-child{display:none}}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <a class="brand" href="#" aria-label="SELOME, accueil"><img src="../assets/logo/selome-symbole.svg" alt=""><img src="../assets/logo/selome-nom.svg" alt="SELOME"></a>
+  <nav class="nav-links" id="nav" aria-label="Navigation principale"></nav>
+  <a class="pill vert nav-links" href="#contribuer" style="display:inline-flex">Contribuer <i class="ifl"></i></a>
+  <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" style="--burger-ink:#fff"><span></span><span></span></button>
+</header>
+<div class="drawer" id="drawer"></div>
+
+<section class="hero">
+  <span class="badge">Abomey-Calavi, Bénin · depuis 2019</span>
+  <h1>Chaque enfant mérite un <span class="sel"><span class="box"><b></b><b></b></span><span class="txt">avenir</span><span class="curseur" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 2l7 19 2.5-8L21 10z"/></svg><span>SELOME</span></span></span></h1>
+  <p>Depuis 2019, nous apportons joie, ressources et espoir aux enfants vulnérables du Bénin, avec une attention particulière pour l'éducation des jeunes filles.</p>
+  <div class="ctas"><a class="pill vert" href="#contribuer">Faire un don <i class="ifl"></i></a><a class="pill blanc" href="#histoire">Notre histoire <i class="ifl"></i></a></div>
+  <div class="tri"><div class="cadre" id="cadre">
+    <img src="../assets/img/remise-cadeau.webp" alt="Remise de cadeau lors d'une action SELOME">
+    <img src="../assets/img/noel-cadeaux.webp" alt="Enfants recevant leurs sacs de cadeaux">
+    <img src="../assets/img/intervenante.webp" alt="Une intervenante prend la parole lors de la Spéciale Noël">
+  </div></div>
+</section>
+
+<section class="soutiens"><p>Avec le soutien de nos partenaires</p><ul id="parts"></ul></section>
+
+<section class="story" id="histoire">
+  <div class="t">
+    <div><span class="badge">Selome</span><h2 style="margin-top:16px">Tout a commencé par une promesse.</h2></div>
+    <div><p>Créée en 2019 à Abomey-Calavi, SELOME est née d'une volonté simple : que chaque enfant puisse grandir dans la dignité, la sécurité et l'espoir. Distribution de jouets, éducation des filles, protection de l'enfance : nos actions se sont étoffées d'année en année, largement sur fonds propres.</p><a class="pill vert" href="#bureau">Rencontrer l'équipe <i class="ifl"></i></a></div>
+  </div>
+  <div class="g">
+    <img src="../assets/img/ceremonie-officiels.webp" alt="Membres de SELOME et officiels lors de la Spéciale Noël" loading="lazy">
+    <div class="pile" id="pile"></div>
+  </div>
+</section>
+
+<section class="bento" id="actions">
+  <div class="t"><span class="badge">Nos activités</span><h2>Ce que nous faisons</h2></div>
+  <div class="grille" id="grille"></div>
+</section>
+
+<section class="billet" id="noel">
+  <div class="ticket rv">
+    <div class="a">
+      <small>Spéciale Noël des Enfants · 8ᵉ édition</small>
+      <h2>Rendez-vous à La Cité des Anges</h2>
+      <p>Repas partagé, dons de vivres et de vêtements, jouets et animations pour les enfants de l'orphelinat, à Hêvié.</p>
+      <div class="cr rebours"><div><span data-u>00</span><em>jours</em></div><div><span data-u>00</span><em>heures</em></div><div><span data-u>00</span><em>min</em></div><div><span data-u>00</span><em>sec</em></div></div>
+    </div>
+    <div class="b"><span>Vendredi</span><b>25 déc.</b><span>12 h 00 · Hêvié</span><a class="pill rouge" href="#contribuer">Soutenir <i class="ifl"></i></a></div>
+  </div>
+</section>
+
+<section class="don" id="contribuer">
+  <div>
+    <span class="badge">Contribuer</span>
+    <h2 style="margin-top:16px">Chaque geste change une vie</h2>
+    <p>Un petit don, un grand don : tout compte. Les dons couvrent aujourd'hui environ 40 % des charges de nos actions ; chaque contribution nous permet d'aller plus loin.</p>
+    <div class="curseur-don"><label for="montant">Votre don</label><output id="out" for="montant">5 000 <small>F CFA</small></output><input type="range" id="montant" min="500" max="100000" step="500" value="5000"></div>
+  </div>
+  <div class="code">
+    <b>Composez ce code sur MTN Mobile Money</b>
+    <div class="l"><span id="ussd">*880*41*192672*5000#</span><button type="button" id="copier" data-copie="*880*41*192672*5000#">Copier</button></div>
+    <div class="q"><img src="../assets/img/qr-momo.png" alt="Code QR de don MoMo SELOME"><span>Ou scannez le code QR avec votre application MoMo. Carte bancaire et Moov Money : bientôt disponibles.</span></div>
+  </div>
+</section>
+
+<section class="equipe" id="bureau">
+  <div class="t"><div><span class="badge">Bureau exécutif</span><h2 style="margin-top:16px">Une équipe soudée</h2></div><p style="max-width:40ch;margin:0;color:#3f4d44">Animée par la conviction que chaque enfant mérite de grandir dans la dignité, l'amour et l'espoir.</p></div>
+  <div class="membres" id="membres"></div>
+  <div style="text-align:center;margin-top:90px" id="presse"><span class="badge">Articles</span><h2 style="margin-top:16px">La presse béninoise en parle</h2></div>
+  <div class="kiosque">
+    <ol class="titres" id="titres"></ol>
+    <button type="button" class="une" id="une" aria-label="Agrandir l'article"><span class="zoom">Agrandir</span></button>
+  </div>
+  <dialog class="visio" id="visio"><button type="button" id="visio-x" aria-label="Fermer">×</button><img id="visio-img" alt=""><p id="visio-cap"></p></dialog>
+</section>
+
+<section class="contact" id="contact"></section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div><img src="../assets/logo/selome-sombre.svg" alt="SELOME" style="width:140px;margin-bottom:14px"><p style="margin:0;opacity:.8;max-width:30ch">Célébrons l'enfance et l'espoir.</p></div>
+      <div><h4>Navigation</h4><ul id="f-nav"></ul></div>
+      <div><h4>Agir</h4><ul><li><a href="#contribuer">Faire un don</a></li><li><a href="#noel">Spéciale Noël 2026</a></li><li><a href="#contact">Devenir partenaire</a></li></ul></div>
+      <div><h4>Valeurs</h4><ul id="f-val"></ul></div>
+    </div>
+    <div class="bas"><span>© 2026 ONG SELOME · Abomey-Calavi, Bénin</span><span>Proposition de page d'accueil · Lumière</span></div>
+  </div>
+</footer>
+</div>
+<a class="retour" href="../index.html">← Toutes les propositions</a>
+
+<script src="../assets/data.js"></script>
+<script src="../assets/base.js"></script>
+<script>
+{
+const S=SELOME,C=S.contact,$=s=>document.querySelector(s);
+const nav=S.menu.map(([t,h])=>`<a href="${h}">${t}</a>`).join('');
+$('#nav').innerHTML=nav;$('#drawer').innerHTML=nav+`<a class="don" href="#contribuer">Contribuer</a>`;
+$('#f-nav').innerHTML=S.menu.map(([t,h])=>`<li><a href="${h}">${t}</a></li>`).join('');
+$('#f-val').innerHTML=S.valeurs.map(v=>`<li>${v}</li>`).join('');
+document.querySelectorAll('.ifl').forEach(e=>e.innerHTML=ico('fleche'));
+$('#parts').innerHTML=S.partenaires.map(p=>`<li>${p}</li>`).join('');
+$('#pile').innerHTML=S.chiffres.slice(1).map(c=>`<div><b data-n="${c.n}" data-s="${c.s}">0</b><span>${c.l}</span></div>`).join('');
+
+const d=S.domaines,cls=['t1 img','t2','t3','t4 img','t5'];
+$('#grille').innerHTML=d.map((x,i)=>`<article class="tuile ${cls[i]} rv" data-d="${i%3}">${cls[i].includes('img')?`<img src="../assets/img/${x.img}.webp" alt="" loading="lazy">`:''}${ico(x.ic)}<h3>${x.t}</h3><p>${x.d}</p></article>`).join('');
+
+$('#membres').innerHTML=S.bureau.map((m,i)=>`<div class="mb rv" data-d="${i%3}"><span class="m">${initiales(m[0])}</span><div><small>${m[1]}</small><b>${m[0]}</b></div></div>`).join('');
+// Kiosque de presse
+{const P=S.presse,une=$('#une'),lst=$('#titres');let cur=0;
+ lst.innerHTML=P.map((p,i)=>`<li><button type="button" data-i="${i}"><span class="n">${String(i+1).padStart(2,'0')}</span><span><b>${p[1]}</b><small>${p[2]} · ${p[3]}</small></span><span class="go">${ico('fleche')}</span></button></li>`).join('');
+ une.insertAdjacentHTML('afterbegin',P.map((p,i)=>`<img src="../assets/img/${p[0]}.webp" alt="${p[2]} : ${p[1]}" loading="lazy">`).join(''));
+ const imgs=[...une.querySelectorAll('img')],btns=[...lst.querySelectorAll('button')];
+ const choisir=i=>{cur=i;imgs.forEach((m,j)=>m.classList.toggle('on',j===i));btns.forEach((b,j)=>{b.classList.toggle('on',j===i);b.setAttribute('aria-pressed',j===i)})};
+ const visio=$('#visio'),ouvrir=i=>{const p=P[i];$('#visio-img').src=`../assets/img/${p[0]}.webp`;$('#visio-img').alt=p[1];$('#visio-cap').textContent=`${p[2]} · ${p[3]}`;visio.showModal()};
+ btns.forEach((b,i)=>{b.addEventListener('mouseenter',()=>choisir(i));b.addEventListener('focus',()=>choisir(i));b.addEventListener('click',()=>{choisir(i);if(matchMedia('(max-width:900px)').matches||b.dataset.vu)ouvrir(i);b.dataset.vu=1})});
+ une.addEventListener('click',()=>ouvrir(cur));
+ $('#visio-x').addEventListener('click',()=>visio.close());visio.addEventListener('click',e=>{if(e.target===visio)visio.close()});
+ choisir(0);}
+$('#contact').innerHTML=[['tel','Téléphone',C.tel.join(' · ')],['mail','E-mail',C.mail],['lieu','Adresse',C.adresse]].map(([i,b,t])=>`<div class="rv">${ico(i)}<b>${b}</b><span>${t}</span></div>`).join('');
+
+// Curseur de don
+const r=$('#montant'),out=$('#out'),us=$('#ussd'),cp=$('#copier');
+const maj=()=>{const v=+r.value;out.innerHTML=`${v.toLocaleString('fr-FR')} <small>F CFA</small>`;const c=`*880*41*192672*${v}#`;us.textContent=c;cp.dataset.copie=c;r.style.setProperty('--p',(v-500)/(99500)*100+'%')};
+r.addEventListener('input',maj);maj();
+
+// Triptyque qui se redresse
+const cadre=$('#cadre');new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){cadre.classList.add('on');o.disconnect()}},{threshold:.25}).observe(cadre);
+
+rebours('.rebours');
+}
+</script>
+</body>
+</html>

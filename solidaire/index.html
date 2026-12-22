@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SELOME · Solidaire</title>
+<meta name="description" content="ONG SELOME : depuis 2019, au Bénin, éducation, protection et joie pour les enfants vulnérables.">
+<link rel="icon" href="../assets/logo/selome-symbole.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+:root{--titre:"Fraunces",Georgia,serif}
+body{background:#fff;color:var(--encre);font:16.5px/1.65 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:var(--titre);font-weight:400;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(36px,4.6vw,60px)}
+.tag{display:inline-block;font-weight:700;font-size:13.5px;color:var(--vert);border-bottom:2px solid var(--soleil);padding-bottom:2px;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:99px;font-weight:700;font-size:15.5px;text-decoration:none;border:2px solid transparent;transition:.35s var(--ease)}
+.btn .ic{width:18px;height:18px}
+.btn.rouge{background:var(--rouge);color:#fff}.btn.rouge:hover{background:#86262d}
+.btn.foret{background:var(--foret);color:#fff}.btn.foret:hover{background:var(--vert)}
+.btn.contour{border-color:currentColor;color:inherit}.btn.contour:hover{background:#ffffff1a}
+.btn.contour.sombre:hover{background:var(--sauge)}
+
+/* Barre utilitaire + en-tête */
+.util{background:var(--soleil);font-size:14px;font-weight:500}
+.util .wrap{display:flex;justify-content:space-between;gap:16px;padding-block:8px;flex-wrap:wrap}
+.util span{display:inline-flex;align-items:center;gap:6px;margin-right:18px}
+.util .ic{width:16px;height:16px}
+header.top{position:sticky;top:0;z-index:50;background:#fffffff2;backdrop-filter:blur(10px);border-bottom:1px solid #eef2ee;transition:box-shadow .3s}
+header.top.ombre{box-shadow:0 10px 30px -20px #0f3b2455}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand .s{height:48px}.brand .n{height:24px}
+.nav-links{display:flex;gap:2px}
+.nav-links a{padding:10px 14px;text-decoration:none;font-weight:500;border-radius:10px;position:relative}
+.nav-links a::after{content:"";position:absolute;left:14px;right:14px;bottom:6px;height:2px;background:var(--vert);transform:scaleX(0);transition:transform .35s var(--ease)}
+.nav-links a:hover::after,.nav-links a[aria-current]::after{transform:none}
+.nav-links a[aria-current]{color:var(--vert)}
+.burger{color:var(--foret)}
+
+/* Héros scindé */
+.hero{display:grid;grid-template-columns:42% 58%;min-height:620px;position:relative;overflow:hidden}
+.hero .g{background:var(--foret);color:#fff;padding:clamp(50px,8vw,110px) clamp(24px,4vw,64px) 140px max(4vw,18px);display:flex;flex-direction:column;justify-content:center}
+.hero .tag{color:#cfe3d4;border-color:var(--soleil)}
+.hero h1{font-size:clamp(46px,5.6vw,84px);font-weight:300}
+.hero h1 em{font-style:normal;position:relative;white-space:nowrap}
+.hero h1 svg.trait{position:absolute;left:-2%;bottom:-.12em;width:104%;height:.32em;overflow:visible}
+.hero h1 svg.trait path{stroke:var(--soleil);stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:400;animation:trace 1.4s .6s var(--ease) both}
+@keyframes trace{from{stroke-dashoffset:400}to{stroke-dashoffset:0}}
+.etoile{position:absolute;width:30px;color:var(--soleil);animation:tourne 8s linear infinite}
+@keyframes tourne{to{transform:rotate(360deg)}}
+.hero p{color:#cfe3d4;max-width:40ch;margin:24px 0 32px;font-size:17.5px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .d{background:var(--soleil);position:relative;padding:clamp(30px,4vw,60px) max(4vw,18px) 140px clamp(24px,3vw,48px);display:flex;align-items:center}
+.hero .d .photo{position:relative;width:100%;aspect-ratio:4/3;border-radius:28px;overflow:hidden;margin-left:-14%;width:114%;box-shadow:0 40px 70px -35px #0f3b24aa}
+.hero .d .photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s var(--ease)}
+.hero .d .photo.on img{transform:none}
+.soleil-deco{position:absolute;right:3%;bottom:96px;width:120px;color:var(--rouge);animation:tourne 30s linear infinite}
+
+.trio{position:relative;z-index:3;margin-top:-100px}
+.trio .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.carte-p{position:relative;height:200px;border-radius:22px;overflow:hidden;color:#fff;text-decoration:none;isolation:isolate;box-shadow:0 26px 50px -30px #0008}
+.carte-p img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .9s var(--ease)}
+.carte-p:hover img{transform:scale(1.08)}
+.carte-p::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0b2a1ae6,transparent 70%)}
+.carte-p small{position:absolute;left:22px;bottom:58px;font-weight:700;font-size:12.5px;color:var(--soleil)}
+.carte-p b{position:absolute;left:22px;bottom:22px;font:400 24px/1.1 var(--titre)}
+.carte-p .ic{position:absolute;right:18px;bottom:18px;width:46px;height:46px;padding:12px;border-radius:50%;background:#fff;color:var(--foret);transition:transform .4s var(--ease)}
+.carte-p:hover .ic{transform:rotate(45deg)}
+
+.logos{padding:70px 0 30px;text-align:center}
+.logos ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:14px 44px}
+.logos li{font:600 19px var(--titre);color:#61706a;filter:grayscale(1);transition:color .3s}
+.logos li:hover{color:var(--vert)}
+
+/* Impact */
+.impact{padding:clamp(70px,9vw,120px) 0}
+.impact .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center}
+.duo{display:grid;grid-template-columns:1fr 1.1fr;gap:16px;align-items:start}
+.duo img{border-radius:22px;width:100%;object-fit:cover}
+.duo .a{aspect-ratio:4/3.2}
+.duo .b{aspect-ratio:3/4.1;grid-row:span 2}
+.duo blockquote{margin:0;background:#f3f6f3;border-radius:22px;padding:20px;font-size:15px;color:#3d4a41}
+.duo blockquote b{display:block;color:var(--encre);margin-top:10px;font-size:14px}
+.impact p{color:#4b584f;max-width:48ch}
+.prog{margin:22px 0 28px;display:grid;gap:18px;max-width:460px}
+.prog div{display:grid;grid-template-columns:1fr auto;gap:8px;font-weight:700}
+.prog span{grid-column:1/-1;height:8px;border-radius:8px;background:#e7eee8;overflow:hidden}
+.prog i{display:block;height:100%;width:0;border-radius:8px;background:var(--foret);transition:width 1.6s var(--ease)}
+.prog .on i{width:var(--w)}
+.prog div:nth-child(2) i{background:var(--soleil)}
+
+/* Domaines */
+.domaines{margin:0 max(2vw,10px);background:var(--foret);color:#fff;border-radius:34px;padding:clamp(60px,8vw,100px) 0;position:relative;overflow:hidden}
+.domaines .tete{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end;margin-bottom:56px}
+.domaines .tag{color:#cfe3d4}
+.domaines .tete p{color:#cfe3d4;margin:0}
+.cartes5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;align-items:start}
+.c5{background:#fff;color:var(--encre);border-radius:20px;padding:10px 10px 20px;text-align:center;transition:transform .5s var(--ease)}
+.c5:nth-child(even){margin-top:46px}
+.c5:hover{transform:translateY(-10px) rotate(-1deg)}
+.c5 img{border-radius:14px;aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.c5 .ic{width:44px;height:44px;padding:10px;border-radius:50%;background:var(--soleil);color:var(--foret);margin:-22px auto 8px;position:relative;border:3px solid #fff}
+.c5 h3{font-size:19px;line-height:1.2;margin:0 8px 8px}
+.c5 p{font-size:14px;color:#56635a;margin:0 8px;line-height:1.5}
+.vague{position:absolute;right:-30px;bottom:-30px;width:180px;color:var(--vert);opacity:.6}
+
+/* Campagne */
+.camp{padding:clamp(70px,9vw,120px) 0}
+.camp .tete{text-align:center;margin-bottom:44px}
+.une{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:0;border-radius:28px;overflow:hidden;border:1px solid #e5ece6;box-shadow:0 40px 80px -50px #0f3b2466}
+.une .af{background:#7d1f27;display:grid;place-items:center;padding:28px}
+.une .af img{border-radius:14px;max-height:520px;width:auto;box-shadow:0 30px 60px -30px #000}
+.une .tx{padding:clamp(28px,4vw,56px)}
+.pastille{display:inline-flex;gap:8px;align-items:center;background:#fbeaea;color:var(--rouge);font-weight:700;font-size:13.5px;padding:6px 12px;border-radius:99px}
+.une h3{font-size:clamp(30px,3.2vw,44px);margin:14px 0}
+.une p{color:#4b584f}
+.cpt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:24px 0}
+.cpt div{border-radius:16px;background:#f3f6f3;text-align:center;padding:14px 4px}
+.cpt span{display:block;font:600 clamp(30px,3.4vw,46px)/1 var(--titre);color:var(--foret);font-variant-numeric:tabular-nums}
+.cpt em{font-style:normal;font-size:13px;color:#56635a}
+.passees{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:22px}
+.pa{border-radius:22px;overflow:hidden;border:1px solid #e5ece6;background:#fff;transition:transform .5s var(--ease)}
+.pa:hover{transform:translateY(-6px)}
+.pa img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.pa div{padding:18px 20px}
+.pa small{color:var(--vert);font-weight:700}
+.pa h3{font-size:21px;margin:6px 0 4px}
+.pa p{margin:0;color:#56635a;font-size:14.5px}
+
+/* Chiffres sur photo */
+.bandeau{position:relative;padding:clamp(100px,14vw,190px) 0 0;color:#fff;isolation:isolate;text-align:center}
+.bandeau>img{position:absolute;inset:0;width:100%;height:calc(100% - 90px);object-fit:cover;z-index:-2}
+.bandeau::before{content:"";position:absolute;inset:0 0 90px;background:#0b2a1aa8;z-index:-1}
+.bandeau h2{max-width:18ch;margin:0 auto 28px}
+.stats{margin-top:70px;background:var(--foret);border-radius:28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:34px 10px}
+.stats div{padding:0 16px;border-left:1px solid #ffffff22}
+.stats div:first-child{border:0}
+.stats b{display:block;font:600 clamp(40px,4.6vw,66px)/1 var(--titre);color:var(--soleil)}
+.stats span{display:block;margin-top:8px;color:#cfe3d4;font-size:15px}
+
+/* Bureau */
+.bureau{padding:clamp(70px,9vw,120px) 0}
+.bureau .tete{text-align:center;margin-bottom:46px}
+.ronds{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;text-align:center}
+.rond .av{width:100%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:400 clamp(28px,3vw,40px) var(--titre);color:#fff;background:var(--vert);border:6px solid #fff;box-shadow:0 0 0 2px var(--soleil);margin-bottom:14px;transition:transform .5s var(--ease)}
+.rond:hover .av{transform:scale(1.05) rotate(-4deg)}
+.rond:nth-child(even) .av{background:var(--foret)}
+.rond:nth-child(3n) .av{background:var(--rouge)}
+.rond h3{font:700 15.5px/1.3 "DM Sans";margin:0 0 4px}
+.rond small{color:var(--vert);font-weight:700;font-size:13.5px}
+
+/* Presse */
+.presse{background:#f3f6f3;padding:clamp(70px,9vw,120px) 0}
+.presse .tete{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+.journaux{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.jr{background:#fff;border-radius:20px;overflow:hidden;text-decoration:none;transition:transform .5s var(--ease),box-shadow .5s}
+.jr:hover{transform:translateY(-6px);box-shadow:0 30px 50px -30px #0f3b2466}
+.jr img{aspect-ratio:4/3.3;object-fit:cover;object-position:top;width:100%}
+.jr p{margin:0;padding:16px 18px 20px;font:400 18px/1.25 var(--titre)}
+
+/* FAQ */
+.faq{padding:clamp(70px,9vw,120px) 0}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,80px)}
+.faq img{border-radius:26px;aspect-ratio:4/4.4;object-fit:cover;width:100%;margin-top:26px}
+details{border-bottom:1px solid #e3eae4;padding:6px 0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:64px;font:400 21px/1.3 var(--titre)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--sauge);color:var(--foret);font:500 22px "DM Sans";transition:transform .35s var(--ease),background .3s}
+details[open] summary::after{transform:rotate(45deg);background:var(--soleil)}
+details p{margin:0 0 18px;color:#4b584f;max-width:60ch}
+code{font-weight:700;color:var(--rouge)}
+
+/* Pied */
+.foot{background:var(--foret);color:#e6f0e8}
+.appel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center;padding-bottom:56px;margin-bottom:56px;border-bottom:1px solid #ffffff22}
+.appel h2{font-size:clamp(32px,3.6vw,50px)}
+.appel form{display:flex;gap:10px;flex-wrap:wrap}
+.appel input{flex:1 1 220px;min-height:54px;border-radius:99px;border:0;padding:0 22px;font:16px "DM Sans"}
+.appel .msg{flex-basis:100%;margin:0;color:var(--soleil);font-size:14px;min-height:1.2em}
+.foot .coord li{display:flex;gap:8px}
+
+@media(max-width:1060px){.hero{grid-template-columns:1fr}.hero .g{padding-bottom:60px}.hero .d{padding-bottom:130px}.hero .d .photo{margin-left:0;width:100%}.cartes5{grid-template-columns:repeat(3,minmax(0,1fr))}.c5:nth-child(even){margin-top:0}.ronds{grid-template-columns:repeat(3,minmax(0,1fr))}.journaux{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.impact .wrap,.faq .wrap,.une,.appel,.domaines .tete{grid-template-columns:minmax(0,1fr)}.trio .wrap,.passees{grid-template-columns:minmax(0,1fr)}.carte-p{height:170px}.stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}.stats div:nth-child(3){border:0}}
+@media(max-width:560px){.util .wrap>div:last-child{display:none}.cartes5{grid-template-columns:repeat(2,minmax(0,1fr))}.ronds{grid-template-columns:repeat(2,minmax(0,1fr))}.journaux{grid-template-columns:minmax(0,1fr)}.cpt{gap:6px}.brand .n{display:none}}
+</style>
+</head>
+<body>
+
+<div class="util"><div class="wrap"><div id="util"></div><div>Français · English</div></div></div>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="SELOME, accueil"><img class="s" src="../assets/logo/selome-symbole.svg" alt=""><img class="n" src="../assets/logo/selome-nom.svg" alt="SELOME"></a>
+    <nav class="nav-links" id="nav" aria-label="Navigation principale"></nav>
+    <a class="btn foret nav-links" href="#contribuer" style="display:inline-flex">Contribuer</a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" style="--burger-ink:#fff"><span></span><span></span></button>
+  </div>
+</header>
+<div class="drawer" id="drawer"></div>
+
+<section class="hero">
+  <div class="g">
+    <span class="tag rv">ONG béninoise · depuis 2019</span>
+    <h1 class="rv" data-d="1">Chaque enfant mérite un <em>avenir.<svg class="trait" viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M4 14 C50 4 120 2 196 10"/></svg></em></h1>
+    <p class="rv" data-d="2">Éducation des jeunes filles, protection de l'enfance et joie partagée : SELOME accompagne chaque année des centaines d'enfants vulnérables à Abomey-Calavi et alentour.</p>
+    <div class="ctas rv" data-d="3"><a class="btn rouge" href="#contribuer">Faire un don</a><a class="btn contour" href="#histoire">Notre histoire</a></div>
+  </div>
+  <div class="d">
+    <svg class="etoile" style="left:8%;top:12%" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+    <div class="photo" id="photo"><img src="../assets/img/noel-pere-noel.webp" alt="Enfants recevant leurs cadeaux à la Spéciale Noël de SELOME"></div>
+    <svg class="soleil-deco" viewBox="0 0 100 100" aria-hidden="true"><g stroke="currentColor" stroke-width="4" stroke-linecap="round" id="rayons"></g></svg>
+  </div>
+</section>
+
+<div class="trio"><div class="wrap" id="trio"></div></div>
+
+<section class="logos wrap"><span class="tag">Ils nous accompagnent</span><ul id="parts"></ul></section>
+
+<section class="impact" id="histoire">
+  <div class="wrap">
+    <div class="duo rv">
+      <img class="a" src="../assets/img/remise-cadeau.webp" alt="Remise d'un cadeau lors d'une action SELOME" loading="lazy">
+      <img class="b" src="../assets/img/intervenante.webp" alt="Une intervenante prend la parole lors de la Spéciale Noël" loading="lazy">
+      <blockquote id="cit"></blockquote>
+    </div>
+    <div class="rv" data-d="1">
+      <span class="tag">Selome</span>
+      <h2>Agir aujourd'hui pour transformer les vies de demain</h2>
+      <p>Créée en 2019, SELOME est née d'une volonté de contribuer au bien-être des enfants défavorisés et des populations vulnérables du Bénin. Nos actions sont largement réalisées sur fonds propres, avec une exigence : la transparence.</p>
+      <div class="prog" id="prog"><div style="--w:40%">Part des dons dans nos charges <em style="font-style:normal">40 %</em><span><i></i></span></div><div style="--w:60%">Part assumée par les membres <em style="font-style:normal">60 %</em><span><i></i></span></div></div>
+      <a class="btn contour sombre" href="#bureau">Rencontrer l'équipe</a>
+    </div>
+  </div>
+</section>
+
+<section class="domaines" id="actions">
+  <div class="wrap">
+    <div class="tete"><div><span class="tag">Nos activités</span><h2>Nos domaines d'intervention</h2></div><p>Cinq priorités, une même conviction : aucun enfant ne devrait être privé d'éducation, de protection et d'avenir en raison de ses conditions sociales.</p></div>
+    <div class="cartes5" id="cartes5"></div>
+  </div>
+  <svg class="vague" viewBox="0 0 100 60" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" aria-hidden="true"><path d="M5 15c15-10 25 10 40 0s25 10 40 0M5 35c15-10 25 10 40 0s25 10 40 0M5 55c15-10 25 10 40 0s25 10 40 0"/></svg>
+</section>
+
+<section class="camp wrap" id="noel">
+  <div class="tete"><span class="tag">Campagne en cours</span><h2>Spéciale Noël des Enfants</h2></div>
+  <article class="une rv">
+    <div class="af"><img src="../assets/img/affiche-noel-2026.webp" alt="Affiche de la 8ᵉ Spéciale Noël, 25 décembre 2026, orphelinat La Cité des Anges, Hêvié" loading="lazy"></div>
+    <div class="tx">
+      <span class="pastille">8ᵉ édition · 25 décembre 2026, 12 h</span>
+      <h3>Au chevet des enfants de La Cité des Anges</h3>
+      <p>Repas partagé, dons de vivres et de vêtements, jouets et animations pour les enfants de l'orphelinat, à Hêvié. Chaque contribution compte.</p>
+      <div class="cpt rebours"><div><span data-u>00</span><em>jours</em></div><div><span data-u>00</span><em>heures</em></div><div><span data-u>00</span><em>minutes</em></div><div><span data-u>00</span><em>secondes</em></div></div>
+      <a class="btn rouge" href="#contribuer">Soutenir cette édition</a>
+    </div>
+  </article>
+  <div class="passees" id="passees"></div>
+</section>
+
+<section class="bandeau">
+  <img src="../assets/img/distribution-exterieur.webp" alt="" loading="lazy">
+  <div class="wrap">
+    <h2 class="rv">Ensemble, construisons un avenir meilleur pour chaque enfant</h2>
+    <a class="btn rouge rv" href="#contribuer">Rejoindre le mouvement</a>
+    <div class="stats" id="stats"></div>
+  </div>
+</section>
+
+<section class="bureau wrap" id="bureau">
+  <div class="tete"><span class="tag">Bureau exécutif</span><h2>Les femmes et les hommes de SELOME</h2></div>
+  <div class="ronds" id="ronds"></div>
+</section>
+
+<section class="presse" id="presse">
+  <div class="wrap">
+    <div class="tete"><div><span class="tag">Articles</span><h2>La presse en parle</h2></div><a class="btn contour sombre" href="#presse">Tous les articles</a></div>
+    <div class="journaux" id="journaux"></div>
+  </div>
+</section>
+
+<section class="faq" id="contribuer">
+  <div class="wrap">
+    <div><span class="tag">Contribuer</span><h2>Vos questions sur le don</h2><img src="../assets/img/noel-cadeaux.webp" alt="Des enfants avec leurs sacs de cadeaux" loading="lazy"></div>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <div class="appel">
+      <h2>Recevez notre rapport d'activités 2024</h2>
+      <form aria-label="Recevoir le rapport"><input id="r-prenom" placeholder="Prénom" aria-label="Prénom" autocomplete="given-name"><input id="r-mail" type="email" placeholder="E-mail" aria-label="E-mail" required autocomplete="email"><button class="btn rouge" type="submit">Recevoir</button><p class="msg" role="status"></p></form>
+    </div>
+    <div class="cols">
+      <div><img src="../assets/logo/selome-sombre.svg" alt="SELOME" style="width:140px;margin-bottom:14px"><p style="margin:0;opacity:.8;max-width:30ch">Ensemble, offrons-leur la chance qu'ils méritent.</p></div>
+      <div><h4>Navigation</h4><ul id="f-nav"></ul></div>
+      <div><h4>Agir</h4><ul><li><a href="#contribuer">Faire un don</a></li><li><a href="#noel">Spéciale Noël 2026</a></li><li><a href="#contact">Devenir partenaire</a></li></ul></div>
+      <div><h4>Contact</h4><ul class="coord" id="f-coord"></ul></div>
+    </div>
+    <div class="bas"><span>© 2026 ONG SELOME · Abomey-Calavi, Bénin</span><span>Proposition de page d'accueil · Solidaire</span></div>
+  </div>
+</footer>
+
+<a class="retour" href="../index.html">← Toutes les propositions</a>
+
+<script src="../assets/data.js"></script>
+<script src="../assets/base.js"></script>
+<script>
+{
+const S=SELOME,C=S.contact,$=s=>document.querySelector(s);
+const nav=S.menu.map(([t,h],i)=>`<a href="${h}"${i?'':' aria-current="page"'}>${t}</a>`).join('');
+$('#nav').innerHTML=nav;
+$('#drawer').innerHTML=nav+`<a class="don" href="#contribuer">Contribuer</a>`;
+$('#f-nav').innerHTML=S.menu.map(([t,h])=>`<li><a href="${h}">${t}</a></li>`).join('');
+$('#util').innerHTML=`<span>${ico('tel')}${C.tel[0]}</span><span>${ico('mail')}${C.mail}</span>`;
+$('#f-coord').innerHTML=[['tel',C.tel.join(' / ')],['mail',C.mail],['lieu',C.adresse]].map(([i,t])=>`<li>${t}</li>`).join('');
+
+$('#rayons').innerHTML=Array.from({length:16},(_,i)=>{const a=i*Math.PI/8,r1=18,r2=i%2?40:48;return `<line x1="${50+r1*Math.cos(a)}" y1="${50+r1*Math.sin(a)}" x2="${50+r2*Math.cos(a)}" y2="${50+r2*Math.sin(a)}"/>`}).join('');
+setTimeout(()=>$('#photo').classList.add('on'),100);
+
+$('#trio').innerHTML=[['Qui sommes-nous','Notre histoire','remise-cadeau','#histoire'],['Bureau exécutif','Une équipe engagée','ceremonie-officiels','#bureau'],['Nos activités','Cinq façons d\'agir','distribution-exterieur','#actions']]
+ .map((c,i)=>`<a class="carte-p rv" data-d="${i}" href="${c[3]}"><img src="../assets/img/${c[2]}.webp" alt="" loading="lazy"><small>${c[0]}</small><b>${c[1]}</b>${ico('diag')}</a>`).join('');
+$('#parts').innerHTML=S.partenaires.map(p=>`<li>${p}</li>`).join('');
+$('#cit').innerHTML=`« ${S.citation} »<b>Feriol DOTOU GNONLONFOUN, président</b>`;
+
+const prog=$('#prog');new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){prog.querySelectorAll('div').forEach(d=>d.classList.add('on'));o.disconnect()}},{threshold:.5}).observe(prog);
+
+$('#cartes5').innerHTML=S.domaines.map((d,i)=>`<article class="c5 rv" data-d="${i%4}"><img src="../assets/img/${d.img}.webp" alt="" loading="lazy">${ico(d.ic)}<h3>${d.t}</h3><p>${d.d}</p></article>`).join('');
+
+$('#passees').innerHTML=[['affiche-noel-2023','2023 · Ouéga','5ᵉ édition','Cadeaux et repas pour les enfants de 0 à 5 ans.'],['affiche-noel-2024','2024 · Djadjo','6ᵉ édition','Plus de 200 enfants de l\'orphelinat Sainte Famille fêtés.'],['noel-cadeaux','2025 · Djadjo','7ᵉ édition','Vivres, vêtements, jouets et plus de 300 repas partagés.']]
+ .map((p,i)=>`<article class="pa rv" data-d="${i}"><img src="../assets/img/${p[0]}.webp" alt="" loading="lazy"><div><small>${p[1]}</small><h3>${p[2]}</h3><p>${p[3]}</p></div></article>`).join('');
+
+$('#stats').innerHTML=S.chiffres.map(c=>`<div><b data-n="${c.n}" data-s="${c.s}">0</b><span>${c.l}</span></div>`).join('');
+$('#ronds').innerHTML=S.bureau.map((m,i)=>`<div class="rond rv" data-d="${i%4}"><div class="av">${initiales(m[0])}</div><h3>${m[0]}</h3><small>${m[1]}</small></div>`).join('');
+$('#journaux').innerHTML=S.presse.slice(0,4).map((p,i)=>`<a class="jr rv" data-d="${i}" href="#presse"><img src="../assets/img/${p[0]}.webp" alt="" loading="lazy"><p>${p[1]}</p></a>`).join('');
+
+$('#faq').innerHTML=[
+ ['Comment faire un don ?',`Par MTN Mobile Money : composez <code>${C.momo}</code> en remplaçant « montant » par la somme de votre choix, ou scannez notre code QR. Le paiement par carte et Moov Money arrive bientôt.`],
+ ['À quoi sert mon don ?','Il finance directement les vivres, vêtements, jouets et repas des Spéciales Noël, ainsi que le soutien scolaire des jeunes filles. Les dons couvrent aujourd\'hui environ 40 % de nos charges.'],
+ ['Comment devenir partenaire ?',`Entreprises, institutions et ONG peuvent nous écrire à ${C.mail} ou appeler le ${C.tel[0]}. Nous construisons chaque action avec nos partenaires.`],
+ ['Puis-je participer à la Spéciale Noël ?','Oui : dons en nature (vivres, vêtements, jouets), bénévolat le jour J ou parrainage d\'une édition. Contactez-nous avant le 25 décembre.'],
+ ['Où se trouve SELOME ?',C.adresse+', Bénin.']
+].map((q,i)=>`<details${i?'':' open'}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+
+rebours('.rebours');
+const top=$('#top');addEventListener('scroll',()=>top.classList.toggle('ombre',scrollY>40),{passive:true});
+}
+</script>
+</body>
+</html>

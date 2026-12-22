@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SELOME · Récit</title>
+<meta name="description" content="ONG SELOME : depuis 2019, au Bénin, éducation, protection et joie pour les enfants vulnérables.">
+<meta name="claude:search" content="Maquette de page d'accueil éditoriale pour l'ONG SELOME, façon magazine : grand titre serif, sommaire des cinq domaines avec aperçu photo au survol, reportage de la Spéciale Noël 2025 avec inventaire qui se coche, onglets mission et vision, agenda de la 8ᵉ édition avec ajout au calendrier, revue de presse défilante et code de don Mobile Money.">
+<link rel="icon" href="../assets/logo/selome-symbole.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/base.css">
+<style>
+:root{--titre:"Newsreader",Georgia,serif;--papier:#f6f1e7;--papier-2:#efe7d8;--ligne:#d9cfbd;--encre:#17140f;--gris:#5b5348}
+body{background:var(--papier);color:var(--encre);font:17px/1.65 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:var(--titre);font-weight:500;letter-spacing:-.02em;line-height:1.02;margin:0}
+h2{font-size:clamp(38px,5vw,72px)}
+em{font-style:italic}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--rouge)}
+.kicker::before{content:"";width:22px;height:1.5px;background:currentColor}
+.filet{border:0;border-top:1px solid var(--ligne);margin:0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:99px;font-weight:600;text-decoration:none;border:1.5px solid transparent;transition:transform .35s var(--ease),background .3s,color .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn .ic{width:18px;height:18px;transition:transform .35s var(--ease)}
+.btn:hover .ic{transform:translateX(4px)}
+.btn.rouge{background:var(--rouge);color:#fff}
+.btn.rouge:hover{background:#8a2830}
+.btn.trait{border-color:var(--encre);color:var(--encre)}
+.btn.trait:hover{background:var(--encre);color:var(--papier)}
+
+/* En-tête */
+.bandeau{background:var(--foret);color:#dcebdf;font-size:13.5px}
+.bandeau .wrap{display:flex;justify-content:space-between;gap:16px;padding-block:9px}
+.bandeau a{text-decoration:none}
+.tete{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--papier) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--ligne);transition:box-shadow .4s}
+.tete.colle{box-shadow:0 10px 30px -22px #0005}
+.tete .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px;transition:height .4s var(--ease)}
+.tete.colle .wrap{height:64px}
+.marque{display:flex;align-items:center;text-decoration:none}
+.marque img{height:46px;transition:height .4s var(--ease)}
+.tete.colle .marque img{height:38px}
+.nav-links{display:flex;gap:clamp(16px,2.2vw,32px)}
+.nav-links a{text-decoration:none;font-weight:500;font-size:15.5px;position:relative;padding:6px 0}
+.nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--rouge);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.nav-links a:hover::after{transform:scaleX(1);transform-origin:left}
+.tete .droite{display:flex;align-items:center;gap:12px}
+.tete .btn{min-height:44px;padding:0 20px}
+.burger{color:var(--encre)}
+
+/* Une */
+.une{padding:clamp(40px,6vw,80px) 0 0}
+.une .g{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:clamp(28px,5vw,80px);align-items:end}
+.une h1{font-size:clamp(48px,min(6.2vw,11vh),100px);line-height:.95;letter-spacing:-.035em;margin:22px 0 26px}
+.une h1 em{color:var(--rouge)}
+.une h1 .l{display:block;overflow:hidden;padding-bottom:.06em}
+.une h1 .l span{display:block;animation:monte 1.1s var(--ease) both}
+.une h1 .l:nth-child(2) span{animation-delay:.12s}.une h1 .l:nth-child(3) span{animation-delay:.24s}
+@keyframes monte{from{transform:translateY(105%)}}
+.chapo{font:400 clamp(19px,1.6vw,23px)/1.5 var(--titre);color:#2f2a22;max-width:34ch;margin:0 0 30px}
+.une .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.signature{display:flex;gap:18px;flex-wrap:wrap;margin-top:34px;padding-top:18px;border-top:1px solid var(--ligne);font-size:14px;color:var(--gris)}
+.signature b{color:var(--encre);font-weight:600}
+.photo-une{margin:0}
+.photo-une .cadre{border-radius:6px;overflow:hidden;aspect-ratio:4/5;animation:devoile 1.4s .2s var(--ease) both}
+.photo-une img{width:100%;height:100%;object-fit:cover;animation:dezoom 2.2s .2s var(--ease) both}
+@keyframes devoile{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes dezoom{from{transform:scale(1.15)}}
+.photo-une figcaption{font-size:13.5px;color:var(--gris);margin-top:10px;display:flex;justify-content:space-between;gap:12px}
+.chiffres{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:clamp(50px,6vw,80px);border-block:1px solid var(--encre)}
+.chiffres div{padding:22px 18px;border-left:1px solid var(--ligne)}
+.chiffres div:first-child{border-left:0;padding-left:0}
+.chiffres b{display:block;font:500 clamp(38px,4vw,58px)/1 var(--titre);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.chiffres span{font-size:14px;color:var(--gris)}
+
+/* Sommaire */
+.sommaire{padding:clamp(90px,11vw,150px) 0}
+.sommaire .t{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.sommaire .t p{max-width:38ch;margin:0;color:var(--gris)}
+.lignes{list-style:none;margin:0;padding:0;border-top:1px solid var(--encre)}
+.lignes li{display:grid;grid-template-columns:5em minmax(0,1.2fr) minmax(0,1fr) 3em;gap:20px;align-items:center;padding:28px 0;border-bottom:1px solid var(--ligne);cursor:default;transition:padding .5s var(--ease),color .3s}
+.lignes .n{font:italic 400 22px var(--titre);color:var(--rouge)}
+.lignes h3{font-size:clamp(28px,3.2vw,46px);transition:transform .5s var(--ease)}
+.lignes p{margin:0;color:var(--gris);font-size:16px}
+.lignes .ic{width:30px;height:30px;color:var(--vert);justify-self:end}
+.lignes .mini{display:none}
+.lignes li:hover h3{transform:translateX(14px)}
+.lignes li:hover{color:var(--foret)}
+.apercu{position:fixed;left:0;top:0;width:300px;aspect-ratio:4/3;border-radius:6px;overflow:hidden;pointer-events:none;z-index:50;opacity:0;transform:translate(-50%,-50%) scale(.85) rotate(-3deg);transition:opacity .35s,transform .5s var(--ease);box-shadow:0 30px 60px -20px #0006}
+.apercu.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-3deg)}
+.apercu img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s}
+.apercu img.on{opacity:1}
+
+/* Reportage */
+.reportage{background:var(--papier-2);padding:clamp(90px,11vw,150px) 0;position:relative}
+.lecture{position:sticky;top:0;height:3px;z-index:55;margin-top:-3px}
+.lecture i{display:block;height:100%;width:0;background:var(--rouge)}
+.rep-tete{max-width:900px}
+.rep-tete h2{margin:20px 0 18px}
+.rep-tete .chapo{max-width:56ch}
+.rep-corps{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(30px,5vw,80px);margin-top:50px}
+.colonnes{columns:2;column-gap:44px;font-size:17.5px;color:#2a251e}
+.colonnes p{margin:0 0 16px}
+.colonnes p:first-child::first-letter{float:left;font:500 88px/.8 var(--titre);color:var(--rouge);padding:8px 10px 0 0}
+.exergue{column-span:all;margin:26px 0 30px;padding:26px 0;border-block:1px solid var(--encre);font:italic 400 clamp(26px,2.8vw,40px)/1.2 var(--titre);color:var(--foret)}
+.exergue cite{display:block;margin-top:12px;font:600 14px "Instrument Sans";color:var(--gris);font-style:normal}
+.inventaire{position:sticky;top:100px;align-self:start;background:var(--papier);border:1px solid var(--ligne);border-radius:8px;padding:24px}
+.inventaire h3{font-size:24px;margin-bottom:4px}
+.inventaire small{color:var(--gris)}
+.inventaire ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:2px}
+.inventaire li{display:flex;gap:12px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--ligne);color:#9b927f;transition:color .4s}
+.inventaire li .case{width:22px;height:22px;border-radius:6px;border:1.5px solid var(--ligne);display:grid;place-items:center;flex:none;transition:background .4s,border-color .4s}
+.inventaire li .case svg{width:14px;height:14px;stroke:#fff;stroke-width:3;fill:none;stroke-dasharray:20;stroke-dashoffset:20;transition:stroke-dashoffset .5s .1s var(--ease)}
+.inventaire li.ok{color:var(--encre)}
+.inventaire li.ok .case{background:var(--vert);border-color:var(--vert)}
+.inventaire li.ok .case svg{stroke-dashoffset:0}
+.planche{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px;margin-top:50px}
+.planche figure{margin:0}
+.planche .img{overflow:hidden;border-radius:6px;aspect-ratio:4/3}
+.planche figure:first-child .img{aspect-ratio:auto;height:100%}
+.planche figure:first-child{grid-row:span 2;display:flex;flex-direction:column}
+.planche figure:first-child .img{flex:1}
+.planche img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.planche figure:hover img{transform:scale(1.05)}
+.planche figcaption{font-size:13.5px;color:var(--gris);margin-top:8px}
+
+/* Mission */
+.mission{padding:clamp(90px,11vw,150px) 0}
+.mission .g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,90px)}
+.mission h2{margin-top:18px;font-size:clamp(36px,4vw,56px)}
+.ong{display:flex;gap:28px;border-bottom:1px solid var(--ligne);position:relative;margin-bottom:30px}
+.ong button{all:unset;cursor:pointer;padding:12px 0;font:500 clamp(20px,1.8vw,26px) var(--titre);color:#9b927f;transition:color .3s}
+.ong button[aria-selected="true"]{color:var(--encre)}
+.ong button:focus-visible{outline:2px solid var(--rouge);outline-offset:4px}
+.ong .souligne{position:absolute;bottom:-1px;height:2px;background:var(--rouge);transition:left .5s var(--ease),width .5s var(--ease)}
+.panneau{display:none;animation:apparait .6s var(--ease)}
+.panneau.on{display:block}
+@keyframes apparait{from{opacity:0;transform:translateY(12px)}}
+.panneau>p{font:400 clamp(24px,2.4vw,34px)/1.3 var(--titre);margin:0 0 24px;letter-spacing:-.01em}
+.panneau ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.panneau li{display:flex;gap:12px;color:#3a342b}
+.panneau li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--vert);margin-top:10px}
+.valeurs{display:flex;flex-wrap:wrap;gap:10px}
+.valeurs span{padding:10px 18px;border:1px solid var(--encre);border-radius:99px;font:500 20px var(--titre);transition:background .3s,color .3s}
+.valeurs span:hover{background:var(--foret);color:#fff;border-color:var(--foret)}
+.apport{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(60px,7vw,100px);border-top:1px solid var(--encre)}
+.apport div{padding:26px 26px 0 0;border-right:1px solid var(--ligne);margin-right:26px}
+.apport div:last-child{border-right:0;margin-right:0}
+.apport b{font:italic 400 18px var(--titre);color:var(--rouge)}
+.apport h3{font-size:30px;margin:8px 0 10px}
+.apport p{margin:0 0 10px;color:var(--gris)}
+
+/* Agenda */
+.agenda{margin:0 clamp(8px,1.4vw,18px);background:var(--rouge);color:#fff;border-radius:10px;padding:clamp(56px,7vw,100px) 0;overflow:hidden}
+.agenda .g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,5vw,80px);align-items:center}
+.agenda .kicker{color:var(--soleil)}
+.agenda h2{margin:18px 0}
+.agenda p{color:#f8dfe0;max-width:46ch}
+.rebours{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid #ffffff55;margin:30px 0}
+.rebours div{padding:18px 0;text-align:center;border-left:1px solid #ffffff33}
+.rebours div:first-child{border-left:0}
+.rebours span{display:block;font:500 clamp(40px,5vw,72px)/1 var(--titre);font-variant-numeric:tabular-nums}
+.rebours em{font-style:normal;font-size:13.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+.infos{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:28px;font-weight:600}
+.infos span{display:flex;gap:8px;align-items:center}
+.infos .ic{width:20px;height:20px;color:var(--soleil)}
+.agenda .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.agenda .btn.blanc{background:#fff;color:var(--rouge)}
+.agenda .btn.contour{border-color:#fff;color:#fff}
+.agenda .btn.contour:hover{background:#fff;color:var(--rouge)}
+.affiche{justify-self:center;width:min(380px,100%);border-radius:6px;box-shadow:0 40px 70px -30px #000a;transform:rotate(3deg);transition:transform .8s var(--ease)}
+.affiche:hover{transform:rotate(0) scale(1.02)}
+
+/* Demain */
+.demain{padding:clamp(90px,11vw,150px) 0}
+.demain .g{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,6vw,90px);align-items:center}
+.demain figure{margin:0;border-radius:6px;overflow:hidden;aspect-ratio:4/5;position:relative}
+.demain figure img{width:100%;height:115%;object-fit:cover;will-change:transform}
+.demain h2{margin:18px 0 22px}
+.demain h2 em{color:var(--vert)}
+.demain p{color:#3a342b;max-width:52ch}
+.etapes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.etapes div{border-top:2px solid var(--vert);padding-top:12px}
+.etapes b{font:500 22px var(--titre);display:block}
+.etapes span{font-size:15px;color:var(--gris)}
+
+/* Équipe */
+.equipe{background:var(--foret);color:#eef5ef;padding:clamp(90px,11vw,150px) 0}
+.equipe .kicker{color:var(--soleil)}
+.equipe .t{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:end;margin-bottom:46px}
+.equipe .t p{margin:0;color:#c3d8c8;max-width:46ch}
+.equipe h2{margin-top:18px}
+.membres{list-style:none;margin:0;padding:0;border-top:1px solid #ffffff40}
+.membres details{border-bottom:1px solid #ffffff26}
+.membres summary{list-style:none;display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,.8fr) 40px;gap:20px;align-items:center;padding:20px 0;cursor:pointer}
+.membres summary::-webkit-details-marker{display:none}
+.membres .m{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:500 22px var(--titre);background:#ffffff14;border:1px solid #ffffff33;transition:background .3s,color .3s}
+.membres summary:hover .m{background:var(--soleil);color:var(--foret)}
+.membres b{font:500 clamp(20px,2vw,28px)/1.15 var(--titre)}
+.membres small{color:var(--vert-clair);font-size:15px}
+.membres .plus{width:36px;height:36px;border-radius:50%;border:1px solid #ffffff40;display:grid;place-items:center;justify-self:end;transition:transform .4s var(--ease),background .3s}
+.membres .plus::before{content:"+";font-size:20px;line-height:1}
+.membres details[open] .plus{transform:rotate(45deg);background:var(--rouge);border-color:var(--rouge)}
+.membres .bio{padding:0 0 22px 84px;color:#c3d8c8;max-width:80ch}
+
+/* Presse */
+.presse{padding:clamp(90px,11vw,150px) 0 clamp(70px,8vw,110px)}
+.presse .t{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+.presse .ctrl{display:flex;gap:10px}
+.presse .ctrl button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--encre);background:transparent;display:grid;place-items:center;transition:background .3s,color .3s}
+.presse .ctrl button:hover{background:var(--encre);color:var(--papier)}
+.presse .ctrl .ic{width:20px;height:20px}
+.presse .ctrl button:first-child .ic{transform:rotate(180deg)}
+.bobine{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(4vw,18px,calc((100% - 1240px)/2 + 4vw)) 24px;scroll-padding-inline:max(4vw,18px,calc((100% - 1240px)/2 + 4vw));scrollbar-width:none;cursor:grab}
+.bobine::-webkit-scrollbar{display:none}
+.bobine.tire{cursor:grabbing;scroll-snap-type:none}
+.bobine.tire *{pointer-events:none}
+.coupure{flex:0 0 clamp(240px,24vw,320px);scroll-snap-align:start;margin:0;text-align:left;background:none;border:0;padding:0;color:inherit}
+.coupure .img{aspect-ratio:7/9;border-radius:4px;overflow:hidden;background:#fff;box-shadow:0 24px 40px -26px #0007;transition:transform .5s var(--ease)}
+.coupure:hover .img{transform:translateY(-6px) rotate(-1deg)}
+.coupure img{width:100%;height:100%;object-fit:cover;object-position:top}
+.coupure small{display:block;margin-top:14px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--rouge)}
+.coupure b{display:block;font:500 19px/1.3 var(--titre);margin-top:4px}
+.visio{border:0;padding:0;background:transparent;max-width:min(92vw,760px)}
+.visio::backdrop{background:#17140fe6}
+.visio img{max-height:84vh;margin:auto;border-radius:6px}
+.visio p{color:#fff;text-align:center;margin:12px 0 0;font-size:15px}
+.visio button{position:fixed;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:22px}
+
+/* Contribuer */
+.don{padding:0 0 clamp(90px,11vw,150px)}
+.don .boite{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--encre);border-radius:10px;overflow:hidden}
+.don .g{padding:clamp(28px,4vw,56px)}
+.don .g:first-child{border-right:1px solid var(--encre)}
+.don h2{margin:18px 0}
+.don p{color:#3a342b}
+.part{display:flex;align-items:center;gap:14px;margin-top:22px}
+.part .anneau{width:84px;height:84px;border-radius:50%;background:conic-gradient(var(--vert) 0 40%,var(--ligne) 40% 100%);display:grid;place-items:center;flex:none}
+.part .anneau span{width:62px;height:62px;border-radius:50%;background:var(--papier);display:grid;place-items:center;font:500 20px var(--titre)}
+.part p{margin:0;font-size:15.5px}
+.montants{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:8px 0 14px}
+.montants button{min-height:50px;border-radius:8px;border:1px solid var(--ligne);background:#fff;font-weight:600;transition:all .25s}
+.montants button[aria-pressed="true"]{background:var(--foret);color:#fff;border-color:var(--foret)}
+.libre{display:flex;align-items:center;gap:10px;border:1px solid var(--ligne);background:#fff;border-radius:8px;padding:0 14px;min-height:50px}
+.libre input{border:0;outline:0;flex:1;font:inherit;background:none;min-height:48px}
+.ussd{margin:16px 0;padding:18px;border-radius:8px;background:var(--encre);color:var(--papier);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.ussd code{font:600 clamp(18px,2vw,24px) ui-monospace,Consolas,monospace;letter-spacing:.02em}
+.ussd button{min-height:42px;padding:0 16px;border-radius:99px;border:0;background:var(--soleil);font-weight:700}
+.qr{display:flex;gap:16px;align-items:center;font-size:15px;color:var(--gris)}
+.qr img{width:96px;background:#fff;padding:6px;border-radius:8px;border:1px solid var(--ligne)}
+.bientot{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.bientot span{font-size:13.5px;padding:6px 12px;border-radius:99px;border:1px dashed var(--ligne);color:var(--gris)}
+
+/* Rapport + contact */
+.contact{background:var(--papier-2);padding:clamp(80px,10vw,130px) 0}
+.contact .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px)}
+.contact h2{font-size:clamp(34px,4vw,54px);margin:18px 0}
+.coord{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+.coord li{display:flex;gap:14px;align-items:center}
+.coord .ic{width:44px;height:44px;padding:11px;border-radius:50%;border:1px solid var(--ligne);color:var(--rouge);flex:none}
+form{display:grid;gap:12px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,textarea{font:16px "Instrument Sans";padding:14px 16px;border-radius:8px;border:1px solid var(--ligne);background:var(--papier);width:100%}
+input:focus,textarea:focus{outline:2px solid var(--foret);border-color:transparent}
+.msg{font-size:14.5px;color:var(--vert);min-height:1.2em;margin:0}
+.rapport{background:var(--foret);color:#fff;border-radius:10px;padding:clamp(26px,3vw,40px)}
+.rapport h3{font-size:clamp(26px,2.4vw,34px);margin:14px 0 8px}
+.rapport p{color:#c3d8c8;margin:0 0 20px}
+.rapport input{background:#ffffff12;border-color:#ffffff33;color:#fff}
+.rapport input::placeholder{color:#a9c2b0}
+.rapport .msg{color:var(--vert-clair)}
+.rapport .kicker{color:var(--soleil)}
+
+.foot{background:var(--encre);color:#e9e2d4}
+.foot .grand{font:500 clamp(60px,15vw,230px)/.85 var(--titre);letter-spacing:-.05em;margin:50px 0 0;color:#f6f1e7}
+.foot .grand em{color:var(--rouge-clair)}
+
+@media(max-width:1060px){.tete .btn.rouge{display:none}}
+@media(max-width:900px){
+  .une .g,.rep-corps,.mission .g,.agenda .g,.demain .g,.equipe .t,.don .boite,.contact .g{grid-template-columns:minmax(0,1fr)}
+  .photo-une .cadre{aspect-ratio:4/3}
+  .chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .chiffres div{border-left:0;padding-left:0;border-top:1px solid var(--ligne)}
+  .chiffres div:first-child{grid-column:span 2;border-top:0}
+  .lignes li{grid-template-columns:3em minmax(0,1fr);gap:10px 16px}
+  .lignes p{grid-column:2}.lignes .ic{display:none}
+  .lignes .mini{display:block;grid-column:2;border-radius:6px;overflow:hidden;aspect-ratio:16/9;margin-top:8px}
+  .lignes .mini img{width:100%;height:100%;object-fit:cover}
+  .apercu{display:none}
+  .colonnes{columns:1}
+  .inventaire{position:static}
+  .planche{grid-template-columns:1fr 1fr}.planche figure:first-child{grid-column:span 2;grid-row:auto}.planche figure:first-child .img{aspect-ratio:16/10}
+  .apport{grid-template-columns:minmax(0,1fr)}.apport div{border-right:0;margin-right:0;border-bottom:1px solid var(--ligne);padding-bottom:20px}
+  .demain figure{aspect-ratio:16/11}
+  .etapes{grid-template-columns:minmax(0,1fr)}
+  .membres summary{grid-template-columns:48px minmax(0,1fr) 36px;gap:14px}
+  .membres summary small{grid-column:2;grid-row:2;margin-top:-10px}
+  .membres .m{width:46px;height:46px;font-size:18px;grid-row:span 2}
+  .membres .plus{grid-row:span 2;grid-column:3}
+  .membres .bio{padding-left:62px}
+  .don .g:first-child{border-right:0;border-bottom:1px solid var(--encre)}
+}
+@media(max-width:560px){
+  .bandeau .tel{display:none}
+  .montants{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rebours span{font-size:38px}
+}
+</style>
+</head>
+<body>
+
+<div class="bandeau"><div class="wrap"><span>ONG béninoise pour l'enfance · Abomey-Calavi · depuis 2019</span><a class="tel" href="tel:+2290197796567">+229 01 97 79 65 67</a></div></div>
+
+<header class="tete" id="tete">
+  <div class="wrap">
+    <a class="marque" href="#haut" aria-label="SELOME, accueil"><img src="../assets/logo/selome-couleur.svg" alt="SELOME"></a>
+    <nav class="nav-links" id="nav" aria-label="Menu principal"></nav>
+    <div class="droite">
+      <a class="btn rouge" href="#contribuer">Contribuer</a>
+      <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Menu mobile"></nav>
+
+<main id="haut">
+<section class="une wrap">
+  <div class="g">
+    <div>
+      <span class="kicker">Célébrons l'enfance et l'espoir</span>
+      <h1><span class="l"><span>Chaque enfant</span></span><span class="l"><span>mérite un</span></span><span class="l"><span><em>avenir.</em></span></span></h1>
+      <p class="chapo">Au Bénin, trop d'enfants grandissent sans école, sans repas suffisants ni cadre protecteur. Depuis 2019, SELOME agit pour changer cela, avec une attention particulière pour les jeunes filles.</p>
+      <div class="ctas"><a class="btn rouge" href="#contribuer">Agir maintenant <span class="ifl"></span></a><a class="btn trait" href="#reportage">Lire le reportage</a></div>
+      <div class="signature"><span>Siège <b>Ouéga, Abomey-Calavi</b></span><span>Prochaine action <b>25 décembre 2026</b></span></div>
+    </div>
+    <figure class="photo-une">
+      <div class="cadre"><img src="../assets/img/noel-cadeaux.webp" alt="Des enfants tiennent leurs sacs de cadeaux lors de la Spéciale Noël de SELOME"></div>
+      <figcaption><span>Spéciale Noël des Enfants, orphelinat Sainte Famille, Djadjo</span><span>© SELOME</span></figcaption>
+    </figure>
+  </div>
+  <div class="chiffres" id="chiffres"></div>
+</section>
+
+<section class="sommaire wrap" id="actions">
+  <div class="t"><div><span class="kicker">Activités</span><h2 style="margin-top:18px">Ce que nous faisons</h2></div><p>Cinq domaines d'intervention, menés avec les familles, les orphelinats et les institutions locales.</p></div>
+  <ol class="lignes" id="lignes"></ol>
+  <div class="apercu" id="apercu" aria-hidden="true"></div>
+</section>
+
+<section class="reportage" id="reportage">
+  <div class="lecture" aria-hidden="true"><i id="lecture"></i></div>
+  <div class="wrap">
+    <div class="rep-tete">
+      <span class="kicker">Reportage · 25 décembre 2025</span>
+      <h2>Au chevet des enfants de l'orphelinat <em>Sainte Famille</em></h2>
+      <p class="chapo">7ᵉ édition de la Spéciale Noël des Enfants, à Djadjo, dans la commune d'Abomey-Calavi.</p>
+    </div>
+    <div class="rep-corps">
+      <div class="colonnes">
+        <p>C'est dans une atmosphère empreinte de ferveur, de solidarité et d'humanisme que s'est tenue la 7ᵉ édition de la Spéciale Noël des Enfants, au profit des pensionnaires de l'orphelinat Sainte Famille. À travers cette initiative, l'ONG SELOME confirme son engagement constant en faveur de la protection et de l'épanouissement de la petite enfance.</p>
+        <p>Riz, maïs, pâtes, huile d'arachide, savon liquide, jouets et un important lot de vêtements ont été remis aux enfants âgés de 0 à 5 ans. Pour le président, la joie des enfants demeure la première vision et la finalité de toutes les actions de l'organisation.</p>
+        <blockquote class="exergue">« La grandeur d'une société se mesure à l'attention qu'elle accorde à ses membres les plus vulnérables. »<cite>Feriol DOTOU GNONLONFOUN, président de l'ONG SELOME</cite></blockquote>
+        <p>Les activités de l'ONG sont essentiellement réalisées sur fonds propres : les dons reçus ne couvrent qu'environ 40 % des charges engagées. Un engagement personnel et collectif des membres, salué par Laurent FAGLA, surveillant de l'orphelinat, au nom des bénéficiaires.</p>
+        <p>Parrain de cette édition, Hugues Codo annonce une ambition plus large : réunir au moins deux orphelinats lors des prochaines initiatives. Chants, danses et animations ont rythmé la journée, avant le partage de plus de 300 plats.</p>
+      </div>
+      <aside class="inventaire" aria-label="Dons remis">
+        <h3>L'inventaire du jour</h3>
+        <small>Remis à l'orphelinat Sainte Famille</small>
+        <ul id="inventaire"></ul>
+      </aside>
+    </div>
+    <div class="planche">
+      <figure class="rv"><div class="img"><img src="../assets/img/distribution-exterieur.webp" alt="Les enfants rassemblés avec leurs cadeaux" loading="lazy"></div><figcaption>Les enfants et leurs sacs de cadeaux.</figcaption></figure>
+      <figure class="rv" data-d="1"><div class="img"><img src="../assets/img/remise-cadeau.webp" alt="Remise d'un cadeau à une responsable" loading="lazy"></div><figcaption>Remise officielle des dons.</figcaption></figure>
+      <figure class="rv" data-d="2"><div class="img"><img src="../assets/img/discours.webp" alt="Prise de parole lors de la cérémonie" loading="lazy"></div><figcaption>Prise de parole pendant la cérémonie.</figcaption></figure>
+      <figure class="rv" data-d="1"><div class="img"><img src="../assets/img/noel-pere-noel.webp" alt="Les enfants avec le Père Noël" loading="lazy"></div><figcaption>Le Père Noël au milieu des enfants.</figcaption></figure>
+      <figure class="rv" data-d="2"><div class="img"><img src="../assets/img/ceremonie-officiels.webp" alt="Officiels et membres de SELOME" loading="lazy"></div><figcaption>Officiels et membres de l'ONG.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="mission wrap" id="histoire">
+  <div class="g">
+    <div>
+      <span class="kicker">Selome</span>
+      <h2>Agir aujourd'hui pour transformer les vies de demain</h2>
+      <p style="color:var(--gris);max-width:40ch;margin-top:22px">Créée en 2019, SELOME est née d'une volonté de contribuer au bien-être des enfants défavorisés et des familles vulnérables au Bénin.</p>
+    </div>
+    <div>
+      <div class="ong" role="tablist" aria-label="Mission, vision et valeurs">
+        <button role="tab" aria-selected="true" aria-controls="p-mission" id="o-mission">Mission</button>
+        <button role="tab" aria-selected="false" aria-controls="p-vision" id="o-vision" tabindex="-1">Vision</button>
+        <button role="tab" aria-selected="false" aria-controls="p-valeurs" id="o-valeurs" tabindex="-1">Valeurs</button>
+        <span class="souligne" id="souligne"></span>
+      </div>
+      <div class="panneau on" role="tabpanel" id="p-mission" aria-labelledby="o-mission">
+        <p id="mission-txt"></p>
+        <ul><li>Favoriser l'accès à l'éducation des enfants défavorisés, en particulier des jeunes filles.</li><li>Protéger les enfants contre les abus, les violences et l'exploitation.</li><li>Apporter un soutien matériel, éducatif et social aux familles en difficulté.</li><li>Développer des partenariats et participer à la lutte contre la pauvreté et la faim.</li></ul>
+      </div>
+      <div class="panneau" role="tabpanel" id="p-vision" aria-labelledby="o-vision"><p id="vision-txt"></p><ul><li>Chaque enfant peut aller à l'école.</li><li>Chaque enfant vit dans un environnement protecteur.</li><li>Chaque enfant a sa chance de construire son avenir.</li></ul></div>
+      <div class="panneau" role="tabpanel" id="p-valeurs" aria-labelledby="o-valeurs"><p>Cinq valeurs guident chacune de nos actions.</p><div class="valeurs" id="valeurs"></div></div>
+    </div>
+  </div>
+  <div class="apport" id="apport"></div>
+</section>
+
+<section class="agenda" id="noel">
+  <div class="wrap g">
+    <div>
+      <span class="kicker">À l'agenda</span>
+      <h2>8ᵉ Spéciale Noël des Enfants</h2>
+      <p>Repas partagé, vivres, vêtements, jouets et animations pour les enfants de l'orphelinat La Cité des Anges, à Hêvié.</p>
+      <div class="rebours" aria-label="Compte à rebours avant la 8ᵉ édition"><div><span data-u>00</span><em>jours</em></div><div><span data-u>00</span><em>heures</em></div><div><span data-u>00</span><em>min</em></div><div><span data-u>00</span><em>sec</em></div></div>
+      <div class="infos" id="infos"></div>
+      <div class="ctas"><a class="btn blanc" href="#contribuer">Soutenir cette édition</a><button class="btn contour" type="button" id="ics" style="background:none">Ajouter à mon agenda</button></div>
+    </div>
+    <img class="affiche rv" src="../assets/img/affiche-noel-2026.webp" alt="Affiche de la 8ᵉ Spéciale Noël des Enfants, 25 décembre 2026 à 12 h, orphelinat La Cité des Anges, Hêvié" loading="lazy">
+  </div>
+</section>
+
+<section class="demain wrap">
+  <div class="g">
+    <figure><img src="../assets/img/intervenante.webp" alt="Une intervenante prend la parole lors d'un événement SELOME" loading="lazy" id="demain-img"></figure>
+    <div>
+      <span class="kicker">Notre prochain cap</span>
+      <h2>Un centre d'insertion pour les <em>jeunes couturières</em></h2>
+      <p>Annoncé par le président lors de la 7ᵉ édition, ce projet offrira aux jeunes filles couturières un cadre de travail temporaire pour exercer leur métier, épargner et préparer l'ouverture de leur propre atelier.</p>
+      <div class="etapes"><div class="rv"><b>Exercer</b><span>un cadre et du matériel pour travailler</span></div><div class="rv" data-d="1"><b>Épargner</b><span>des revenus pour se constituer un capital</span></div><div class="rv" data-d="2"><b>S'installer</b><span>ouvrir son propre atelier, en autonomie</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="equipe" id="bureau">
+  <div class="wrap">
+    <div class="t"><div><span class="kicker">Bureau exécutif</span><h2>Une équipe engagée</h2></div><p>Animée par la conviction que chaque enfant mérite de grandir dans la dignité, l'amour et l'espoir. Ouvrez une fiche pour en savoir plus.</p></div>
+    <div class="membres" id="membres"></div>
+  </div>
+</section>
+
+<section class="presse" id="presse">
+  <div class="wrap t"><div><span class="kicker">Articles</span><h2 style="margin-top:18px">Revue de presse</h2></div><div class="ctrl"><button type="button" id="b-prec" aria-label="Articles précédents"></button><button type="button" id="b-suiv" aria-label="Articles suivants"></button></div></div>
+  <div class="bobine" id="bobine"></div>
+  <dialog class="visio" id="visio"><button type="button" id="visio-x" aria-label="Fermer">×</button><img id="visio-img" alt=""><p id="visio-cap"></p></dialog>
+</section>
+
+<section class="don wrap" id="contribuer">
+  <div class="boite">
+    <div class="g">
+      <span class="kicker">Contribuer</span>
+      <h2>Chaque geste change une vie</h2>
+      <p>Un petit don, un grand don : tout compte, et tout est précieux. Votre contribution va directement aux actions sur le terrain.</p>
+      <div class="part"><div class="anneau"><span>40 %</span></div><p>Aujourd'hui, les dons couvrent environ 40 % des charges. Le reste est financé sur fonds propres par les membres.</p></div>
+    </div>
+    <div class="g">
+      <label for="libre" style="margin-bottom:4px">Choisissez un montant</label>
+      <div class="montants" id="montants"></div>
+      <div class="libre"><input id="libre" type="number" min="100" step="100" inputmode="numeric" placeholder="Autre montant"><span>F CFA</span></div>
+      <div class="ussd"><code id="ussd"></code><button type="button" id="copier">Copier le code</button></div>
+      <div class="qr"><img src="../assets/img/qr-momo.png" alt="Code QR MTN Mobile Money de SELOME"><span>Composez le code avec MTN Mobile Money, ou scannez le QR code.</span></div>
+      <div class="bientot"><span>Carte bancaire · bientôt</span><span>Moov Money · bientôt</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap g">
+    <div>
+      <span class="kicker">Contact</span>
+      <h2>Écrivez-nous, devenez partenaire</h2>
+      <ul class="coord" id="coord"></ul>
+      <form style="margin-top:34px" aria-label="Formulaire de contact">
+        <label>Nom<input name="nom" autocomplete="name" required></label>
+        <label>E-mail<input name="mail" type="email" autocomplete="email" required></label>
+        <label>Message<textarea name="msg" rows="4" required></textarea></label>
+        <button class="btn rouge" type="submit" style="justify-self:start">Envoyer</button>
+        <p class="msg" role="status"></p>
+      </form>
+    </div>
+    <div>
+      <div class="rapport">
+        <span class="kicker">Transparence</span>
+        <h3>Recevez notre rapport d'activités 2024</h3>
+        <p>Laissez votre prénom et votre e-mail, nous vous l'envoyons.</p>
+        <form aria-label="Recevoir le rapport d'activités">
+          <input name="prenom" placeholder="Prénom" autocomplete="given-name" required aria-label="Prénom">
+          <input name="mail" type="email" placeholder="E-mail" autocomplete="email" required aria-label="E-mail">
+          <button class="btn rouge" type="submit" style="justify-self:start">Recevoir le rapport</button>
+          <p class="msg" role="status"></p>
+        </form>
+      </div>
+      <img src="../assets/img/partenaires.webp" alt="Nos partenaires : SELOME, Orphelinat Sainte Famille, Superbes Event, SOL la solution" loading="lazy" style="margin-top:22px;border-radius:8px;border:1px solid var(--ligne)">
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div><img src="../assets/logo/selome-sombre.svg" alt="SELOME" style="width:140px;margin-bottom:14px"><p style="margin:0;opacity:.75;max-width:30ch">Célébrons l'enfance et l'espoir, au Bénin, depuis 2019.</p></div>
+      <div><h4>Navigation</h4><ul id="f-nav"></ul></div>
+      <div><h4>Agir</h4><ul><li><a href="#contribuer">Faire un don</a></li><li><a href="#noel">Spéciale Noël 2026</a></li><li><a href="#contact">Devenir partenaire</a></li></ul></div>
+      <div><h4>Valeurs</h4><ul id="f-val"></ul></div>
+    </div>
+    <p class="grand" aria-hidden="true">Selome<em>.</em></p>
+    <div class="bas"><span>© 2026 ONG SELOME · Abomey-Calavi, Bénin</span><span>Proposition de page d'accueil · Récit</span></div>
+  </div>
+</footer>
+<a class="retour" href="../index.html">← Toutes les propositions</a>
+
+<script src="../assets/data.js"></script>
+<script src="../assets/base.js"></script>
+<script>
+{
+const S=SELOME,C=S.contact,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const reduit=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=S.menu.map(([t,h])=>`<a href="${h}">${t}</a>`).join('');
+$('#nav').innerHTML=nav;$('#drawer').innerHTML=nav+`<a class="don" href="#contribuer">Contribuer</a>`;
+$('#f-nav').innerHTML=S.menu.map(([t,h])=>`<li><a href="${h}">${t}</a></li>`).join('');
+$('#f-val').innerHTML=S.valeurs.map(v=>`<li>${v}</li>`).join('');
+$$('.ifl').forEach(e=>e.innerHTML=ico('fleche'));
+
+// En-tête qui se resserre
+const tete=$('#tete');addEventListener('scroll',()=>tete.classList.toggle('colle',scrollY>60),{passive:true});
+
+// Chiffres
+$('#chiffres').innerHTML=[...S.chiffres,{n:40,s:" %",l:"Part des charges couverte par les dons"}].map(c=>`<div><b data-n="${c.n}" data-s="${c.s}">0</b><span>${c.l}</span></div>`).join('');
+
+// Sommaire avec aperçu photo qui suit le curseur
+const ap=$('#apercu');
+$('#lignes').innerHTML=S.domaines.map((d,i)=>`<li class="rv" data-i="${i}"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${d.t}</h3><p>${d.d}</p>${ico(d.ic)}<div class="mini"><img src="../assets/img/${d.img}.webp" alt="" loading="lazy"></div></li>`).join('');
+ap.innerHTML=S.domaines.map(d=>`<img src="../assets/img/${d.img}.webp" alt="" loading="lazy">`).join('');
+const apImgs=[...ap.children];let ax=0,ay=0,cx=0,cy=0,suit=false;
+$$('#lignes li').forEach(li=>{li.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse')return;apImgs.forEach((m,j)=>m.classList.toggle('on',j==li.dataset.i));ap.classList.add('on');if(!suit){cx=ax=e.clientX;cy=ay=e.clientY}suit=true});
+  li.addEventListener('pointerleave',()=>ap.classList.remove('on'))});
+addEventListener('pointermove',e=>{ax=e.clientX;ay=e.clientY},{passive:true});
+(function bouge(){cx+=(ax-cx)*(reduit?1:.14);cy+=(ay-cy)*(reduit?1:.14);ap.style.left=cx+'px';ap.style.top=cy+'px';requestAnimationFrame(bouge)})();
+
+// Reportage : progression de lecture + inventaire qui se coche
+const coche='<svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>';
+$('#inventaire').innerHTML=S.noel2025.map(x=>`<li><span class="case">${coche}</span>${x}</li>`).join('');
+const rep=$('#reportage'),items=$$('#inventaire li'),barre=$('#lecture');
+const lire=()=>{const r=rep.getBoundingClientRect(),vh=innerHeight,p=Math.min(1,Math.max(0,(vh*.5-r.top)/(r.height-vh*.3)));barre.style.width=p*100+'%';
+  const k=Math.round(Math.min(1,p*1.6)*items.length);items.forEach((li,i)=>li.classList.toggle('ok',reduit||i<k))};
+addEventListener('scroll',lire,{passive:true});lire();
+
+// Parallaxe douce
+const dImg=$('#demain-img');
+if(!reduit)addEventListener('scroll',()=>{const r=dImg.parentElement.getBoundingClientRect();dImg.style.transform=`translateY(${(r.top/innerHeight)*-8}%)`},{passive:true});
+
+// Onglets mission / vision / valeurs
+$('#mission-txt').textContent=S.mission;$('#vision-txt').textContent=S.vision;
+$('#valeurs').innerHTML=S.valeurs.map(v=>`<span>${v}</span>`).join('');
+const tabs=$$('.ong [role=tab]'),soul=$('#souligne');
+const placer=t=>{soul.style.left=t.offsetLeft+'px';soul.style.width=t.offsetWidth+'px'};
+const activer=t=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$('#'+x.getAttribute('aria-controls')).classList.toggle('on',on)});placer(t)};
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>activer(t));t.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){const n=tabs[(i+d+tabs.length)%tabs.length];n.focus();activer(n)}})});
+document.fonts.ready.then(()=>placer(tabs[0]));addEventListener('resize',()=>placer(tabs.find(t=>t.getAttribute('aria-selected')==='true')));
+$('#apport').innerHTML=S.apport.map((a,i)=>`<div class="rv" data-d="${i}"><b>${['I','II','III'][i]}.</b><h3>${a[0]}</h3><p>${a[1]}</p></div>`).join('');
+
+// Agenda + fichier .ics
+$('#infos').innerHTML=[['cal','25 décembre 2026, 12 h'],['lieu',S.noel.lieu]].map(([i,t])=>`<span>${ico(i)}${t}</span>`).join('');
+rebours('.rebours');
+$('#ics').addEventListener('click',()=>{
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//ONG SELOME//FR','BEGIN:VEVENT','UID:noel-2026@ongselome.org','DTSTAMP:20261201T000000Z','DTSTART:20261225T110000Z','DTEND:20261225T150000Z','SUMMARY:8e Spéciale Noël des Enfants (ONG SELOME)','LOCATION:'+S.noel.lieu.replace(/,/g,'\\,'),'DESCRIPTION:Repas partagé\\, dons et animations pour les enfants.','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download='selome-noel-2026.ics';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)});
+
+// Équipe
+const bio={0:"Président de l'ONG, Feriol Charly DOTOU GNONLONFOUN porte des initiatives concrètes et durables pour l'accès à l'éducation, la santé et la protection des enfants en difficulté, en lien avec de nombreux partenaires."};
+$('#membres').innerHTML=S.bureau.map((m,i)=>`<details class="rv"><summary><span class="m">${initiales(m[0])}</span><b>${m[0]}</b><small>${m[1]}</small><span class="plus" aria-hidden="true"></span></summary><p class="bio">${bio[i]||m[2]}</p></details>`).join('');
+
+// Revue de presse : bobine à glisser + visionneuse
+const bob=$('#bobine');
+bob.innerHTML=S.presse.map((p,i)=>`<button type="button" class="coupure" data-i="${i}"><div class="img"><img src="../assets/img/${p[0]}.webp" alt="" loading="lazy" draggable="false"></div><small>${p[2]} · ${p[3]}</small><b>${p[1]}</b></button>`).join('');
+$('#b-prec').innerHTML=ico('fleche');$('#b-suiv').innerHTML=ico('fleche');
+const pas=()=>bob.querySelector('.coupure').offsetWidth+22;
+$('#b-prec').addEventListener('click',()=>bob.scrollBy({left:-pas(),behavior:'smooth'}));
+$('#b-suiv').addEventListener('click',()=>bob.scrollBy({left:pas(),behavior:'smooth'}));
+let tx=0,sl=0,bouge=false,appui=false;
+bob.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;appui=true;bouge=false;tx=e.clientX;sl=bob.scrollLeft});
+addEventListener('pointermove',e=>{if(!appui)return;const d=e.clientX-tx;if(Math.abs(d)>5){bouge=true;bob.classList.add('tire')}if(bouge)bob.scrollLeft=sl-d});
+addEventListener('pointerup',()=>{appui=false;setTimeout(()=>bob.classList.remove('tire'),0)});
+const visio=$('#visio');
+bob.addEventListener('click',e=>{const c=e.target.closest('.coupure');if(!c||bouge)return;const p=S.presse[c.dataset.i];$('#visio-img').src=`../assets/img/${p[0]}.webp`;$('#visio-img').alt=p[1];$('#visio-cap').textContent=`${p[2]} · ${p[3]}`;visio.showModal()});
+$('#visio-x').addEventListener('click',()=>visio.close());visio.addEventListener('click',e=>{if(e.target===visio)visio.close()});
+
+// Don MoMo
+const M=[1000,5000,10000,25000],us=$('#ussd'),cp=$('#copier'),lib=$('#libre');
+$('#montants').innerHTML=M.map((v,i)=>`<button type="button" data-v="${v}" aria-pressed="${i==1}">${v.toLocaleString('fr-FR')} F</button>`).join('');
+const fixe=v=>{const c=`*880*41*192672*${v}#`;us.textContent=c;cp.dataset.copie=c};
+$('#montants').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#montants button').forEach(x=>x.setAttribute('aria-pressed',x===b));lib.value='';fixe(b.dataset.v)});
+lib.addEventListener('input',()=>{const v=Math.max(0,Math.round(+lib.value||0));$$('#montants button').forEach(x=>x.setAttribute('aria-pressed',false));fixe(v||'montant')});
+fixe(5000);
+
+$('#coord').innerHTML=[['tel',C.tel.join(' · ')],['mail',C.mail],['lieu',C.adresse]].map(([i,t])=>`<li>${ico(i)}<span>${t}</span></li>`).join('');
+observerRv();observerCompteurs();
+}
+</script>
+</body>
+</html>
