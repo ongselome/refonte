@@ -1,5 +1,7 @@
-# SELOME : propositions de page d'accueil
+# Site de l'ONG SELOME
 
-Quatre propositions de page d'accueil pour le nouveau site de l'ONG SELOME (Abomey-Calavi, Bénin) : Plein cadre, Solidaire, Lumière et Récit.
+Refonte du site de l'ONG SELOME (Abomey-Calavi, Bénin) : maquette complète, page par page.
 
-Site statique (HTML, CSS, JavaScript natif), publié avec GitHub Pages : https://ongselome.github.io/refonte/
+En ligne : https://ongselome.github.io/refonte/
+
+Site statique (HTML, CSS, JavaScript natif), sans dépendance. Les formulaires sont des maquettes : ils seront reliés à la messagerie de l'ONG à la mise en ligne définitive.
