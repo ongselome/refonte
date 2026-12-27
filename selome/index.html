@@ -1,93 +1,559 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<title>À propos de l'ONG SELOME</title>
-<meta name="description" content="Notre histoire, notre mission, notre vision et nos valeurs : depuis 2019, SELOME accompagne les enfants vulnérables au Bénin.">
-<meta property="og:title" content="À propos de l&#x27;ONG SELOME"><meta property="og:description" content="Notre histoire, notre mission, notre vision et nos valeurs : depuis 2019, SELOME accompagne les enfants vulnérables au Bénin."><meta property="og:image" content="../assets/img/distribution-exterieur.webp"><meta property="og:locale" content="fr_BJ">
-<meta name="theme-color" content="#0f3b24">
-<link rel="icon" href="../assets/logo/selome-symbole.svg">
-<script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site.css">
+  <head>
+    <!-- Site de l'ONG SELOME. Styles : assets/site.css. Interactions : assets/site.js. Images : assets/img/.
+     L'en-tête, le menu et le pied sont répétés dans chaque page : une modification est à reporter partout. -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!-- À RETIRER le jour de la mise en ligne : cette ligne demande à Google de ne pas afficher le site. -->
+    <meta name="robots" content="noindex" />
+    <title>À propos de l'ONG SELOME</title>
+    <meta
+      name="description"
+      content="Notre histoire, notre mission, notre vision et nos valeurs : depuis 2019, SELOME accompagne les enfants vulnérables au Bénin."
+    />
+    <meta property="og:title" content="À propos de l&#x27;ONG SELOME" />
+    <meta
+      property="og:description"
+      content="Notre histoire, notre mission, notre vision et nos valeurs : depuis 2019, SELOME accompagne les enfants vulnérables au Bénin."
+    />
+    <meta property="og:image" content="../assets/img/distribution-exterieur.webp" />
+    <meta property="og:locale" content="fr_BJ" />
+    <meta name="theme-color" content="#0f3b24" />
+    <link rel="icon" href="../assets/logo/selome-symbole.svg" />
+    <!-- Signale que JavaScript est actif : sans lui, tout reste visible, sans animation. -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/site.css" />
+  </head>
+  <body class="p-selome">
+    <a class="saut" href="#contenu">Aller au contenu</a>
+    <!-- ========== EN-TÊTE : logo et menu (ordinateur) ========== -->
+    <header class="top">
+      <a class="brand" href="../" aria-label="SELOME, accueil"
+        ><span class="pastille"><img src="../assets/logo/selome-symbole.svg" alt="" /></span
+        ><img class="nom" src="../assets/logo/selome-nom-blanc.svg" alt=""
+      /></a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="../">Accueil</a><a href="../selome/" aria-current="page">Selome</a><a href="../activites/">Activités</a
+        ><a href="../bureau-executif/">Bureau exécutif</a><a href="../articles/">Articles</a><a href="../contact/">Contact</a
+        ><a class="btn rouge" href="../contribuer/">Contribuer</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Ouvrir le menu" aria-controls="menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+    <!-- ========== MENU MOBILE : ouvert par le bouton « burger » ========== -->
+    <nav class="drawer" id="menu" aria-label="Menu mobile" inert>
+      <div class="liens">
+        <a href="../">Accueil</a><a href="../selome/" aria-current="page">Selome</a><a href="../activites/">Activités</a
+        ><a href="../bureau-executif/">Bureau exécutif</a><a href="../articles/">Articles</a><a href="../contact/">Contact</a>
+      </div>
+      <div class="bas">
+        <a class="btn rouge" href="../contribuer/">Contribuer</a>
+        <p>
+          <a href="tel:+2290197796567"
+            ><svg
+              class="ic"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" /></svg
+            >+229 01 97 79 65 67</a
+          ><a href="mailto:contact@ongselome.org"
+            ><svg
+              class="ic"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="M3 7l9 6 9-6" /></svg
+            >contact@ongselome.org</a
+          >
+        </p>
+      </div>
+    </nav>
+    <main id="contenu">
+      <!-- ========== Un avenir meilleur pour chaque enfant ==========
+     Haut de page : titre, introduction et image. -->
+      <section class="panneau ph photo">
+        <img class="fondimg" src="../assets/img/distribution-exterieur.webp" alt="" style="object-position: 50% 40%" />
+        <div class="wrap duo">
+          <h1>
+            Un avenir meilleur pour
+            <span class="trait"
+              >chaque enfant<svg viewBox="0 0 200 18" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1 13C48 2 118 15 199 3C140 20 62 9 1 13Z" /></svg
+            ></span>
+          </h1>
+          <p class="chapo">
+            Depuis 2019, l'ONG SELOME contribue à améliorer les conditions de vie des enfants vulnérables et des familles en situation de
+            précarité au Bénin.
+          </p>
+        </div>
+      </section>
 
-</head>
-<body class="p-selome">
-<a class="saut" href="#contenu">Aller au contenu</a>
-<header class="top"><a class="brand" href="../" aria-label="SELOME, accueil"><span class="pastille"><img src="../assets/logo/selome-symbole.svg" alt=""></span><img class="nom" src="../assets/logo/selome-nom-blanc.svg" alt=""></a>
-<nav class="nav-links" aria-label="Navigation principale"><a href="../">Accueil</a><a href="../selome/" aria-current="page">Selome</a><a href="../activites/">Activités</a><a href="../bureau-executif/">Bureau exécutif</a><a href="../articles/">Articles</a><a href="../contact/">Contact</a><a class="btn rouge" href="../contribuer/">Contribuer</a></nav>
-<button class="burger" type="button" aria-label="Ouvrir le menu" aria-controls="menu" aria-expanded="false"><span></span><span></span></button></header>
-<nav class="drawer" id="menu" aria-label="Menu mobile" inert><div class="liens"><a href="../">Accueil</a><a href="../selome/" aria-current="page">Selome</a><a href="../activites/">Activités</a><a href="../bureau-executif/">Bureau exécutif</a><a href="../articles/">Articles</a><a href="../contact/">Contact</a></div><div class="bas"><a class="btn rouge" href="../contribuer/">Contribuer</a><p><a href="tel:+2290197796567"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+229 01 97 79 65 67</a><a href="mailto:contact@ongselome.org"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>contact@ongselome.org</a></p></div></nav>
-<main id="contenu">
-<section class="panneau ph photo">
-  <img class="fondimg" src="../assets/img/distribution-exterieur.webp" alt="" style="object-position:50% 40%">
-  <div class="wrap duo"><h1>Un avenir meilleur pour <span class="trait">chaque enfant<svg viewBox="0 0 200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M1 13C48 2 118 15 199 3C140 20 62 9 1 13Z"/></svg></span></h1><p class="chapo">Depuis 2019, l'ONG SELOME contribue à améliorer les conditions de vie des enfants vulnérables et des familles en situation de précarité au Bénin.</p></div>
-</section>
+      <!-- ========== Notre histoire ==========
+     L'histoire de l'ONG.
+     Lien direct : #histoire -->
+      <section class="sec wrap recit-l" id="histoire">
+        <div class="img">
+          <div class="cousu rv">
+            <svg class="fil-cadre" aria-hidden="true"><rect x="1" y="1" width="100%" height="100%" rx="44" /></svg
+            ><img src="../assets/img/intervenante.webp" alt="Intervenante au micro lors d'une Spéciale Noël" style="aspect-ratio: 4/5" />
+          </div>
+        </div>
+        <div class="txt">
+          <h2>Notre histoire</h2>
+          <p class="fort">
+            Créée en 2019, l'ONG SELOME est née d'une volonté : contribuer activement au bien-être des enfants défavorisés et des
+            populations vulnérables au Bénin.
+          </p>
+          <p>
+            Depuis ses débuts, elle s'investit dans des initiatives sociales et communautaires destinées à apporter du soutien, de la joie
+            et de nouvelles perspectives aux enfants qui en ont le plus besoin.
+          </p>
+          <p>
+            Au fil de ses engagements, elle a développé la distribution de jouets et de cadeaux pendant les fêtes, la promotion de
+            l'éducation des jeunes filles, la sensibilisation à la protection de l'enfance et la collaboration avec d'autres structures
+            engagées contre la pauvreté et la faim.
+          </p>
+          <p>
+            Aujourd'hui, son ambition reste la même : bâtir une société plus solidaire, où chaque enfant dispose de meilleures conditions
+            pour grandir et construire son avenir.
+          </p>
+          <ul class="dates">
+            <li><b>2019</b><span>Création de SELOME.</span></li>
+            <li><b>Octobre 2022</b><span>Lancement officiel, relaté par La Voix du Routier.</span></li>
+            <li><b>11 déc. 2025</b><span>Obtention du récépissé, qui consacre la reconnaissance juridique de l'ONG.</span></li>
+            <li><b>Demain</b><span>Un centre d'insertion professionnelle pour les jeunes couturières.</span></li>
+          </ul>
+        </div>
+      </section>
 
-<section class="sec wrap recit-l" id="histoire">
-  <div class="img"><div class="cousu rv"><svg class="fil-cadre" aria-hidden="true"><rect x="1" y="1" width="100%" height="100%" rx="44"/></svg><img src="../assets/img/intervenante.webp" alt="Intervenante au micro lors d'une Spéciale Noël" style="aspect-ratio:4/5"></div></div>
-  <div class="txt">
-    <h2>Notre histoire</h2>
-    <p class="fort">Créée en 2019, l'ONG SELOME est née d'une volonté : contribuer activement au bien-être des enfants défavorisés et des populations vulnérables au Bénin.</p>
-    <p>Depuis ses débuts, elle s'investit dans des initiatives sociales et communautaires destinées à apporter du soutien, de la joie et de nouvelles perspectives aux enfants qui en ont le plus besoin.</p>
-    <p>Au fil de ses engagements, elle a développé la distribution de jouets et de cadeaux pendant les fêtes, la promotion de l'éducation des jeunes filles, la sensibilisation à la protection de l'enfance et la collaboration avec d'autres structures engagées contre la pauvreté et la faim.</p>
-    <p>Aujourd'hui, son ambition reste la même : bâtir une société plus solidaire, où chaque enfant dispose de meilleures conditions pour grandir et construire son avenir.</p>
-    <ul class="dates">
-      <li><b>2019</b><span>Création de SELOME.</span></li>
-      <li><b>Octobre 2022</b><span>Lancement officiel, relaté par La Voix du Routier.</span></li>
-      <li><b>11 déc. 2025</b><span>Obtention du récépissé, qui consacre la reconnaissance juridique de l'ONG.</span></li>
-      <li><b>Demain</b><span>Un centre d'insertion professionnelle pour les jeunes couturières.</span></li>
-    </ul>
-  </div>
-</section>
+      <!-- ========== Agir aujourd'hui pour transformer les vies de demain ==========
+     La mission.
+     Lien direct : #mission -->
+      <section class="panneau mission" id="mission">
+        <div class="wrap">
+          <div class="tete">
+            <h2>Agir aujourd'hui pour transformer les vies de demain</h2>
+            <p>
+              Notre mission : promouvoir le développement intégral des enfants et améliorer les conditions de vie des personnes les plus
+              démunies.
+            </p>
+          </div>
+          <ul class="prios">
+            <li>
+              <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+                <path class="d" style="--i: 0" pathLength="1" d="M100 78C82 62 52 58 26 64V150C52 144 82 148 100 164" />
+                <path class="d" style="--i: 1" pathLength="1" d="M100 78C118 62 148 58 174 64V150C148 144 118 148 100 164" />
+                <path class="d" style="--i: 2" pathLength="1" d="M100 78V164" />
+                <path class="d" style="--i: 4" pathLength="1" d="M42 84C56 82 70 84 82 90" />
+                <path class="d" style="--i: 5" pathLength="1" d="M42 104C56 102 70 104 82 110" />
+                <path class="d" style="--i: 6" pathLength="1" d="M42 124C56 122 70 124 82 130" />
+                <path class="d" style="--i: 4" pathLength="1" d="M158 84C144 82 130 84 118 90" />
+                <path class="d" style="--i: 5" pathLength="1" d="M158 104C144 102 130 104 118 110" />
+                <g class="flotte">
+                  <g transform="translate(100 36) scale(1.1)">
+                    <path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+                  </g>
+                </g>
+              </svg>
+              <p>Favoriser l'accès à l'éducation, avec une attention particulière aux jeunes filles</p>
+            </li>
+            <li>
+              <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+                <path class="d" style="--i: 0" pathLength="1" d="M100 22L168 46V96C168 138 138 166 100 180C62 166 32 138 32 96V46Z" />
+                <path class="d" style="--i: 3" pathLength="1" d="M100 66m-15 0a15 15 0 1 0 30 0a15 15 0 1 0-30 0" />
+                <path class="d" style="--i: 4" pathLength="1" d="M72 144C72 112 82 96 100 96C118 96 128 112 128 144" />
+                <path class="d" style="--i: 5" pathLength="1" d="M78 112C66 106 60 98 56 86" />
+                <path class="d" style="--i: 5" pathLength="1" d="M122 112C134 106 140 98 144 86" />
+                <g transform="translate(100 122) scale(0.75)">
+                  <path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+                </g>
+              </svg>
+              <p>Protéger les enfants contre les abus, les violences et l'exploitation</p>
+            </li>
+            <li>
+              <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+                <path class="d" style="--i: 0" pathLength="1" d="M40 96H160V172H40Z" />
+                <path class="d r" style="--i: 2" pathLength="1" d="M100 96V172" />
+                <g class="flotte">
+                  <path class="d" style="--i: 1" pathLength="1" d="M30 72H170V96H30Z" />
+                  <path class="d r" style="--i: 2" pathLength="1" d="M100 72V96" />
+                  <path
+                    class="d r"
+                    style="--i: 3"
+                    pathLength="1"
+                    d="M100 72C92 44 58 36 58 54C58 70 84 72 100 72C116 72 142 70 142 54C142 36 108 44 100 72"
+                  />
+                </g>
+                <g class="flotte b">
+                  <g transform="translate(44 34) scale(0.6)">
+                    <path class="p" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+                  </g>
+                </g>
+                <g class="flotte c">
+                  <g transform="translate(154 24) scale(0.75)">
+                    <path class="p" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+                  </g>
+                </g>
+              </svg>
+              <p>Apporter un soutien matériel, éducatif et social aux familles en difficulté</p>
+            </li>
+            <li>
+              <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+                <path
+                  class="d"
+                  style="--i: 0"
+                  pathLength="1"
+                  d="M22 128C46 112 66 112 84 124C94 130 112 128 124 126C134 124 136 138 124 140L94 144"
+                />
+                <path
+                  class="d"
+                  style="--i: 2"
+                  pathLength="1"
+                  d="M124 134L160 112C172 104 182 116 172 126L128 162C116 172 104 174 90 172L52 166L22 172"
+                />
+                <g class="flotte">
+                  <path
+                    class="d r"
+                    style="--i: 3"
+                    pathLength="1"
+                    d="M100 100C72 80 62 66 62 48A20 20 0 0 1 100 38A20 20 0 0 1 138 48C138 66 128 80 100 100Z"
+                  />
+                </g>
+              </svg>
+              <p>Encourager la solidarité et la mobilisation communautaire</p>
+            </li>
+            <li>
+              <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+                <path class="d" style="--i: 0" pathLength="1" d="M100 100L46 50" />
+                <path class="d" style="--i: 1" pathLength="1" d="M100 100L156 54" />
+                <path class="d" style="--i: 2" pathLength="1" d="M100 100L42 146" />
+                <path class="d" style="--i: 3" pathLength="1" d="M100 100L154 150" />
+                <path class="d" style="--i: 1" pathLength="1" d="M46 34m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0" />
+                <path class="d" style="--i: 2" pathLength="1" d="M158 38m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0" />
+                <path class="d" style="--i: 3" pathLength="1" d="M38 160m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0" />
+                <path class="d" style="--i: 4" pathLength="1" d="M160 164m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0" />
+                <circle cx="100" cy="100" r="30" fill="var(--fondi,#fff)" stroke="none" />
+                <path class="d" style="--i: 0" pathLength="1" d="M100 100m-30 0a30 30 0 1 0 60 0a30 30 0 1 0-60 0" />
+                <g transform="translate(100 101) scale(1.05)">
+                  <path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+                </g>
+              </svg>
+              <p>Développer des partenariats avec les organisations qui partagent nos objectifs</p>
+            </li>
+            <li>
+              <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+                <path class="d" style="--i: 0" pathLength="1" d="M24 98H176C176 142 144 170 100 170C56 170 24 142 24 98Z" />
+                <path class="d" style="--i: 2" pathLength="1" d="M72 170H128V180H72Z" />
+                <path class="d" style="--i: 3" pathLength="1" d="M44 98C52 78 72 74 84 84C94 68 118 68 126 82C140 74 154 82 158 98" />
+                <g class="flotte"><path class="d r" style="--i: 4" pathLength="1" d="M76 56C68 46 84 40 76 28" /></g>
+                <g class="flotte b"><path class="d r" style="--i: 5" pathLength="1" d="M100 54C92 42 108 36 100 22" /></g>
+                <g class="flotte c"><path class="d r" style="--i: 6" pathLength="1" d="M124 56C116 46 132 40 124 28" /></g>
+              </svg>
+              <p>Participer à la lutte contre la pauvreté et la faim</p>
+            </li>
+          </ul>
+        </div>
+      </section>
 
-<section class="panneau mission" id="mission"><div class="wrap">
-  <div class="tete"><h2>Agir aujourd'hui pour transformer les vies de demain</h2><p>Notre mission : promouvoir le développement intégral des enfants et améliorer les conditions de vie des personnes les plus démunies.</p></div>
-  <ul class="prios"><li><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M100 78C82 62 52 58 26 64V150C52 144 82 148 100 164"/><path class="d " style="--i:1" pathLength="1" d="M100 78C118 62 148 58 174 64V150C148 144 118 148 100 164"/><path class="d " style="--i:2" pathLength="1" d="M100 78V164"/><path class="d " style="--i:4" pathLength="1" d="M42 84C56 82 70 84 82 90"/><path class="d " style="--i:5" pathLength="1" d="M42 104C56 102 70 104 82 110"/><path class="d " style="--i:6" pathLength="1" d="M42 124C56 122 70 124 82 130"/><path class="d " style="--i:4" pathLength="1" d="M158 84C144 82 130 84 118 90"/><path class="d " style="--i:5" pathLength="1" d="M158 104C144 102 130 104 118 110"/><g class="flotte"><g transform="translate(100 36) scale(1.1)"><path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></g></svg><p>Favoriser l'accès à l'éducation, avec une attention particulière aux jeunes filles</p></li><li><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M100 22L168 46V96C168 138 138 166 100 180C62 166 32 138 32 96V46Z"/><path class="d " style="--i:3" pathLength="1" d="M100 66m-15 0a15 15 0 1 0 30 0a15 15 0 1 0-30 0"/><path class="d " style="--i:4" pathLength="1" d="M72 144C72 112 82 96 100 96C118 96 128 112 128 144"/><path class="d " style="--i:5" pathLength="1" d="M78 112C66 106 60 98 56 86"/><path class="d " style="--i:5" pathLength="1" d="M122 112C134 106 140 98 144 86"/><g transform="translate(100 122) scale(0.75)"><path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></svg><p>Protéger les enfants contre les abus, les violences et l'exploitation</p></li><li><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M40 96H160V172H40Z"/><path class="d r" style="--i:2" pathLength="1" d="M100 96V172"/><g class="flotte"><path class="d " style="--i:1" pathLength="1" d="M30 72H170V96H30Z"/><path class="d r" style="--i:2" pathLength="1" d="M100 72V96"/><path class="d r" style="--i:3" pathLength="1" d="M100 72C92 44 58 36 58 54C58 70 84 72 100 72C116 72 142 70 142 54C142 36 108 44 100 72"/></g><g class="flotte b"><g transform="translate(44 34) scale(0.6)"><path class="p " d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></g><g class="flotte c"><g transform="translate(154 24) scale(0.75)"><path class="p " d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></g></svg><p>Apporter un soutien matériel, éducatif et social aux familles en difficulté</p></li><li><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M22 128C46 112 66 112 84 124C94 130 112 128 124 126C134 124 136 138 124 140L94 144"/><path class="d " style="--i:2" pathLength="1" d="M124 134L160 112C172 104 182 116 172 126L128 162C116 172 104 174 90 172L52 166L22 172"/><g class="flotte"><path class="d r" style="--i:3" pathLength="1" d="M100 100C72 80 62 66 62 48A20 20 0 0 1 100 38A20 20 0 0 1 138 48C138 66 128 80 100 100Z"/></g></svg><p>Encourager la solidarité et la mobilisation communautaire</p></li><li><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M100 100L46 50"/><path class="d " style="--i:1" pathLength="1" d="M100 100L156 54"/><path class="d " style="--i:2" pathLength="1" d="M100 100L42 146"/><path class="d " style="--i:3" pathLength="1" d="M100 100L154 150"/><path class="d " style="--i:1" pathLength="1" d="M46 34m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0"/><path class="d " style="--i:2" pathLength="1" d="M158 38m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0"/><path class="d " style="--i:3" pathLength="1" d="M38 160m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0"/><path class="d " style="--i:4" pathLength="1" d="M160 164m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0"/><circle cx="100" cy="100" r="30" fill="var(--fondi,#fff)" stroke="none"/><path class="d " style="--i:0" pathLength="1" d="M100 100m-30 0a30 30 0 1 0 60 0a30 30 0 1 0-60 0"/><g transform="translate(100 101) scale(1.05)"><path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></svg><p>Développer des partenariats avec les organisations qui partagent nos objectifs</p></li><li><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M24 98H176C176 142 144 170 100 170C56 170 24 142 24 98Z"/><path class="d " style="--i:2" pathLength="1" d="M72 170H128V180H72Z"/><path class="d " style="--i:3" pathLength="1" d="M44 98C52 78 72 74 84 84C94 68 118 68 126 82C140 74 154 82 158 98"/><g class="flotte"><path class="d r" style="--i:4" pathLength="1" d="M76 56C68 46 84 40 76 28"/></g><g class="flotte b"><path class="d r" style="--i:5" pathLength="1" d="M100 54C92 42 108 36 100 22"/></g><g class="flotte c"><path class="d r" style="--i:6" pathLength="1" d="M124 56C116 46 132 40 124 28"/></g></svg><p>Participer à la lutte contre la pauvreté et la faim</p></li></ul>
-</div></section>
+      <!-- ========== Cinq valeurs, chaque jour ==========
+     Les valeurs.
+     Lien direct : #valeurs -->
+      <section class="sec wrap" id="valeurs">
+        <div class="tete">
+          <h2>Cinq valeurs,<br />chaque jour</h2>
+          <p>Elles orientent chacune de nos initiatives.</p>
+        </div>
+        <ul class="valeurs">
+          <li>
+            <h3>Solidarité</h3>
+            <p>
+              Nous croyons en la force de l'entraide et de la mobilisation collective pour accompagner les personnes les plus vulnérables.
+            </p>
+            <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+              <path class="d" style="--i: 0" pathLength="1" d="M100 100L46 50" />
+              <path class="d" style="--i: 1" pathLength="1" d="M100 100L156 54" />
+              <path class="d" style="--i: 2" pathLength="1" d="M100 100L42 146" />
+              <path class="d" style="--i: 3" pathLength="1" d="M100 100L154 150" />
+              <path class="d" style="--i: 1" pathLength="1" d="M46 34m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0" />
+              <path class="d" style="--i: 2" pathLength="1" d="M158 38m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0" />
+              <path class="d" style="--i: 3" pathLength="1" d="M38 160m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0" />
+              <path class="d" style="--i: 4" pathLength="1" d="M160 164m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0" />
+              <circle cx="100" cy="100" r="30" fill="var(--fondi,#fff)" stroke="none" />
+              <path class="d" style="--i: 0" pathLength="1" d="M100 100m-30 0a30 30 0 1 0 60 0a30 30 0 1 0-60 0" />
+              <g transform="translate(100 101) scale(1.05)">
+                <path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+              </g>
+            </svg>
+          </li>
+          <li>
+            <h3>Intégrité</h3>
+            <p>Honnêteté, responsabilité et respect de nos engagements dans la conduite de nos activités.</p>
+            <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+              <path class="d" style="--i: 0" pathLength="1" d="M100 22L168 46V96C168 138 138 166 100 180C62 166 32 138 32 96V46Z" />
+              <path class="d" style="--i: 3" pathLength="1" d="M100 66m-15 0a15 15 0 1 0 30 0a15 15 0 1 0-30 0" />
+              <path class="d" style="--i: 4" pathLength="1" d="M72 144C72 112 82 96 100 96C118 96 128 112 128 144" />
+              <path class="d" style="--i: 5" pathLength="1" d="M78 112C66 106 60 98 56 86" />
+              <path class="d" style="--i: 5" pathLength="1" d="M122 112C134 106 140 98 144 86" />
+              <g transform="translate(100 122) scale(0.75)">
+                <path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+              </g>
+            </svg>
+          </li>
+          <li>
+            <h3>Engagement</h3>
+            <p>Notre énergie et notre détermination au service des enfants et des communautés.</p>
+            <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+              <path class="d" style="--i: 0" pathLength="1" d="M22 160H178" />
+              <path class="d" style="--i: 1" pathLength="1" d="M44 160V96L82 66L120 96V160" />
+              <path class="d" style="--i: 3" pathLength="1" d="M70 160V122H94V160" />
+              <path class="d" style="--i: 4" pathLength="1" d="M150 160V108" />
+              <path class="d r" style="--i: 5" pathLength="1" d="M150 108C126 104 126 72 150 60C174 72 174 104 150 108Z" />
+              <g class="flotte"><path class="d r" style="--i: 6" pathLength="1" d="M44 44a12 12 0 1 0 24 0a12 12 0 1 0-24 0" /></g>
+            </svg>
+          </li>
+          <li>
+            <h3>Dignité humaine</h3>
+            <p>Chaque enfant mérite d'être respecté, protégé et accompagné, quelles que soient ses conditions de vie.</p>
+            <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+              <path
+                class="d"
+                style="--i: 0"
+                pathLength="1"
+                d="M22 128C46 112 66 112 84 124C94 130 112 128 124 126C134 124 136 138 124 140L94 144"
+              />
+              <path
+                class="d"
+                style="--i: 2"
+                pathLength="1"
+                d="M124 134L160 112C172 104 182 116 172 126L128 162C116 172 104 174 90 172L52 166L22 172"
+              />
+              <g class="flotte">
+                <path
+                  class="d r"
+                  style="--i: 3"
+                  pathLength="1"
+                  d="M100 100C72 80 62 66 62 48A20 20 0 0 1 100 38A20 20 0 0 1 138 48C138 66 128 80 100 100Z"
+                />
+              </g>
+            </svg>
+          </li>
+          <li>
+            <h3>Éducation</h3>
+            <p>Un levier essentiel de développement, d'autonomie et de transformation sociale.</p>
+            <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+              <path class="d" style="--i: 0" pathLength="1" d="M100 78C82 62 52 58 26 64V150C52 144 82 148 100 164" />
+              <path class="d" style="--i: 1" pathLength="1" d="M100 78C118 62 148 58 174 64V150C148 144 118 148 100 164" />
+              <path class="d" style="--i: 2" pathLength="1" d="M100 78V164" />
+              <path class="d" style="--i: 4" pathLength="1" d="M42 84C56 82 70 84 82 90" />
+              <path class="d" style="--i: 5" pathLength="1" d="M42 104C56 102 70 104 82 110" />
+              <path class="d" style="--i: 6" pathLength="1" d="M42 124C56 122 70 124 82 130" />
+              <path class="d" style="--i: 4" pathLength="1" d="M158 84C144 82 130 84 118 90" />
+              <path class="d" style="--i: 5" pathLength="1" d="M158 104C144 102 130 104 118 110" />
+              <g class="flotte">
+                <g transform="translate(100 36) scale(1.1)">
+                  <path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+                </g>
+              </g>
+            </svg>
+          </li>
+        </ul>
+      </section>
 
-<section class="sec wrap" id="valeurs">
-  <div class="tete"><h2>Cinq valeurs,<br>chaque jour</h2><p>Elles orientent chacune de nos initiatives.</p></div>
-  <ul class="valeurs">
-    <li><h3>Solidarité</h3><p>Nous croyons en la force de l'entraide et de la mobilisation collective pour accompagner les personnes les plus vulnérables.</p><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M100 100L46 50"/><path class="d " style="--i:1" pathLength="1" d="M100 100L156 54"/><path class="d " style="--i:2" pathLength="1" d="M100 100L42 146"/><path class="d " style="--i:3" pathLength="1" d="M100 100L154 150"/><path class="d " style="--i:1" pathLength="1" d="M46 34m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0"/><path class="d " style="--i:2" pathLength="1" d="M158 38m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0"/><path class="d " style="--i:3" pathLength="1" d="M38 160m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0"/><path class="d " style="--i:4" pathLength="1" d="M160 164m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0"/><circle cx="100" cy="100" r="30" fill="var(--fondi,#fff)" stroke="none"/><path class="d " style="--i:0" pathLength="1" d="M100 100m-30 0a30 30 0 1 0 60 0a30 30 0 1 0-60 0"/><g transform="translate(100 101) scale(1.05)"><path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></svg></li>
-    <li><h3>Intégrité</h3><p>Honnêteté, responsabilité et respect de nos engagements dans la conduite de nos activités.</p><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M100 22L168 46V96C168 138 138 166 100 180C62 166 32 138 32 96V46Z"/><path class="d " style="--i:3" pathLength="1" d="M100 66m-15 0a15 15 0 1 0 30 0a15 15 0 1 0-30 0"/><path class="d " style="--i:4" pathLength="1" d="M72 144C72 112 82 96 100 96C118 96 128 112 128 144"/><path class="d " style="--i:5" pathLength="1" d="M78 112C66 106 60 98 56 86"/><path class="d " style="--i:5" pathLength="1" d="M122 112C134 106 140 98 144 86"/><g transform="translate(100 122) scale(0.75)"><path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></svg></li>
-    <li><h3>Engagement</h3><p>Notre énergie et notre détermination au service des enfants et des communautés.</p><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M22 160H178"/><path class="d " style="--i:1" pathLength="1" d="M44 160V96L82 66L120 96V160"/><path class="d " style="--i:3" pathLength="1" d="M70 160V122H94V160"/><path class="d " style="--i:4" pathLength="1" d="M150 160V108"/><path class="d r" style="--i:5" pathLength="1" d="M150 108C126 104 126 72 150 60C174 72 174 104 150 108Z"/><g class="flotte"><path class="d r" style="--i:6" pathLength="1" d="M44 44a12 12 0 1 0 24 0a12 12 0 1 0-24 0"/></g></svg></li>
-    <li><h3>Dignité humaine</h3><p>Chaque enfant mérite d'être respecté, protégé et accompagné, quelles que soient ses conditions de vie.</p><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M22 128C46 112 66 112 84 124C94 130 112 128 124 126C134 124 136 138 124 140L94 144"/><path class="d " style="--i:2" pathLength="1" d="M124 134L160 112C172 104 182 116 172 126L128 162C116 172 104 174 90 172L52 166L22 172"/><g class="flotte"><path class="d r" style="--i:3" pathLength="1" d="M100 100C72 80 62 66 62 48A20 20 0 0 1 100 38A20 20 0 0 1 138 48C138 66 128 80 100 100Z"/></g></svg></li>
-    <li><h3>Éducation</h3><p>Un levier essentiel de développement, d'autonomie et de transformation sociale.</p><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M100 78C82 62 52 58 26 64V150C52 144 82 148 100 164"/><path class="d " style="--i:1" pathLength="1" d="M100 78C118 62 148 58 174 64V150C148 144 118 148 100 164"/><path class="d " style="--i:2" pathLength="1" d="M100 78V164"/><path class="d " style="--i:4" pathLength="1" d="M42 84C56 82 70 84 82 90"/><path class="d " style="--i:5" pathLength="1" d="M42 104C56 102 70 104 82 110"/><path class="d " style="--i:6" pathLength="1" d="M42 124C56 122 70 124 82 130"/><path class="d " style="--i:4" pathLength="1" d="M158 84C144 82 130 84 118 90"/><path class="d " style="--i:5" pathLength="1" d="M158 104C144 102 130 104 118 110"/><g class="flotte"><g transform="translate(100 36) scale(1.1)"><path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></g></svg></li>
-  </ul>
-</section>
+      <!-- ========== Un monde où chaque enfant a sa chance ==========
+     La vision.
+     Lien direct : #vision -->
+      <section class="panneau vision" id="vision">
+        <img src="../assets/img/ceremonie-officiels.webp" alt="Prise de parole pendant une cérémonie de SELOME" loading="lazy" />
+        <div class="txt">
+          <h2>Un monde où chaque enfant a sa chance</h2>
+          <p class="chapo">
+            Notre vision est celle d'un avenir où chaque enfant peut aller à l'école, vivre dans un environnement protecteur et développer
+            pleinement son potentiel.
+          </p>
+          <ol id="approche">
+            <li>
+              <h3>Écouter les besoins</h3>
+              <p>Tout part de l'écoute des communautés et des réalités du terrain.</p>
+            </li>
+            <li>
+              <h3>Associer chacun</h3>
+              <p>Acteurs locaux, partenaires, bénévoles : notre démarche est participative.</p>
+            </li>
+            <li>
+              <h3>Agir dans la durée</h3>
+              <p>Nos actions s'inscrivent dans la continuité, pour des effets positifs et durables.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
 
-<section class="panneau vision" id="vision">
-  <img src="../assets/img/ceremonie-officiels.webp" alt="Prise de parole pendant une cérémonie de SELOME" loading="lazy">
-  <div class="txt">
-    <h2>Un monde où chaque enfant a sa chance</h2>
-    <p class="chapo">Notre vision est celle d'un avenir où chaque enfant peut aller à l'école, vivre dans un environnement protecteur et développer pleinement son potentiel.</p>
-    <ol id="approche">
-      <li><h3>Écouter les besoins</h3><p>Tout part de l'écoute des communautés et des réalités du terrain.</p></li>
-      <li><h3>Associer chacun</h3><p>Acteurs locaux, partenaires, bénévoles : notre démarche est participative.</p></li>
-      <li><h3>Agir dans la durée</h3><p>Nos actions s'inscrivent dans la continuité, pour des effets positifs et durables.</p></li>
-    </ol>
-  </div>
-</section>
+      <!-- ========== Le prochain projet : un atelier pour prendre son envol ==========
+     Les projets à venir.
+     Lien direct : #demain -->
+      <section class="panneau demain" id="demain">
+        <div class="wrap g">
+          <div>
+            <h2>Le prochain projet : un atelier pour prendre son envol</h2>
+            <p class="chapo">
+              SELOME a annoncé la création d'un centre d'insertion professionnelle. Il offrira notamment aux jeunes filles couturières un
+              cadre de travail temporaire pour exercer leur métier, épargner et préparer l'ouverture de leur propre atelier.
+            </p>
+            <div class="ctas">
+              <a class="btn vert" href="../contact/?sujet=partenaire"
+                >Soutenir ce projet
+                <svg
+                  class="ic"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6" /></svg
+              ></a>
+            </div>
+          </div>
+          <svg class="illu" viewBox="-10 0 250 200" aria-hidden="true">
+            <g stroke-width="2.400">
+              <path class="d" style="--i: 0" pathLength="1" d="M14 164H226V184H14Z" />
+              <path class="d" style="--i: 1" pathLength="1" d="M182 164V74C182 58 172 48 156 48H52C40 48 34 56 34 68V96H62V84H146V164" />
+              <path class="d" style="--i: 3" pathLength="1" d="M196 92a16 16 0 1 0 .1 0" />
+              <path class="d" style="--i: 4" pathLength="1" d="M100 48V30M92 30H108" />
+              <g class="pique">
+                <path class="d" style="--i: 4" pathLength="1" d="M48 96V140" />
+                <path class="d" style="--i: 5" pathLength="1" d="M42 140H54" />
+              </g>
+              <path class="fil r" d="M100 32C80 8 40 20 48 60V140" />
+              <path class="fil r" d="M48 160H146C190 160 196 150 214 152" />
+              <path class="fil r" d="M48 160H-10" />
+            </g>
+            <g class="flotte">
+              <g transform="translate(206 34) scale(0.8)">
+                <path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+              </g>
+            </g>
+          </svg>
+        </div>
+      </section>
 
-<section class="panneau demain" id="demain"><div class="wrap g">
-  <div><h2>Le prochain projet : un atelier pour prendre son envol</h2><p class="chapo">SELOME a annoncé la création d'un centre d'insertion professionnelle. Il offrira notamment aux jeunes filles couturières un cadre de travail temporaire pour exercer leur métier, épargner et préparer l'ouverture de leur propre atelier.</p><div class="ctas"><a class="btn vert" href="../contact/?sujet=partenaire">Soutenir ce projet <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
-  <svg class="illu" viewBox="-10 0 250 200" aria-hidden="true"><g stroke-width="2.400"><path class="d " style="--i:0" pathLength="1" d="M14 164H226V184H14Z"/><path class="d " style="--i:1" pathLength="1" d="M182 164V74C182 58 172 48 156 48H52C40 48 34 56 34 68V96H62V84H146V164"/><path class="d " style="--i:3" pathLength="1" d="M196 92a16 16 0 1 0 .1 0"/><path class="d " style="--i:4" pathLength="1" d="M100 48V30M92 30H108"/><g class="pique"><path class="d " style="--i:4" pathLength="1" d="M48 96V140"/><path class="d " style="--i:5" pathLength="1" d="M42 140H54"/></g><path class="fil r" d="M100 32C80 8 40 20 48 60V140"/><path class="fil r" d="M48 160H146C190 160 196 150 214 152"/><path class="fil r" d="M48 160H-10"/></g><g class="flotte"><g transform="translate(206 34) scale(0.8)"><path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></g></svg>
-</div></section>
-
-<section class="sec wrap"><div class="appel panneau rv" style="margin-inline:0"><div><h2>Ensemble, faisons grandir l'espoir</h2><p>Entreprise, institution, organisation ou personne sensible à la cause des enfants : votre soutien, votre temps et vos compétences ont leur place ici.</p><div class="ctas"><a class="btn rouge" href="../contribuer/">Contribuer <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn bord" href="../contact/?sujet=partenaire">Devenir partenaire</a></div></div><img src="../assets/img/enfant-peinture.webp" alt="Enfant souriant, les mains couvertes de peinture" loading="lazy" width="1000" height="1000"></div></section>
-</main>
-<div class="versions" role="navigation" aria-label="Versions de la page Selome"><a href="../selome/" aria-current="page">Version 1</a><a href="../selome/version-2/">2, simple</a><a href="../selome/version-3/">3, sommaire</a></div>
-<footer class="panneau foot"><div class="wrap"><div class="cols">
-<div><img src="../assets/logo/selome-sombre.svg" alt="SELOME" width="150" style="margin-bottom:16px"><p style="max-width:32ch;color:#c3d8c9">Chaque enfant mérite un avenir. ONG béninoise pour l'éducation, la protection et l'épanouissement des enfants vulnérables.</p></div>
-<div><h4>Le site</h4><ul><li><a href="../">Accueil</a></li><li><a href="../selome/">Selome</a></li><li><a href="../activites/">Activités</a></li><li><a href="../bureau-executif/">Bureau exécutif</a></li><li><a href="../articles/">Articles</a></li><li><a href="../contact/">Contact</a></li></ul></div>
-<div><h4>Agir</h4><ul><li><a href="../contribuer/">Faire un don</a></li><li><a href="../contact/?sujet=partenaire">Devenir partenaire</a></li><li><a href="../contact/?sujet=benevole">Donner de son temps</a></li><li><a href="../#rapport">Rapport d'activités</a></li></ul></div>
-<div><h4>Nous joindre</h4><ul><li><a href="tel:+2290197796567">+229 01 97 79 65 67</a></li><li><a href="tel:+2290197041609">+229 01 97 04 16 09</a></li><li><a href="mailto:contact@ongselome.org">contact@ongselome.org</a></li><li><span>Ouéga, Abomey-Calavi<br>Maison GNONLONFOUN</span></li></ul></div>
-</div><img class="geant" src="../assets/logo/selome-nom-blanc.svg" alt="" aria-hidden="true"><div class="bas"><span>© 2026 ONG SELOME</span><span>Abomey-Calavi, Bénin</span></div></div></footer>
-<dialog id="vue" aria-label="Agrandissement"><button type="button" class="x" aria-label="Fermer">×</button><div class="cont"></div><p></p></dialog>
-<script src="../assets/site.js"></script>
-</body>
+      <!-- ========== Ensemble, faisons grandir l'espoir ==========
+     Texte et images de cette partie. -->
+      <section class="sec wrap">
+        <div class="appel panneau rv" style="margin-inline: 0">
+          <div>
+            <h2>Ensemble, faisons grandir l'espoir</h2>
+            <p>
+              Entreprise, institution, organisation ou personne sensible à la cause des enfants : votre soutien, votre temps et vos
+              compétences ont leur place ici.
+            </p>
+            <div class="ctas">
+              <a class="btn rouge" href="../contribuer/"
+                >Contribuer
+                <svg
+                  class="ic"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6" /></svg></a
+              ><a class="btn bord" href="../contact/?sujet=partenaire">Devenir partenaire</a>
+            </div>
+          </div>
+          <img
+            src="../assets/img/enfant-peinture.webp"
+            alt="Enfant souriant, les mains couvertes de peinture"
+            loading="lazy"
+            width="1000"
+            height="1000"
+          />
+        </div>
+      </section>
+    </main>
+    <!-- MAQUETTE SEULEMENT : choix entre les trois versions de la page Selome. À supprimer une fois la version choisie. -->
+    <div class="versions" role="navigation" aria-label="Versions de la page Selome">
+      <a href="../selome/" aria-current="page">Version 1</a><a href="../selome/version-2/">2, simple</a
+      ><a href="../selome/version-3/">3, sommaire</a>
+    </div>
+    <!-- ========== PIED DE PAGE ========== -->
+    <footer class="panneau foot">
+      <div class="wrap">
+        <div class="cols">
+          <div>
+            <img src="../assets/logo/selome-sombre.svg" alt="SELOME" width="150" style="margin-bottom: 16px" />
+            <p style="max-width: 32ch; color: #c3d8c9">
+              Chaque enfant mérite un avenir. ONG béninoise pour l'éducation, la protection et l'épanouissement des enfants vulnérables.
+            </p>
+          </div>
+          <div>
+            <h4>Le site</h4>
+            <ul>
+              <li><a href="../">Accueil</a></li>
+              <li><a href="../selome/">Selome</a></li>
+              <li><a href="../activites/">Activités</a></li>
+              <li><a href="../bureau-executif/">Bureau exécutif</a></li>
+              <li><a href="../articles/">Articles</a></li>
+              <li><a href="../contact/">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Agir</h4>
+            <ul>
+              <li><a href="../contribuer/">Faire un don</a></li>
+              <li><a href="../contact/?sujet=partenaire">Devenir partenaire</a></li>
+              <li><a href="../contact/?sujet=benevole">Donner de son temps</a></li>
+              <li><a href="../#rapport">Rapport d'activités</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Nous joindre</h4>
+            <ul>
+              <li><a href="tel:+2290197796567">+229 01 97 79 65 67</a></li>
+              <li><a href="tel:+2290197041609">+229 01 97 04 16 09</a></li>
+              <li><a href="mailto:contact@ongselome.org">contact@ongselome.org</a></li>
+              <li>
+                <span>Ouéga, Abomey-Calavi<br />Maison GNONLONFOUN</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <img class="geant" src="../assets/logo/selome-nom-blanc.svg" alt="" aria-hidden="true" />
+        <div class="bas"><span>© 2026 ONG SELOME</span><span>Abomey-Calavi, Bénin</span></div>
+      </div>
+    </footer>
+    <!-- Fenêtre d'agrandissement des photos et des vidéos, remplie par site.js -->
+    <dialog id="vue" aria-label="Agrandissement">
+      <button type="button" class="x" aria-label="Fermer">×</button>
+      <div class="cont"></div>
+      <p></p>
+    </dialog>
+    <script src="../assets/site.js"></script>
+  </body>
 </html>

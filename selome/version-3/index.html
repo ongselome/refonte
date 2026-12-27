@@ -1,66 +1,316 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<title>À propos de l'ONG SELOME, version 3</title>
-<meta name="description" content="Page Selome, version avec sommaire.">
-<meta property="og:title" content="À propos de l&#x27;ONG SELOME, version 3"><meta property="og:description" content="Page Selome, version avec sommaire."><meta property="og:image" content="../../assets/img/noel-pere-noel.webp"><meta property="og:locale" content="fr_BJ">
-<meta name="theme-color" content="#0f3b24">
-<link rel="icon" href="../../assets/logo/selome-symbole.svg">
-<script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/site.css">
+  <head>
+    <!-- Site de l'ONG SELOME. Styles : assets/site.css. Interactions : assets/site.js. Images : assets/img/.
+     L'en-tête, le menu et le pied sont répétés dans chaque page : une modification est à reporter partout. -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!-- À RETIRER le jour de la mise en ligne : cette ligne demande à Google de ne pas afficher le site. -->
+    <meta name="robots" content="noindex" />
+    <title>À propos de l'ONG SELOME, version 3</title>
+    <meta name="description" content="Page Selome, version avec sommaire." />
+    <meta property="og:title" content="À propos de l&#x27;ONG SELOME, version 3" />
+    <meta property="og:description" content="Page Selome, version avec sommaire." />
+    <meta property="og:image" content="../../assets/img/noel-pere-noel.webp" />
+    <meta property="og:locale" content="fr_BJ" />
+    <meta name="theme-color" content="#0f3b24" />
+    <link rel="icon" href="../../assets/logo/selome-symbole.svg" />
+    <!-- Signale que JavaScript est actif : sans lui, tout reste visible, sans animation. -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../assets/site.css" />
+  </head>
+  <body class="p-selome-3">
+    <a class="saut" href="#contenu">Aller au contenu</a>
+    <!-- ========== EN-TÊTE : logo et menu (ordinateur) ========== -->
+    <header class="top">
+      <a class="brand" href="../../" aria-label="SELOME, accueil"
+        ><span class="pastille"><img src="../../assets/logo/selome-symbole.svg" alt="" /></span
+        ><img class="nom" src="../../assets/logo/selome-nom-blanc.svg" alt=""
+      /></a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="../../">Accueil</a><a href="../../selome/" aria-current="page">Selome</a><a href="../../activites/">Activités</a
+        ><a href="../../bureau-executif/">Bureau exécutif</a><a href="../../articles/">Articles</a><a href="../../contact/">Contact</a
+        ><a class="btn rouge" href="../../contribuer/">Contribuer</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Ouvrir le menu" aria-controls="menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+    <!-- ========== MENU MOBILE : ouvert par le bouton « burger » ========== -->
+    <nav class="drawer" id="menu" aria-label="Menu mobile" inert>
+      <div class="liens">
+        <a href="../../">Accueil</a><a href="../../selome/" aria-current="page">Selome</a><a href="../../activites/">Activités</a
+        ><a href="../../bureau-executif/">Bureau exécutif</a><a href="../../articles/">Articles</a><a href="../../contact/">Contact</a>
+      </div>
+      <div class="bas">
+        <a class="btn rouge" href="../../contribuer/">Contribuer</a>
+        <p>
+          <a href="tel:+2290197796567"
+            ><svg
+              class="ic"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" /></svg
+            >+229 01 97 79 65 67</a
+          ><a href="mailto:contact@ongselome.org"
+            ><svg
+              class="ic"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="M3 7l9 6 9-6" /></svg
+            >contact@ongselome.org</a
+          >
+        </p>
+      </div>
+    </nav>
+    <main id="contenu">
+      <!-- ========== Aucun enfant ne devrait être privé d'avenir ==========
+     Haut de page de la version avec sommaire. -->
+      <section class="v3-haut v-clair">
+        <div class="wrap">
+          <h1>Aucun enfant ne devrait être privé d'avenir</h1>
+          <p class="chapo">
+            Depuis 2019, l'ONG SELOME accompagne au Bénin les enfants vulnérables et les familles en situation de précarité.
+          </p>
+        </div>
+        <div class="v3-photos">
+          <img src="../../assets/img/noel-pere-noel.webp" alt="Enfants autour du père Noël lors d'une Spéciale Noël" /><img
+            src="../../assets/img/distribution-exterieur.webp"
+            alt="Enfants réunis avec leurs sacs de cadeaux"
+          /><img src="../../assets/img/remise-cadeau.webp" alt="Remise d'un sac de cadeaux par SELOME" />
+        </div>
+      </section>
 
-</head>
-<body class="p-selome-3">
-<a class="saut" href="#contenu">Aller au contenu</a>
-<header class="top"><a class="brand" href="../../" aria-label="SELOME, accueil"><span class="pastille"><img src="../../assets/logo/selome-symbole.svg" alt=""></span><img class="nom" src="../../assets/logo/selome-nom-blanc.svg" alt=""></a>
-<nav class="nav-links" aria-label="Navigation principale"><a href="../../">Accueil</a><a href="../../selome/" aria-current="page">Selome</a><a href="../../activites/">Activités</a><a href="../../bureau-executif/">Bureau exécutif</a><a href="../../articles/">Articles</a><a href="../../contact/">Contact</a><a class="btn rouge" href="../../contribuer/">Contribuer</a></nav>
-<button class="burger" type="button" aria-label="Ouvrir le menu" aria-controls="menu" aria-expanded="false"><span></span><span></span></button></header>
-<nav class="drawer" id="menu" aria-label="Menu mobile" inert><div class="liens"><a href="../../">Accueil</a><a href="../../selome/" aria-current="page">Selome</a><a href="../../activites/">Activités</a><a href="../../bureau-executif/">Bureau exécutif</a><a href="../../articles/">Articles</a><a href="../../contact/">Contact</a></div><div class="bas"><a class="btn rouge" href="../../contribuer/">Contribuer</a><p><a href="tel:+2290197796567"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+229 01 97 79 65 67</a><a href="mailto:contact@ongselome.org"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>contact@ongselome.org</a></p></div></nav>
-<main id="contenu">
-<section class="v3-haut v-clair"><div class="wrap">
-  <h1>Aucun enfant ne devrait être privé d'avenir</h1>
-  <p class="chapo">Depuis 2019, l'ONG SELOME accompagne au Bénin les enfants vulnérables et les familles en situation de précarité.</p>
-</div>
-<div class="v3-photos"><img src="../../assets/img/noel-pere-noel.webp" alt="Enfants autour du père Noël lors d'une Spéciale Noël"><img src="../../assets/img/distribution-exterieur.webp" alt="Enfants réunis avec leurs sacs de cadeaux"><img src="../../assets/img/remise-cadeau.webp" alt="Remise d'un sac de cadeaux par SELOME"></div></section>
+      <!-- ========== Notre histoire ==========
+     Corps de la page : le sommaire à gauche, le texte à droite. -->
+      <section class="wrap v3-corps">
+        <nav class="v3-som" aria-label="Sommaire de la page">
+          <a href="#histoire">Notre histoire</a><a href="#mission">Notre mission</a><a href="#vision">Notre vision</a
+          ><a href="#valeurs">Nos valeurs</a><a href="#approche">Notre approche</a><a href="#demain">Le prochain projet</a>
+        </nav>
+        <div class="v3-txt">
+          <!-- ========== Notre histoire ==========
+     L'histoire de l'ONG.
+     Lien direct : #histoire -->
+          <section id="histoire">
+            <h2>Notre histoire</h2>
+            <p class="fort">
+              Créée en 2019, l'ONG SELOME est née d'une volonté : contribuer activement au bien-être des enfants défavorisés.
+            </p>
+            <p>
+              Depuis ses débuts, elle s'investit dans des initiatives sociales et communautaires destinées à apporter du soutien, de la joie
+              et de nouvelles perspectives aux enfants qui en ont le plus besoin.
+            </p>
+            <p>Lancée officiellement en octobre 2022, l'ONG a obtenu son récépissé le 11 décembre 2025.</p>
+          </section>
+          <!-- ========== Notre mission ==========
+     La mission.
+     Lien direct : #mission -->
+          <section id="mission">
+            <h2>Notre mission</h2>
+            <p>Promouvoir le développement intégral des enfants et améliorer les conditions de vie des personnes les plus démunies.</p>
+            <ol>
+              <li>Favoriser l'accès à l'éducation, avec une attention particulière aux jeunes filles</li>
+              <li>Protéger les enfants contre les abus, les violences et l'exploitation</li>
+              <li>Apporter un soutien matériel, éducatif et social aux familles en difficulté</li>
+              <li>Encourager la solidarité et la mobilisation communautaire</li>
+              <li>Développer des partenariats avec les organisations qui partagent nos objectifs</li>
+              <li>Participer à la lutte contre la pauvreté et la faim</li>
+            </ol>
+          </section>
+          <!-- ========== Un monde où chaque enfant a sa chance ==========
+     La vision.
+     Lien direct : #vision -->
+          <section id="vision" class="v3-vision">
+            <h2>Un monde où chaque enfant a sa chance</h2>
+            <p>
+              Un avenir où chaque enfant peut aller à l'école, vivre dans un environnement protecteur, bénéficier de conditions de vie
+              dignes et développer pleinement son potentiel.
+            </p>
+          </section>
+          <!-- ========== Nos valeurs ==========
+     Les valeurs.
+     Lien direct : #valeurs -->
+          <section id="valeurs">
+            <h2>Nos valeurs</h2>
+            <dl>
+              <div>
+                <dt>Solidarité</dt>
+                <dd>La force de l'entraide pour accompagner les personnes les plus vulnérables.</dd>
+              </div>
+              <div>
+                <dt>Intégrité</dt>
+                <dd>Honnêteté, responsabilité et respect de nos engagements.</dd>
+              </div>
+              <div>
+                <dt>Engagement</dt>
+                <dd>Notre énergie au service des enfants et des communautés.</dd>
+              </div>
+              <div>
+                <dt>Dignité humaine</dt>
+                <dd>Chaque enfant mérite d'être respecté, protégé et accompagné.</dd>
+              </div>
+              <div>
+                <dt>Éducation</dt>
+                <dd>Un levier de développement, d'autonomie et de transformation sociale.</dd>
+              </div>
+            </dl>
+          </section>
+          <!-- ========== Notre approche ==========
+     La façon de travailler.
+     Lien direct : #approche -->
+          <section id="approche">
+            <h2>Notre approche</h2>
+            <img src="../../assets/img/ceremonie-officiels.webp" alt="Prise de parole pendant une cérémonie de SELOME" loading="lazy" />
+            <p>
+              Tout part de l'écoute des communautés. Acteurs locaux, partenaires et bénévoles construisent ensuite avec nous des actions
+              adaptées aux réalités du terrain, inscrites dans la durée.
+            </p>
+          </section>
+          <!-- ========== Le prochain projet ==========
+     Les projets à venir.
+     Lien direct : #demain -->
+          <section id="demain">
+            <h2>Le prochain projet</h2>
+            <p>
+              SELOME a annoncé la création d'un centre d'insertion professionnelle. Il offrira notamment aux jeunes filles couturières un
+              cadre de travail temporaire pour exercer leur métier, épargner et préparer l'ouverture de leur propre atelier.
+            </p>
+            <div class="ctas">
+              <a class="btn vert" href="../../contact/?sujet=partenaire"
+                >Soutenir ce projet
+                <svg
+                  class="ic"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6" /></svg
+              ></a>
+            </div>
+          </section>
+        </div>
+      </section>
 
-<section class="wrap v3-corps">
-  <nav class="v3-som" aria-label="Sommaire de la page"><a href="#histoire">Notre histoire</a><a href="#mission">Notre mission</a><a href="#vision">Notre vision</a><a href="#valeurs">Nos valeurs</a><a href="#approche">Notre approche</a><a href="#demain">Le prochain projet</a></nav>
-  <div class="v3-txt">
-    <section id="histoire"><h2>Notre histoire</h2>
-      <p class="fort">Créée en 2019, l'ONG SELOME est née d'une volonté : contribuer activement au bien-être des enfants défavorisés.</p>
-      <p>Depuis ses débuts, elle s'investit dans des initiatives sociales et communautaires destinées à apporter du soutien, de la joie et de nouvelles perspectives aux enfants qui en ont le plus besoin.</p>
-      <p>Lancée officiellement en octobre 2022, l'ONG a obtenu son récépissé le 11 décembre 2025.</p></section>
-    <section id="mission"><h2>Notre mission</h2>
-      <p>Promouvoir le développement intégral des enfants et améliorer les conditions de vie des personnes les plus démunies.</p>
-      <ol><li>Favoriser l'accès à l'éducation, avec une attention particulière aux jeunes filles</li><li>Protéger les enfants contre les abus, les violences et l'exploitation</li><li>Apporter un soutien matériel, éducatif et social aux familles en difficulté</li><li>Encourager la solidarité et la mobilisation communautaire</li><li>Développer des partenariats avec les organisations qui partagent nos objectifs</li><li>Participer à la lutte contre la pauvreté et la faim</li></ol></section>
-    <section id="vision" class="v3-vision"><h2>Un monde où chaque enfant a sa chance</h2>
-      <p>Un avenir où chaque enfant peut aller à l'école, vivre dans un environnement protecteur, bénéficier de conditions de vie dignes et développer pleinement son potentiel.</p></section>
-    <section id="valeurs"><h2>Nos valeurs</h2>
-      <dl><div><dt>Solidarité</dt><dd>La force de l'entraide pour accompagner les personnes les plus vulnérables.</dd></div><div><dt>Intégrité</dt><dd>Honnêteté, responsabilité et respect de nos engagements.</dd></div><div><dt>Engagement</dt><dd>Notre énergie au service des enfants et des communautés.</dd></div><div><dt>Dignité humaine</dt><dd>Chaque enfant mérite d'être respecté, protégé et accompagné.</dd></div><div><dt>Éducation</dt><dd>Un levier de développement, d'autonomie et de transformation sociale.</dd></div></dl></section>
-    <section id="approche"><h2>Notre approche</h2>
-      <img src="../../assets/img/ceremonie-officiels.webp" alt="Prise de parole pendant une cérémonie de SELOME" loading="lazy">
-      <p>Tout part de l'écoute des communautés. Acteurs locaux, partenaires et bénévoles construisent ensuite avec nous des actions adaptées aux réalités du terrain, inscrites dans la durée.</p></section>
-    <section id="demain"><h2>Le prochain projet</h2>
-      <p>SELOME a annoncé la création d'un centre d'insertion professionnelle. Il offrira notamment aux jeunes filles couturières un cadre de travail temporaire pour exercer leur métier, épargner et préparer l'ouverture de leur propre atelier.</p>
-      <div class="ctas"><a class="btn vert" href="../../contact/?sujet=partenaire">Soutenir ce projet <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></section>
-  </div>
-</section>
-
-<section class="sec wrap"><div class="appel panneau rv" style="margin-inline:0"><div><h2>Ensemble, faisons grandir l'espoir</h2><p>Entreprise, institution, organisation ou personne sensible à la cause des enfants : votre soutien, votre temps et vos compétences ont leur place ici.</p><div class="ctas"><a class="btn rouge" href="../../contribuer/">Contribuer <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn bord" href="../../contact/?sujet=partenaire">Devenir partenaire</a></div></div><img src="../../assets/img/enfant-peinture.webp" alt="Enfant souriant, les mains couvertes de peinture" loading="lazy" width="1000" height="1000"></div></section>
-</main>
-<div class="versions" role="navigation" aria-label="Versions de la page Selome"><a href="../../selome/">Version 1</a><a href="../../selome/version-2/">2, simple</a><a href="../../selome/version-3/" aria-current="page">3, sommaire</a></div>
-<footer class="panneau foot"><div class="wrap"><div class="cols">
-<div><img src="../../assets/logo/selome-sombre.svg" alt="SELOME" width="150" style="margin-bottom:16px"><p style="max-width:32ch;color:#c3d8c9">Chaque enfant mérite un avenir. ONG béninoise pour l'éducation, la protection et l'épanouissement des enfants vulnérables.</p></div>
-<div><h4>Le site</h4><ul><li><a href="../../">Accueil</a></li><li><a href="../../selome/">Selome</a></li><li><a href="../../activites/">Activités</a></li><li><a href="../../bureau-executif/">Bureau exécutif</a></li><li><a href="../../articles/">Articles</a></li><li><a href="../../contact/">Contact</a></li></ul></div>
-<div><h4>Agir</h4><ul><li><a href="../../contribuer/">Faire un don</a></li><li><a href="../../contact/?sujet=partenaire">Devenir partenaire</a></li><li><a href="../../contact/?sujet=benevole">Donner de son temps</a></li><li><a href="../../#rapport">Rapport d'activités</a></li></ul></div>
-<div><h4>Nous joindre</h4><ul><li><a href="tel:+2290197796567">+229 01 97 79 65 67</a></li><li><a href="tel:+2290197041609">+229 01 97 04 16 09</a></li><li><a href="mailto:contact@ongselome.org">contact@ongselome.org</a></li><li><span>Ouéga, Abomey-Calavi<br>Maison GNONLONFOUN</span></li></ul></div>
-</div><img class="geant" src="../../assets/logo/selome-nom-blanc.svg" alt="" aria-hidden="true"><div class="bas"><span>© 2026 ONG SELOME</span><span>Abomey-Calavi, Bénin</span></div></div></footer>
-<dialog id="vue" aria-label="Agrandissement"><button type="button" class="x" aria-label="Fermer">×</button><div class="cont"></div><p></p></dialog>
-<script src="../../assets/site.js"></script>
-</body>
+      <!-- ========== Ensemble, faisons grandir l'espoir ==========
+     Texte et images de cette partie. -->
+      <section class="sec wrap">
+        <div class="appel panneau rv" style="margin-inline: 0">
+          <div>
+            <h2>Ensemble, faisons grandir l'espoir</h2>
+            <p>
+              Entreprise, institution, organisation ou personne sensible à la cause des enfants : votre soutien, votre temps et vos
+              compétences ont leur place ici.
+            </p>
+            <div class="ctas">
+              <a class="btn rouge" href="../../contribuer/"
+                >Contribuer
+                <svg
+                  class="ic"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6" /></svg></a
+              ><a class="btn bord" href="../../contact/?sujet=partenaire">Devenir partenaire</a>
+            </div>
+          </div>
+          <img
+            src="../../assets/img/enfant-peinture.webp"
+            alt="Enfant souriant, les mains couvertes de peinture"
+            loading="lazy"
+            width="1000"
+            height="1000"
+          />
+        </div>
+      </section>
+    </main>
+    <!-- MAQUETTE SEULEMENT : choix entre les trois versions de la page Selome. À supprimer une fois la version choisie. -->
+    <div class="versions" role="navigation" aria-label="Versions de la page Selome">
+      <a href="../../selome/">Version 1</a><a href="../../selome/version-2/">2, simple</a
+      ><a href="../../selome/version-3/" aria-current="page">3, sommaire</a>
+    </div>
+    <!-- ========== PIED DE PAGE ========== -->
+    <footer class="panneau foot">
+      <div class="wrap">
+        <div class="cols">
+          <div>
+            <img src="../../assets/logo/selome-sombre.svg" alt="SELOME" width="150" style="margin-bottom: 16px" />
+            <p style="max-width: 32ch; color: #c3d8c9">
+              Chaque enfant mérite un avenir. ONG béninoise pour l'éducation, la protection et l'épanouissement des enfants vulnérables.
+            </p>
+          </div>
+          <div>
+            <h4>Le site</h4>
+            <ul>
+              <li><a href="../../">Accueil</a></li>
+              <li><a href="../../selome/">Selome</a></li>
+              <li><a href="../../activites/">Activités</a></li>
+              <li><a href="../../bureau-executif/">Bureau exécutif</a></li>
+              <li><a href="../../articles/">Articles</a></li>
+              <li><a href="../../contact/">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Agir</h4>
+            <ul>
+              <li><a href="../../contribuer/">Faire un don</a></li>
+              <li><a href="../../contact/?sujet=partenaire">Devenir partenaire</a></li>
+              <li><a href="../../contact/?sujet=benevole">Donner de son temps</a></li>
+              <li><a href="../../#rapport">Rapport d'activités</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Nous joindre</h4>
+            <ul>
+              <li><a href="tel:+2290197796567">+229 01 97 79 65 67</a></li>
+              <li><a href="tel:+2290197041609">+229 01 97 04 16 09</a></li>
+              <li><a href="mailto:contact@ongselome.org">contact@ongselome.org</a></li>
+              <li>
+                <span>Ouéga, Abomey-Calavi<br />Maison GNONLONFOUN</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <img class="geant" src="../../assets/logo/selome-nom-blanc.svg" alt="" aria-hidden="true" />
+        <div class="bas"><span>© 2026 ONG SELOME</span><span>Abomey-Calavi, Bénin</span></div>
+      </div>
+    </footer>
+    <!-- Fenêtre d'agrandissement des photos et des vidéos, remplie par site.js -->
+    <dialog id="vue" aria-label="Agrandissement">
+      <button type="button" class="x" aria-label="Fermer">×</button>
+      <div class="cont"></div>
+      <p></p>
+    </dialog>
+    <script src="../../assets/site.js"></script>
+  </body>
 </html>

@@ -1,75 +1,483 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Nos activités · SELOME</title>
-<meta name="description" content="Éducation des jeunes filles, protection de l&#x27;enfant, distribution de jouets, lutte contre la pauvreté et la Spéciale Noël des Enfants.">
-<meta property="og:title" content="Nos activités · SELOME"><meta property="og:description" content="Éducation des jeunes filles, protection de l&#x27;enfant, distribution de jouets, lutte contre la pauvreté et la Spéciale Noël des Enfants."><meta property="og:image" content="../assets/img/noel-pere-noel.webp"><meta property="og:locale" content="fr_BJ">
-<meta name="theme-color" content="#0f3b24">
-<link rel="icon" href="../assets/logo/selome-symbole.svg">
-<script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site.css">
+  <head>
+    <!-- Site de l'ONG SELOME. Styles : assets/site.css. Interactions : assets/site.js. Images : assets/img/.
+     L'en-tête, le menu et le pied sont répétés dans chaque page : une modification est à reporter partout. -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!-- À RETIRER le jour de la mise en ligne : cette ligne demande à Google de ne pas afficher le site. -->
+    <meta name="robots" content="noindex" />
+    <title>Nos activités · SELOME</title>
+    <meta
+      name="description"
+      content="Éducation des jeunes filles, protection de l&#x27;enfant, distribution de jouets, lutte contre la pauvreté et la Spéciale Noël des Enfants."
+    />
+    <meta property="og:title" content="Nos activités · SELOME" />
+    <meta
+      property="og:description"
+      content="Éducation des jeunes filles, protection de l&#x27;enfant, distribution de jouets, lutte contre la pauvreté et la Spéciale Noël des Enfants."
+    />
+    <meta property="og:image" content="../assets/img/noel-pere-noel.webp" />
+    <meta property="og:locale" content="fr_BJ" />
+    <meta name="theme-color" content="#0f3b24" />
+    <link rel="icon" href="../assets/logo/selome-symbole.svg" />
+    <!-- Signale que JavaScript est actif : sans lui, tout reste visible, sans animation. -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/site.css" />
+  </head>
+  <body class="p-activites">
+    <a class="saut" href="#contenu">Aller au contenu</a>
+    <!-- ========== EN-TÊTE : logo et menu (ordinateur) ========== -->
+    <header class="top">
+      <a class="brand" href="../" aria-label="SELOME, accueil"
+        ><span class="pastille"><img src="../assets/logo/selome-symbole.svg" alt="" /></span
+        ><img class="nom" src="../assets/logo/selome-nom-blanc.svg" alt=""
+      /></a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="../">Accueil</a><a href="../selome/">Selome</a><a href="../activites/" aria-current="page">Activités</a
+        ><a href="../bureau-executif/">Bureau exécutif</a><a href="../articles/">Articles</a><a href="../contact/">Contact</a
+        ><a class="btn rouge" href="../contribuer/">Contribuer</a>
+      </nav>
+      <button class="burger" type="button" aria-label="Ouvrir le menu" aria-controls="menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+    <!-- ========== MENU MOBILE : ouvert par le bouton « burger » ========== -->
+    <nav class="drawer" id="menu" aria-label="Menu mobile" inert>
+      <div class="liens">
+        <a href="../">Accueil</a><a href="../selome/">Selome</a><a href="../activites/" aria-current="page">Activités</a
+        ><a href="../bureau-executif/">Bureau exécutif</a><a href="../articles/">Articles</a><a href="../contact/">Contact</a>
+      </div>
+      <div class="bas">
+        <a class="btn rouge" href="../contribuer/">Contribuer</a>
+        <p>
+          <a href="tel:+2290197796567"
+            ><svg
+              class="ic"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" /></svg
+            >+229 01 97 79 65 67</a
+          ><a href="mailto:contact@ongselome.org"
+            ><svg
+              class="ic"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="M3 7l9 6 9-6" /></svg
+            >contact@ongselome.org</a
+          >
+        </p>
+      </div>
+    </nav>
+    <main id="contenu">
+      <!-- ========== Cinq façons de changer une vie ==========
+     Haut de page : titre, introduction et image. -->
+      <section class="panneau ph">
+        <div class="wrap">
+          <div class="duo">
+            <h1>
+              Cinq façons de
+              <span class="trait"
+                >changer une vie<svg viewBox="0 0 200 18" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M1 13C48 2 118 15 199 3C140 20 62 9 1 13Z" /></svg
+              ></span>
+            </h1>
+            <p class="chapo">
+              De l'école au repas partagé, des actions concrètes pour répondre aux besoins des enfants et des communautés.
+            </p>
+          </div>
+          <div class="bandes">
+            <a href="#education"><img src="../assets/img/intervenante.webp" alt="" /><span>Éducation des jeunes filles</span></a
+            ><a href="#protection"><img src="../assets/img/discours-duo.webp" alt="" /><span>Protection de l'enfant</span></a
+            ><a href="#jouets"><img src="../assets/img/noel-cadeaux.webp" alt="" /><span>Distribution de jouets</span></a
+            ><a href="#pauvrete"
+              ><img src="../assets/img/distribution-exterieur.webp" alt="" /><span>Lutte contre la pauvreté et la faim</span></a
+            ><a href="#collaboration"
+              ><img src="../assets/img/ceremonie-officiels.webp" alt="" /><span>Collaboration communautaire</span></a
+            >
+          </div>
+        </div>
+      </section>
 
-</head>
-<body class="p-activites">
-<a class="saut" href="#contenu">Aller au contenu</a>
-<header class="top"><a class="brand" href="../" aria-label="SELOME, accueil"><span class="pastille"><img src="../assets/logo/selome-symbole.svg" alt=""></span><img class="nom" src="../assets/logo/selome-nom-blanc.svg" alt=""></a>
-<nav class="nav-links" aria-label="Navigation principale"><a href="../">Accueil</a><a href="../selome/">Selome</a><a href="../activites/" aria-current="page">Activités</a><a href="../bureau-executif/">Bureau exécutif</a><a href="../articles/">Articles</a><a href="../contact/">Contact</a><a class="btn rouge" href="../contribuer/">Contribuer</a></nav>
-<button class="burger" type="button" aria-label="Ouvrir le menu" aria-controls="menu" aria-expanded="false"><span></span><span></span></button></header>
-<nav class="drawer" id="menu" aria-label="Menu mobile" inert><div class="liens"><a href="../">Accueil</a><a href="../selome/">Selome</a><a href="../activites/" aria-current="page">Activités</a><a href="../bureau-executif/">Bureau exécutif</a><a href="../articles/">Articles</a><a href="../contact/">Contact</a></div><div class="bas"><a class="btn rouge" href="../contribuer/">Contribuer</a><p><a href="tel:+2290197796567"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+229 01 97 79 65 67</a><a href="mailto:contact@ongselome.org"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>contact@ongselome.org</a></p></div></nav>
-<main id="contenu">
-<section class="panneau ph"><div class="wrap">
-  <div class="duo"><h1>Cinq façons de <span class="trait">changer une vie<svg viewBox="0 0 200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M1 13C48 2 118 15 199 3C140 20 62 9 1 13Z"/></svg></span></h1><p class="chapo">De l'école au repas partagé, des actions concrètes pour répondre aux besoins des enfants et des communautés.</p></div>
-  <div class="bandes"><a href="#education"><img src="../assets/img/intervenante.webp" alt=""><span>Éducation des jeunes filles</span></a><a href="#protection"><img src="../assets/img/discours-duo.webp" alt=""><span>Protection de l'enfant</span></a><a href="#jouets"><img src="../assets/img/noel-cadeaux.webp" alt=""><span>Distribution de jouets</span></a><a href="#pauvrete"><img src="../assets/img/distribution-exterieur.webp" alt=""><span>Lutte contre la pauvreté et la faim</span></a><a href="#collaboration"><img src="../assets/img/ceremonie-officiels.webp" alt=""><span>Collaboration communautaire</span></a></div>
-</div></section>
+      <!-- ========== Éducation des jeunes filles ==========
+     Texte et images de cette partie. -->
+      <section class="sec wrap">
+        <div class="pile">
+          <article id="education" style="--k: 0">
+            <div class="t">
+              <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+                <path class="d" style="--i: 0" pathLength="1" d="M100 78C82 62 52 58 26 64V150C52 144 82 148 100 164" />
+                <path class="d" style="--i: 1" pathLength="1" d="M100 78C118 62 148 58 174 64V150C148 144 118 148 100 164" />
+                <path class="d" style="--i: 2" pathLength="1" d="M100 78V164" />
+                <path class="d" style="--i: 4" pathLength="1" d="M42 84C56 82 70 84 82 90" />
+                <path class="d" style="--i: 5" pathLength="1" d="M42 104C56 102 70 104 82 110" />
+                <path class="d" style="--i: 6" pathLength="1" d="M42 124C56 122 70 124 82 130" />
+                <path class="d" style="--i: 4" pathLength="1" d="M158 84C144 82 130 84 118 90" />
+                <path class="d" style="--i: 5" pathLength="1" d="M158 104C144 102 130 104 118 110" />
+                <g class="flotte">
+                  <g transform="translate(100 36) scale(1.1)">
+                    <path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+                  </g>
+                </g>
+              </svg>
+              <div>
+                <h2>Éducation des jeunes filles</h2>
+                <p class="fort">Favoriser l'accès à l'éducation pour les filles défavorisées.</p>
+                <p>
+                  L'éducation est un vecteur de changement. Nous offrons des bourses et des ressources éducatives pour aider les jeunes
+                  filles à acquérir des compétences, à poursuivre leur parcours scolaire et à construire un avenir autonome.
+                </p>
+              </div>
+            </div>
+            <div class="i"><img src="../assets/img/intervenante.webp" alt="" style="object-position: 50% 25%" /></div>
+          </article>
+          <article id="protection" style="--k: 1">
+            <div class="t">
+              <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+                <path class="d" style="--i: 0" pathLength="1" d="M100 22L168 46V96C168 138 138 166 100 180C62 166 32 138 32 96V46Z" />
+                <path class="d" style="--i: 3" pathLength="1" d="M100 66m-15 0a15 15 0 1 0 30 0a15 15 0 1 0-30 0" />
+                <path class="d" style="--i: 4" pathLength="1" d="M72 144C72 112 82 96 100 96C118 96 128 112 128 144" />
+                <path class="d" style="--i: 5" pathLength="1" d="M78 112C66 106 60 98 56 86" />
+                <path class="d" style="--i: 5" pathLength="1" d="M122 112C134 106 140 98 144 86" />
+                <g transform="translate(100 122) scale(0.75)">
+                  <path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+                </g>
+              </svg>
+              <div>
+                <h2>Protection de l'enfant</h2>
+                <p class="fort">Promouvoir la sécurité et le bien-être des enfants vulnérables.</p>
+                <p>
+                  Nous sensibilisons les communautés aux droits des enfants et collaborons avec des institutions locales pour garantir à
+                  chacun un environnement sûr et épanouissant, tout en luttant contre les abus et l'exploitation.
+                </p>
+              </div>
+            </div>
+            <div class="i"><img src="../assets/img/discours-duo.webp" alt="" loading="lazy" /></div>
+          </article>
+          <article id="jouets" style="--k: 2">
+            <div class="t">
+              <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+                <path class="d" style="--i: 0" pathLength="1" d="M40 96H160V172H40Z" />
+                <path class="d r" style="--i: 2" pathLength="1" d="M100 96V172" />
+                <g class="flotte">
+                  <path class="d" style="--i: 1" pathLength="1" d="M30 72H170V96H30Z" />
+                  <path class="d r" style="--i: 2" pathLength="1" d="M100 72V96" />
+                  <path
+                    class="d r"
+                    style="--i: 3"
+                    pathLength="1"
+                    d="M100 72C92 44 58 36 58 54C58 70 84 72 100 72C116 72 142 70 142 54C142 36 108 44 100 72"
+                  />
+                </g>
+                <g class="flotte b">
+                  <g transform="translate(44 34) scale(0.6)">
+                    <path class="p" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+                  </g>
+                </g>
+                <g class="flotte c">
+                  <g transform="translate(154 24) scale(0.75)">
+                    <path class="p" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+                  </g>
+                </g>
+              </svg>
+              <div>
+                <h2>Distribution de jouets</h2>
+                <p class="fort">Offrir des cadeaux aux enfants défavorisés lors d'événements festifs.</p>
+                <p>
+                  Jouets et cadeaux, surtout pendant les fêtes comme Noël : de la joie pour ceux qui en ont le plus besoin, et un lien
+                  communautaire renforcé.
+                </p>
+              </div>
+            </div>
+            <div class="i"><img src="../assets/img/noel-cadeaux.webp" alt="" loading="lazy" /></div>
+          </article>
+          <article id="pauvrete" style="--k: 3">
+            <div class="t">
+              <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+                <path class="d" style="--i: 0" pathLength="1" d="M24 98H176C176 142 144 170 100 170C56 170 24 142 24 98Z" />
+                <path class="d" style="--i: 2" pathLength="1" d="M72 170H128V180H72Z" />
+                <path class="d" style="--i: 3" pathLength="1" d="M44 98C52 78 72 74 84 84C94 68 118 68 126 82C140 74 154 82 158 98" />
+                <g class="flotte"><path class="d r" style="--i: 4" pathLength="1" d="M76 56C68 46 84 40 76 28" /></g>
+                <g class="flotte b"><path class="d r" style="--i: 5" pathLength="1" d="M100 54C92 42 108 36 100 22" /></g>
+                <g class="flotte c"><path class="d r" style="--i: 6" pathLength="1" d="M124 56C116 46 132 40 124 28" /></g>
+              </svg>
+              <div>
+                <h2>Lutte contre la pauvreté et la faim</h2>
+                <p class="fort">Améliorer les conditions de vie des familles défavorisées.</p>
+                <p>
+                  Notre démarche repose sur la coopération avec des organisations et des institutions locales, pour des réponses adaptées
+                  aux besoins des communautés.
+                </p>
+              </div>
+            </div>
+            <div class="i"><img src="../assets/img/distribution-exterieur.webp" alt="" loading="lazy" /></div>
+          </article>
+          <article id="collaboration" style="--k: 4">
+            <div class="t">
+              <svg class="illu" viewBox="0 0 200 200" aria-hidden="true">
+                <path class="d" style="--i: 0" pathLength="1" d="M100 100L46 50" />
+                <path class="d" style="--i: 1" pathLength="1" d="M100 100L156 54" />
+                <path class="d" style="--i: 2" pathLength="1" d="M100 100L42 146" />
+                <path class="d" style="--i: 3" pathLength="1" d="M100 100L154 150" />
+                <path class="d" style="--i: 1" pathLength="1" d="M46 34m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0" />
+                <path class="d" style="--i: 2" pathLength="1" d="M158 38m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0" />
+                <path class="d" style="--i: 3" pathLength="1" d="M38 160m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0" />
+                <path class="d" style="--i: 4" pathLength="1" d="M160 164m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0" />
+                <circle cx="100" cy="100" r="30" fill="var(--fondi,#fff)" stroke="none" />
+                <path class="d" style="--i: 0" pathLength="1" d="M100 100m-30 0a30 30 0 1 0 60 0a30 30 0 1 0-60 0" />
+                <g transform="translate(100 101) scale(1.05)">
+                  <path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z" />
+                </g>
+              </svg>
+              <div>
+                <h2>Collaboration communautaire</h2>
+                <p class="fort">Travailler ensemble, parce que les grands changements sont collectifs.</p>
+                <p>
+                  Acteurs sociaux, institutions, partenaires techniques et financiers, personnes de bonne volonté : grâce à eux, nous créons
+                  des programmes durables et un soutien à long terme.
+                </p>
+              </div>
+            </div>
+            <div class="i"><img src="../assets/img/ceremonie-officiels.webp" alt="" loading="lazy" /></div>
+          </article>
+        </div>
+      </section>
 
-<section class="sec wrap"><div class="pile">
-  <article id="education" style="--k:0"><div class="t"><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M100 78C82 62 52 58 26 64V150C52 144 82 148 100 164"/><path class="d " style="--i:1" pathLength="1" d="M100 78C118 62 148 58 174 64V150C148 144 118 148 100 164"/><path class="d " style="--i:2" pathLength="1" d="M100 78V164"/><path class="d " style="--i:4" pathLength="1" d="M42 84C56 82 70 84 82 90"/><path class="d " style="--i:5" pathLength="1" d="M42 104C56 102 70 104 82 110"/><path class="d " style="--i:6" pathLength="1" d="M42 124C56 122 70 124 82 130"/><path class="d " style="--i:4" pathLength="1" d="M158 84C144 82 130 84 118 90"/><path class="d " style="--i:5" pathLength="1" d="M158 104C144 102 130 104 118 110"/><g class="flotte"><g transform="translate(100 36) scale(1.1)"><path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></g></svg><div><h2>Éducation des jeunes filles</h2><p class="fort">Favoriser l'accès à l'éducation pour les filles défavorisées.</p><p>L'éducation est un vecteur de changement. Nous offrons des bourses et des ressources éducatives pour aider les jeunes filles à acquérir des compétences, à poursuivre leur parcours scolaire et à construire un avenir autonome.</p></div></div><div class="i"><img src="../assets/img/intervenante.webp" alt="" style="object-position:50% 25%"></div></article>
-  <article id="protection" style="--k:1"><div class="t"><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M100 22L168 46V96C168 138 138 166 100 180C62 166 32 138 32 96V46Z"/><path class="d " style="--i:3" pathLength="1" d="M100 66m-15 0a15 15 0 1 0 30 0a15 15 0 1 0-30 0"/><path class="d " style="--i:4" pathLength="1" d="M72 144C72 112 82 96 100 96C118 96 128 112 128 144"/><path class="d " style="--i:5" pathLength="1" d="M78 112C66 106 60 98 56 86"/><path class="d " style="--i:5" pathLength="1" d="M122 112C134 106 140 98 144 86"/><g transform="translate(100 122) scale(0.75)"><path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></svg><div><h2>Protection de l'enfant</h2><p class="fort">Promouvoir la sécurité et le bien-être des enfants vulnérables.</p><p>Nous sensibilisons les communautés aux droits des enfants et collaborons avec des institutions locales pour garantir à chacun un environnement sûr et épanouissant, tout en luttant contre les abus et l'exploitation.</p></div></div><div class="i"><img src="../assets/img/discours-duo.webp" alt="" loading="lazy"></div></article>
-  <article id="jouets" style="--k:2"><div class="t"><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M40 96H160V172H40Z"/><path class="d r" style="--i:2" pathLength="1" d="M100 96V172"/><g class="flotte"><path class="d " style="--i:1" pathLength="1" d="M30 72H170V96H30Z"/><path class="d r" style="--i:2" pathLength="1" d="M100 72V96"/><path class="d r" style="--i:3" pathLength="1" d="M100 72C92 44 58 36 58 54C58 70 84 72 100 72C116 72 142 70 142 54C142 36 108 44 100 72"/></g><g class="flotte b"><g transform="translate(44 34) scale(0.6)"><path class="p " d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></g><g class="flotte c"><g transform="translate(154 24) scale(0.75)"><path class="p " d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></g></svg><div><h2>Distribution de jouets</h2><p class="fort">Offrir des cadeaux aux enfants défavorisés lors d'événements festifs.</p><p>Jouets et cadeaux, surtout pendant les fêtes comme Noël : de la joie pour ceux qui en ont le plus besoin, et un lien communautaire renforcé.</p></div></div><div class="i"><img src="../assets/img/noel-cadeaux.webp" alt="" loading="lazy"></div></article>
-  <article id="pauvrete" style="--k:3"><div class="t"><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M24 98H176C176 142 144 170 100 170C56 170 24 142 24 98Z"/><path class="d " style="--i:2" pathLength="1" d="M72 170H128V180H72Z"/><path class="d " style="--i:3" pathLength="1" d="M44 98C52 78 72 74 84 84C94 68 118 68 126 82C140 74 154 82 158 98"/><g class="flotte"><path class="d r" style="--i:4" pathLength="1" d="M76 56C68 46 84 40 76 28"/></g><g class="flotte b"><path class="d r" style="--i:5" pathLength="1" d="M100 54C92 42 108 36 100 22"/></g><g class="flotte c"><path class="d r" style="--i:6" pathLength="1" d="M124 56C116 46 132 40 124 28"/></g></svg><div><h2>Lutte contre la pauvreté et la faim</h2><p class="fort">Améliorer les conditions de vie des familles défavorisées.</p><p>Notre démarche repose sur la coopération avec des organisations et des institutions locales, pour des réponses adaptées aux besoins des communautés.</p></div></div><div class="i"><img src="../assets/img/distribution-exterieur.webp" alt="" loading="lazy"></div></article>
-  <article id="collaboration" style="--k:4"><div class="t"><svg class="illu" viewBox="0 0 200 200" aria-hidden="true"><path class="d " style="--i:0" pathLength="1" d="M100 100L46 50"/><path class="d " style="--i:1" pathLength="1" d="M100 100L156 54"/><path class="d " style="--i:2" pathLength="1" d="M100 100L42 146"/><path class="d " style="--i:3" pathLength="1" d="M100 100L154 150"/><path class="d " style="--i:1" pathLength="1" d="M46 34m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0"/><path class="d " style="--i:2" pathLength="1" d="M158 38m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0"/><path class="d " style="--i:3" pathLength="1" d="M38 160m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0"/><path class="d " style="--i:4" pathLength="1" d="M160 164m-18 0a18 18 0 1 0 36 0a18 18 0 1 0-36 0"/><circle cx="100" cy="100" r="30" fill="var(--fondi,#fff)" stroke="none"/><path class="d " style="--i:0" pathLength="1" d="M100 100m-30 0a30 30 0 1 0 60 0a30 30 0 1 0-60 0"/><g transform="translate(100 101) scale(1.05)"><path class="p bat" d="M0 14C-11 6-14 0-14-6a7.500 7.500 0 0 1 14-3.500A7.500 7.500 0 0 1 14-6C14 0 11 6 0 14z"/></g></svg><div><h2>Collaboration communautaire</h2><p class="fort">Travailler ensemble, parce que les grands changements sont collectifs.</p><p>Acteurs sociaux, institutions, partenaires techniques et financiers, personnes de bonne volonté : grâce à eux, nous créons des programmes durables et un soutien à long terme.</p></div></div><div class="i"><img src="../assets/img/ceremonie-officiels.webp" alt="" loading="lazy"></div></article>
-</div></section>
+      <!-- ========== La Spéciale Noël des Enfants ==========
+     La Spéciale Noël : programme et éditions passées. À mettre à jour chaque année.
+     Lien direct : #speciale-noel -->
+      <section class="panneau noel" id="speciale-noel">
+        <svg class="guirlande" viewBox="0 0 1200 70" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+          <path d="M0 8Q150 62 300 14T600 14T900 14T1200 8" />
+          <circle cx="60" cy="27" r="5" fill="#f2c230" />
+          <circle cx="130" cy="37" r="5" fill="#7fd08f" />
+          <circle cx="210" cy="33" r="5" fill="#fff" />
+          <circle cx="300" cy="18" r="5" fill="#f2c230" />
+          <circle cx="385" cy="6" r="5" fill="#7fd08f" />
+          <circle cx="480" cy="4" r="5" fill="#fff" />
+          <circle cx="600" cy="18" r="5" fill="#f2c230" />
+          <circle cx="700" cy="30" r="5" fill="#7fd08f" />
+          <circle cx="790" cy="28" r="5" fill="#fff" />
+          <circle cx="900" cy="18" r="5" fill="#f2c230" />
+          <circle cx="1000" cy="6" r="5" fill="#7fd08f" />
+          <circle cx="1100" cy="5" r="5" fill="#fff" />
+        </svg>
+        <div class="wrap">
+          <div class="tete">
+            <h2>La Spéciale Noël des Enfants</h2>
+            <p>Notre grand rendez-vous de l'année, chaque 25 décembre.</p>
+          </div>
+          <div class="editions">
+            <article class="rv">
+              <button type="button" data-img="../assets/img/affiche-noel-2023.webp" data-titre="Affiche de la 5ᵉ édition, 25 décembre 2023">
+                <img src="../assets/img/affiche-noel-2023.webp" alt="Agrandir l'affiche 2023" loading="lazy" />
+              </button>
+              <div class="c">
+                <b>2023</b>
+                <h3>5ᵉ édition, Ouéga</h3>
+                <p>À l'école primaire publique de Sèdjè, avec les enfants de Ouéga.</p>
+              </div>
+            </article>
+            <article class="rv" style="--d: 1">
+              <button type="button" data-img="../assets/img/affiche-noel-2024.webp" data-titre="Affiche de la 6ᵉ édition, 25 décembre 2024">
+                <img src="../assets/img/affiche-noel-2024.webp" alt="Agrandir l'affiche 2024" loading="lazy" />
+              </button>
+              <div class="c">
+                <b>2024</b>
+                <h3>6ᵉ édition, Djadjo</h3>
+                <p>Plus de 200 enfants fêtés à l'orphelinat Sainte Famille.</p>
+              </div>
+            </article>
+            <article class="rv" style="--d: 2">
+              <button type="button" data-video="Ajan6jg06hA" data-titre="7ᵉ édition de la Spéciale Noël des Enfants (Epas-Média)">
+                <img
+                  src="../assets/img/video-Ajan6jg06hA.webp"
+                  alt="Voir le reportage 2025"
+                  loading="lazy"
+                  style="object-position: 50% 50%"
+                />
+              </button>
+              <div class="c">
+                <b>2025</b>
+                <h3>7ᵉ édition, Djadjo</h3>
+                <p>Plus de 300 repas partagés à Sainte Famille. <a href="../articles/speciale-noel-2025/">Lire l'article</a></p>
+              </div>
+            </article>
+            <article class="rv" style="--d: 3">
+              <button type="button" data-img="../assets/img/affiche-noel-2026.webp" data-titre="Affiche de la 8ᵉ édition, 25 décembre 2026">
+                <img src="../assets/img/affiche-noel-2026.webp" alt="Agrandir l'affiche 2026" loading="lazy" />
+              </button>
+              <div class="c">
+                <b>2026</b>
+                <h3>8ᵉ édition, Hêvié</h3>
+                <p>200 enfants attendus à La Cité des Anges. <a href="../articles/speciale-noel-2026/">Lire l'article</a></p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
 
-<section class="panneau noel" id="speciale-noel"><svg class="guirlande" viewBox="0 0 1200 70" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M0 8Q150 62 300 14T600 14T900 14T1200 8"/><circle cx="60" cy="27" r="5" fill="#f2c230"/><circle cx="130" cy="37" r="5" fill="#7fd08f"/><circle cx="210" cy="33" r="5" fill="#fff"/><circle cx="300" cy="18" r="5" fill="#f2c230"/><circle cx="385" cy="6" r="5" fill="#7fd08f"/><circle cx="480" cy="4" r="5" fill="#fff"/><circle cx="600" cy="18" r="5" fill="#f2c230"/><circle cx="700" cy="30" r="5" fill="#7fd08f"/><circle cx="790" cy="28" r="5" fill="#fff"/><circle cx="900" cy="18" r="5" fill="#f2c230"/><circle cx="1000" cy="6" r="5" fill="#7fd08f"/><circle cx="1100" cy="5" r="5" fill="#fff"/></svg><div class="wrap">
-  <div class="tete"><h2>La Spéciale Noël des Enfants</h2><p>Notre grand rendez-vous de l'année, chaque 25 décembre.</p></div>
-  <div class="editions">
-    <article class="rv"><button type="button" data-img="../assets/img/affiche-noel-2023.webp" data-titre="Affiche de la 5ᵉ édition, 25 décembre 2023"><img src="../assets/img/affiche-noel-2023.webp" alt="Agrandir l'affiche 2023" loading="lazy"></button><div class="c"><b>2023</b><h3>5ᵉ édition, Ouéga</h3><p>À l'école primaire publique de Sèdjè, avec les enfants de Ouéga.</p></div></article>
-    <article class="rv" style="--d:1"><button type="button" data-img="../assets/img/affiche-noel-2024.webp" data-titre="Affiche de la 6ᵉ édition, 25 décembre 2024"><img src="../assets/img/affiche-noel-2024.webp" alt="Agrandir l'affiche 2024" loading="lazy"></button><div class="c"><b>2024</b><h3>6ᵉ édition, Djadjo</h3><p>Plus de 200 enfants fêtés à l'orphelinat Sainte Famille.</p></div></article>
-    <article class="rv" style="--d:2"><button type="button" data-video="Ajan6jg06hA" data-titre="7ᵉ édition de la Spéciale Noël des Enfants (Epas-Média)"><img src="../assets/img/video-Ajan6jg06hA.webp" alt="Voir le reportage 2025" loading="lazy" style="object-position:50% 50%"></button><div class="c"><b>2025</b><h3>7ᵉ édition, Djadjo</h3><p>Plus de 300 repas partagés à Sainte Famille. <a href="../articles/speciale-noel-2025/">Lire l'article</a></p></div></article>
-    <article class="rv" style="--d:3"><button type="button" data-img="../assets/img/affiche-noel-2026.webp" data-titre="Affiche de la 8ᵉ édition, 25 décembre 2026"><img src="../assets/img/affiche-noel-2026.webp" alt="Agrandir l'affiche 2026" loading="lazy"></button><div class="c"><b>2026</b><h3>8ᵉ édition, Hêvié</h3><p>200 enfants attendus à La Cité des Anges. <a href="../articles/speciale-noel-2026/">Lire l'article</a></p></div></article>
-  </div>
-</div></section>
+      <!-- ========== Les dons de Noël 2025 ==========
+     Texte et images de cette partie. -->
+      <section class="sec wrap sac">
+        <div>
+          <h2>Les dons de Noël 2025</h2>
+          <p class="chapo" style="margin-top: 18px">Voici ce que SELOME a remis aux enfants de 0 à 5 ans de l'orphelinat Sainte Famille.</p>
+        </div>
+        <ul>
+          <li>2 sacs de riz</li>
+          <li>100 kg de maïs</li>
+          <li>Huile d'arachide</li>
+          <li>Spaghetti</li>
+          <li>Palmida</li>
+          <li>Savon liquide</li>
+          <li>Jouets</li>
+          <li>Vêtements</li>
+          <li>300+ repas</li>
+        </ul>
+      </section>
 
-<section class="sec wrap sac">
-  <div><h2>Les dons de Noël 2025</h2><p class="chapo" style="margin-top:18px">Voici ce que SELOME a remis aux enfants de 0 à 5 ans de l'orphelinat Sainte Famille.</p></div>
-  <ul><li>2 sacs de riz</li><li>100 kg de maïs</li><li>Huile d'arachide</li><li>Spaghetti</li><li>Palmida</li><li>Savon liquide</li><li>Jouets</li><li>Vêtements</li><li>300+ repas</li></ul>
-</section>
+      <!-- ========== En images ==========
+     Texte et images de cette partie. -->
+      <section class="sec wrap colle-haut">
+        <div class="tete"><h2>En images</h2></div>
+        <div class="galerie">
+          <button class="a" type="button" data-img="../assets/img/noel-pere-noel.webp" data-titre="Les enfants et le Père Noël">
+            <img src="../assets/img/noel-pere-noel.webp" alt="Les enfants et le Père Noël" loading="lazy" />
+          </button>
+          <button class="b" type="button" data-img="../assets/img/remise-cadeau.webp" data-titre="Remise d'un cadeau">
+            <img src="../assets/img/remise-cadeau.webp" alt="Remise d'un cadeau" loading="lazy" style="object-position: 50% 30%" />
+          </button>
+          <button class="f" type="button" data-img="../assets/img/discours.webp" data-titre="Prise de parole du président">
+            <img src="../assets/img/discours.webp" alt="Prise de parole du président" loading="lazy" style="object-position: 50% 22%" />
+          </button>
+          <button
+            class="c"
+            type="button"
+            data-img="../assets/img/ceremonie-officiels.webp"
+            data-titre="Cérémonie avec les membres et invités"
+          >
+            <img src="../assets/img/ceremonie-officiels.webp" alt="Cérémonie avec les membres et invités" loading="lazy" />
+          </button>
+          <button class="d" type="button" data-img="../assets/img/distribution-exterieur.webp" data-titre="Les enfants avec leurs cadeaux">
+            <img src="../assets/img/distribution-exterieur.webp" alt="Les enfants avec leurs cadeaux" loading="lazy" />
+          </button>
+          <button class="e" type="button" data-img="../assets/img/intervenante.webp" data-titre="Animation de la journée">
+            <img src="../assets/img/intervenante.webp" alt="Animation de la journée" loading="lazy" style="object-position: 50% 20%" />
+          </button>
+        </div>
+      </section>
 
-<section class="sec wrap colle-haut"><div class="tete"><h2>En images</h2></div>
-  <div class="galerie">
-    <button class="a" type="button" data-img="../assets/img/noel-pere-noel.webp" data-titre="Les enfants et le Père Noël"><img src="../assets/img/noel-pere-noel.webp" alt="Les enfants et le Père Noël" loading="lazy"></button>
-    <button class="b" type="button" data-img="../assets/img/remise-cadeau.webp" data-titre="Remise d'un cadeau"><img src="../assets/img/remise-cadeau.webp" alt="Remise d'un cadeau" loading="lazy" style="object-position:50% 30%"></button>
-    <button class="f" type="button" data-img="../assets/img/discours.webp" data-titre="Prise de parole du président"><img src="../assets/img/discours.webp" alt="Prise de parole du président" loading="lazy" style="object-position:50% 22%"></button>
-    <button class="c" type="button" data-img="../assets/img/ceremonie-officiels.webp" data-titre="Cérémonie avec les membres et invités"><img src="../assets/img/ceremonie-officiels.webp" alt="Cérémonie avec les membres et invités" loading="lazy"></button>
-    <button class="d" type="button" data-img="../assets/img/distribution-exterieur.webp" data-titre="Les enfants avec leurs cadeaux"><img src="../assets/img/distribution-exterieur.webp" alt="Les enfants avec leurs cadeaux" loading="lazy"></button>
-    <button class="e" type="button" data-img="../assets/img/intervenante.webp" data-titre="Animation de la journée"><img src="../assets/img/intervenante.webp" alt="Animation de la journée" loading="lazy" style="object-position:50% 20%"></button>
-  </div>
-</section>
-
-<section class="sec wrap"><div class="appel panneau rv" style="margin-inline:0"><div><h2>Ensemble, faisons grandir l'espoir</h2><p>Entreprise, institution, organisation ou personne sensible à la cause des enfants : votre soutien, votre temps et vos compétences ont leur place ici.</p><div class="ctas"><a class="btn rouge" href="../contribuer/">Contribuer <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn bord" href="../contact/?sujet=partenaire">Devenir partenaire</a></div></div><img src="../assets/img/enfant-peinture.webp" alt="Enfant souriant, les mains couvertes de peinture" loading="lazy" width="1000" height="1000"></div></section>
-</main>
-<footer class="panneau foot"><div class="wrap"><div class="cols">
-<div><img src="../assets/logo/selome-sombre.svg" alt="SELOME" width="150" style="margin-bottom:16px"><p style="max-width:32ch;color:#c3d8c9">Chaque enfant mérite un avenir. ONG béninoise pour l'éducation, la protection et l'épanouissement des enfants vulnérables.</p></div>
-<div><h4>Le site</h4><ul><li><a href="../">Accueil</a></li><li><a href="../selome/">Selome</a></li><li><a href="../activites/">Activités</a></li><li><a href="../bureau-executif/">Bureau exécutif</a></li><li><a href="../articles/">Articles</a></li><li><a href="../contact/">Contact</a></li></ul></div>
-<div><h4>Agir</h4><ul><li><a href="../contribuer/">Faire un don</a></li><li><a href="../contact/?sujet=partenaire">Devenir partenaire</a></li><li><a href="../contact/?sujet=benevole">Donner de son temps</a></li><li><a href="../#rapport">Rapport d'activités</a></li></ul></div>
-<div><h4>Nous joindre</h4><ul><li><a href="tel:+2290197796567">+229 01 97 79 65 67</a></li><li><a href="tel:+2290197041609">+229 01 97 04 16 09</a></li><li><a href="mailto:contact@ongselome.org">contact@ongselome.org</a></li><li><span>Ouéga, Abomey-Calavi<br>Maison GNONLONFOUN</span></li></ul></div>
-</div><img class="geant" src="../assets/logo/selome-nom-blanc.svg" alt="" aria-hidden="true"><div class="bas"><span>© 2026 ONG SELOME</span><span>Abomey-Calavi, Bénin</span></div></div></footer>
-<dialog id="vue" aria-label="Agrandissement"><button type="button" class="x" aria-label="Fermer">×</button><div class="cont"></div><p></p></dialog>
-<script src="../assets/site.js"></script>
-</body>
+      <!-- ========== Ensemble, faisons grandir l'espoir ==========
+     Texte et images de cette partie. -->
+      <section class="sec wrap">
+        <div class="appel panneau rv" style="margin-inline: 0">
+          <div>
+            <h2>Ensemble, faisons grandir l'espoir</h2>
+            <p>
+              Entreprise, institution, organisation ou personne sensible à la cause des enfants : votre soutien, votre temps et vos
+              compétences ont leur place ici.
+            </p>
+            <div class="ctas">
+              <a class="btn rouge" href="../contribuer/"
+                >Contribuer
+                <svg
+                  class="ic"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6" /></svg></a
+              ><a class="btn bord" href="../contact/?sujet=partenaire">Devenir partenaire</a>
+            </div>
+          </div>
+          <img
+            src="../assets/img/enfant-peinture.webp"
+            alt="Enfant souriant, les mains couvertes de peinture"
+            loading="lazy"
+            width="1000"
+            height="1000"
+          />
+        </div>
+      </section>
+    </main>
+    <!-- ========== PIED DE PAGE ========== -->
+    <footer class="panneau foot">
+      <div class="wrap">
+        <div class="cols">
+          <div>
+            <img src="../assets/logo/selome-sombre.svg" alt="SELOME" width="150" style="margin-bottom: 16px" />
+            <p style="max-width: 32ch; color: #c3d8c9">
+              Chaque enfant mérite un avenir. ONG béninoise pour l'éducation, la protection et l'épanouissement des enfants vulnérables.
+            </p>
+          </div>
+          <div>
+            <h4>Le site</h4>
+            <ul>
+              <li><a href="../">Accueil</a></li>
+              <li><a href="../selome/">Selome</a></li>
+              <li><a href="../activites/">Activités</a></li>
+              <li><a href="../bureau-executif/">Bureau exécutif</a></li>
+              <li><a href="../articles/">Articles</a></li>
+              <li><a href="../contact/">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Agir</h4>
+            <ul>
+              <li><a href="../contribuer/">Faire un don</a></li>
+              <li><a href="../contact/?sujet=partenaire">Devenir partenaire</a></li>
+              <li><a href="../contact/?sujet=benevole">Donner de son temps</a></li>
+              <li><a href="../#rapport">Rapport d'activités</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Nous joindre</h4>
+            <ul>
+              <li><a href="tel:+2290197796567">+229 01 97 79 65 67</a></li>
+              <li><a href="tel:+2290197041609">+229 01 97 04 16 09</a></li>
+              <li><a href="mailto:contact@ongselome.org">contact@ongselome.org</a></li>
+              <li>
+                <span>Ouéga, Abomey-Calavi<br />Maison GNONLONFOUN</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <img class="geant" src="../assets/logo/selome-nom-blanc.svg" alt="" aria-hidden="true" />
+        <div class="bas"><span>© 2026 ONG SELOME</span><span>Abomey-Calavi, Bénin</span></div>
+      </div>
+    </footer>
+    <!-- Fenêtre d'agrandissement des photos et des vidéos, remplie par site.js -->
+    <dialog id="vue" aria-label="Agrandissement">
+      <button type="button" class="x" aria-label="Fermer">×</button>
+      <div class="cont"></div>
+      <p></p>
+    </dialog>
+    <script src="../assets/site.js"></script>
+  </body>
 </html>
